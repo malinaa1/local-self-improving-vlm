@@ -172,6 +172,20 @@ local-qwen2.5-vl-3b-v3
 
 官方 test/testmini 数据只做评测，不参与训练。大型 parquet 文件不进入 Git，其来源、许可证与 SHA-256 记录在 `data/benchmarks/manifest.json`。
 
+## 回归门控
+
+对任意“底座 + Adapter”组合跑 8 个公开基准，并与基线对比，输出每个基准的涨跌和“通过/回退”结论：
+
+```powershell
+# 测试某个新 Adapter，并与原版底座基线对比
+.\.venv\Scripts\python.exe src\gate.py --adapter artifacts\best_adapter_v3
+
+# 只测原版底座
+.\.venv\Scripts\python.exe src\gate.py
+```
+
+结果写入 `runs/gate_result.json`。默认允许每项下降 3 个百分点以内，可用 `--tolerance 0.05` 调整；用 `--smoke` 快速检查管道。基线默认是 `runs/benchmark_results_base.json`，可用 `--baseline` 换成其它结果文件。
+
 ## 实验真实性
 
 本项目执行以下原则：所有实验方案、过程、算法、参数、指标和曲线必须真实记录，不得伪造、美化、外推或用推测值冒充实测结果。详见 [experiment_integrity.md](D:/MOD/text/docs/experiment_integrity.md)。

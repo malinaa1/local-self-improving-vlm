@@ -13,7 +13,7 @@ BASE = ROOT / "artifacts" / "base_model_v3"
 ADAPTER = ROOT / "artifacts" / "best_adapter_v3"
 
 
-def load_model(load_adapter: bool = True):
+def load_model(load_adapter: bool = True, adapter_dir: Path | None = None):
     processor = AutoProcessor.from_pretrained(str(BASE), trust_remote_code=True)
     quant = BitsAndBytesConfig(
         load_in_4bit=True,
@@ -29,7 +29,8 @@ def load_model(load_adapter: bool = True):
         attn_implementation="sdpa",
     )
     if load_adapter:
-        model = PeftModel.from_pretrained(model, str(ADAPTER), is_trainable=False)
+        adapter_path = adapter_dir or ADAPTER
+        model = PeftModel.from_pretrained(model, str(adapter_path), is_trainable=False)
     model.eval()
     return model, processor
 
