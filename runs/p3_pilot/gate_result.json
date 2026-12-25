@@ -1,0 +1,1929 @@
+{
+  "created": 1798209683.677147,
+  "candidate_adapter": "D:\\MOD\\text\\artifacts\\p3_pilot\\best_adapter",
+  "baseline_file": "D:\\MOD\\text\\runs\\benchmark_results_base.json",
+  "tolerance": 0.03,
+  "verdict": "fail",
+  "regressed": [
+    "HumanEval",
+    "HumanEvalPlus",
+    "MBPP-sanitized-test",
+    "MBPPPlus"
+  ],
+  "rows": [
+    {
+      "benchmark": "MMMU-Accounting",
+      "candidate": 0.4,
+      "baseline": 0.3667,
+      "delta_pp": 3.3,
+      "pass": true
+    },
+    {
+      "benchmark": "MMMU-Art",
+      "candidate": 0.5667,
+      "baseline": 0.5333,
+      "delta_pp": 3.3,
+      "pass": true
+    },
+    {
+      "benchmark": "MathVista-testmini",
+      "candidate": 0.1,
+      "baseline": 0.1,
+      "delta_pp": 0.0,
+      "pass": true
+    },
+    {
+      "benchmark": "ChartQA-test",
+      "candidate": 0.6,
+      "baseline": 0.6,
+      "delta_pp": 0.0,
+      "pass": true
+    },
+    {
+      "benchmark": "HumanEval",
+      "candidate": 0.8333,
+      "baseline": 0.9,
+      "delta_pp": -6.7,
+      "pass": false
+    },
+    {
+      "benchmark": "HumanEvalPlus",
+      "candidate": 0.8,
+      "baseline": 0.8333,
+      "delta_pp": -3.3,
+      "pass": false
+    },
+    {
+      "benchmark": "MBPP-sanitized-test",
+      "candidate": 0.5,
+      "baseline": 0.6,
+      "delta_pp": -10.0,
+      "pass": false
+    },
+    {
+      "benchmark": "MBPPPlus",
+      "candidate": 0.4667,
+      "baseline": 0.5,
+      "delta_pp": -3.3,
+      "pass": false
+    }
+  ],
+  "results": [
+    {
+      "benchmark": "MMMU-Accounting",
+      "kind": "mmmu",
+      "samples": 30,
+      "accuracy": 0.4,
+      "elapsed_s": 33.44,
+      "items": [
+        {
+          "id": "validation_Accounting_1",
+          "truth": "B",
+          "prediction": "B",
+          "score": 1.0
+        },
+        {
+          "id": "validation_Accounting_2",
+          "truth": "C",
+          "prediction": "A",
+          "score": 0.0
+        },
+        {
+          "id": "validation_Accounting_3",
+          "truth": "B",
+          "prediction": "B",
+          "score": 1.0
+        },
+        {
+          "id": "validation_Accounting_4",
+          "truth": "D",
+          "prediction": "A",
+          "score": 0.0
+        },
+        {
+          "id": "validation_Accounting_5",
+          "truth": "B",
+          "prediction": "B",
+          "score": 1.0
+        },
+        {
+          "id": "validation_Accounting_6",
+          "truth": "A",
+          "prediction": "B",
+          "score": 0.0
+        },
+        {
+          "id": "validation_Accounting_7",
+          "truth": "B",
+          "prediction": "B",
+          "score": 1.0
+        },
+        {
+          "id": "validation_Accounting_8",
+          "truth": "A",
+          "prediction": "B",
+          "score": 0.0
+        },
+        {
+          "id": "validation_Accounting_9",
+          "truth": "C",
+          "prediction": "C",
+          "score": 1.0
+        },
+        {
+          "id": "validation_Accounting_10",
+          "truth": "A",
+          "prediction": "B",
+          "score": 0.0
+        },
+        {
+          "id": "validation_Accounting_11",
+          "truth": "A",
+          "prediction": "C",
+          "score": 0.0
+        },
+        {
+          "id": "validation_Accounting_12",
+          "truth": "A",
+          "prediction": "C",
+          "score": 0.0
+        },
+        {
+          "id": "validation_Accounting_13",
+          "truth": "C",
+          "prediction": "B",
+          "score": 0.0
+        },
+        {
+          "id": "validation_Accounting_14",
+          "truth": "B",
+          "prediction": "A",
+          "score": 0.0
+        },
+        {
+          "id": "validation_Accounting_15",
+          "truth": "A",
+          "prediction": "B",
+          "score": 0.0
+        },
+        {
+          "id": "validation_Accounting_16",
+          "truth": "C",
+          "prediction": "B",
+          "score": 0.0
+        },
+        {
+          "id": "validation_Accounting_17",
+          "truth": "C",
+          "prediction": "A",
+          "score": 0.0
+        },
+        {
+          "id": "validation_Accounting_18",
+          "truth": "D",
+          "prediction": "B",
+          "score": 0.0
+        },
+        {
+          "id": "validation_Accounting_19",
+          "truth": "C",
+          "prediction": "B",
+          "score": 0.0
+        },
+        {
+          "id": "validation_Accounting_20",
+          "truth": "B",
+          "prediction": "B",
+          "score": 1.0
+        },
+        {
+          "id": "validation_Accounting_21",
+          "truth": "A",
+          "prediction": "A",
+          "score": 1.0
+        },
+        {
+          "id": "validation_Accounting_22",
+          "truth": "B",
+          "prediction": "B",
+          "score": 1.0
+        },
+        {
+          "id": "validation_Accounting_23",
+          "truth": "B",
+          "prediction": "A",
+          "score": 0.0
+        },
+        {
+          "id": "validation_Accounting_24",
+          "truth": "A",
+          "prediction": "C",
+          "score": 0.0
+        },
+        {
+          "id": "validation_Accounting_25",
+          "truth": "B",
+          "prediction": "B",
+          "score": 1.0
+        },
+        {
+          "id": "validation_Accounting_26",
+          "truth": "A",
+          "prediction": "B",
+          "score": 0.0
+        },
+        {
+          "id": "validation_Accounting_27",
+          "truth": "C",
+          "prediction": "B",
+          "score": 0.0
+        },
+        {
+          "id": "validation_Accounting_28",
+          "truth": "A",
+          "prediction": "A",
+          "score": 1.0
+        },
+        {
+          "id": "validation_Accounting_29",
+          "truth": "B",
+          "prediction": "B",
+          "score": 1.0
+        },
+        {
+          "id": "validation_Accounting_30",
+          "truth": "A",
+          "prediction": "A",
+          "score": 1.0
+        }
+      ]
+    },
+    {
+      "benchmark": "MMMU-Art",
+      "kind": "mmmu",
+      "samples": 30,
+      "accuracy": 0.5666666666666667,
+      "elapsed_s": 40.01,
+      "items": [
+        {
+          "id": "validation_Art_1",
+          "truth": "C",
+          "prediction": "C",
+          "score": 1.0
+        },
+        {
+          "id": "validation_Art_2",
+          "truth": "B",
+          "prediction": "B",
+          "score": 1.0
+        },
+        {
+          "id": "validation_Art_3",
+          "truth": "C",
+          "prediction": "C",
+          "score": 1.0
+        },
+        {
+          "id": "validation_Art_4",
+          "truth": "D",
+          "prediction": "D",
+          "score": 1.0
+        },
+        {
+          "id": "validation_Art_5",
+          "truth": "D",
+          "prediction": "D",
+          "score": 1.0
+        },
+        {
+          "id": "validation_Art_6",
+          "truth": "D",
+          "prediction": "D",
+          "score": 1.0
+        },
+        {
+          "id": "validation_Art_7",
+          "truth": "A",
+          "prediction": "A",
+          "score": 1.0
+        },
+        {
+          "id": "validation_Art_8",
+          "truth": "C",
+          "prediction": "A",
+          "score": 0.0
+        },
+        {
+          "id": "validation_Art_9",
+          "truth": "D",
+          "prediction": "C",
+          "score": 0.0
+        },
+        {
+          "id": "validation_Art_10",
+          "truth": "B",
+          "prediction": "B",
+          "score": 1.0
+        },
+        {
+          "id": "validation_Art_11",
+          "truth": "C",
+          "prediction": "C",
+          "score": 1.0
+        },
+        {
+          "id": "validation_Art_12",
+          "truth": "A",
+          "prediction": "B",
+          "score": 0.0
+        },
+        {
+          "id": "validation_Art_13",
+          "truth": "A",
+          "prediction": "A",
+          "score": 1.0
+        },
+        {
+          "id": "validation_Art_14",
+          "truth": "C",
+          "prediction": "C",
+          "score": 1.0
+        },
+        {
+          "id": "validation_Art_15",
+          "truth": "B",
+          "prediction": "C",
+          "score": 0.0
+        },
+        {
+          "id": "validation_Art_16",
+          "truth": "B",
+          "prediction": "A",
+          "score": 0.0
+        },
+        {
+          "id": "validation_Art_17",
+          "truth": "B",
+          "prediction": "C",
+          "score": 0.0
+        },
+        {
+          "id": "validation_Art_18",
+          "truth": "A",
+          "prediction": "A",
+          "score": 1.0
+        },
+        {
+          "id": "validation_Art_19",
+          "truth": "D",
+          "prediction": "A",
+          "score": 0.0
+        },
+        {
+          "id": "validation_Art_20",
+          "truth": "D",
+          "prediction": "A",
+          "score": 0.0
+        },
+        {
+          "id": "validation_Art_21",
+          "truth": "C",
+          "prediction": "C",
+          "score": 1.0
+        },
+        {
+          "id": "validation_Art_22",
+          "truth": "B",
+          "prediction": "A",
+          "score": 0.0
+        },
+        {
+          "id": "validation_Art_23",
+          "truth": "A",
+          "prediction": "B",
+          "score": 0.0
+        },
+        {
+          "id": "validation_Art_24",
+          "truth": "B",
+          "prediction": "A",
+          "score": 0.0
+        },
+        {
+          "id": "validation_Art_25",
+          "truth": "C",
+          "prediction": "C",
+          "score": 1.0
+        },
+        {
+          "id": "validation_Art_26",
+          "truth": "A",
+          "prediction": "B",
+          "score": 0.0
+        },
+        {
+          "id": "validation_Art_27",
+          "truth": "A",
+          "prediction": "D",
+          "score": 0.0
+        },
+        {
+          "id": "validation_Art_28",
+          "truth": "B",
+          "prediction": "B",
+          "score": 1.0
+        },
+        {
+          "id": "validation_Art_29",
+          "truth": "B",
+          "prediction": "B",
+          "score": 1.0
+        },
+        {
+          "id": "validation_Art_30",
+          "truth": "B",
+          "prediction": "B",
+          "score": 1.0
+        }
+      ]
+    },
+    {
+      "benchmark": "MathVista-testmini",
+      "kind": "mathvista",
+      "samples": 50,
+      "accuracy": 0.1,
+      "elapsed_s": 211.68,
+      "items": [
+        {
+          "id": "1",
+          "truth": "1.2",
+          "prediction": "To solve this problem, we need to determine the compression distance \\( d \\) of the spring when the canister stops. We'll use the principle of conservation",
+          "score": 0.0
+        },
+        {
+          "id": "2",
+          "truth": "1000",
+          "prediction": "The total volume of the measuring cup is 1000 grams.",
+          "score": 1.0
+        },
+        {
+          "id": "3",
+          "truth": "145°",
+          "prediction": "Answer:B",
+          "score": 0.0
+        },
+        {
+          "id": "4",
+          "truth": "4",
+          "prediction": "4",
+          "score": 1.0
+        },
+        {
+          "id": "5",
+          "truth": "97",
+          "prediction": "To find $m\\angle H$, we need to use the fact that the sum of the interior angles of a pentagon is always $540^\\",
+          "score": 0.0
+        },
+        {
+          "id": "6",
+          "truth": "6cm",
+          "prediction": "Answer:B",
+          "score": 0.0
+        },
+        {
+          "id": "7",
+          "truth": "quarter",
+          "prediction": "Answer: (E) quarter past",
+          "score": 0.0
+        },
+        {
+          "id": "8",
+          "truth": "Yes",
+          "prediction": "Answer:A",
+          "score": 0.0
+        },
+        {
+          "id": "9",
+          "truth": "8",
+          "prediction": "解：设中间两个正方形的边长分别是a和b，\n则根据题意得：S<sub>大</sub>=S<sub",
+          "score": 0.0
+        },
+        {
+          "id": "10",
+          "truth": "E",
+          "prediction": "Answer:B",
+          "score": 0.0
+        },
+        {
+          "id": "11",
+          "truth": "5",
+          "prediction": "4",
+          "score": 0.0
+        },
+        {
+          "id": "12",
+          "truth": "Yes",
+          "prediction": "A",
+          "score": 0.0
+        },
+        {
+          "id": "13",
+          "truth": "0",
+          "prediction": "Zero",
+          "score": 0.0
+        },
+        {
+          "id": "14",
+          "truth": "Yes",
+          "prediction": "A",
+          "score": 0.0
+        },
+        {
+          "id": "15",
+          "truth": "Common water flea",
+          "prediction": "Answer: (D)\nExplanation: If algae were eliminated, the organisms that would be most affected would be those that feed directly on algae or indirectly through their prey",
+          "score": 0.0
+        },
+        {
+          "id": "16",
+          "truth": "2",
+          "prediction": "Two",
+          "score": 0.0
+        },
+        {
+          "id": "17",
+          "truth": "5",
+          "prediction": "Answer:A",
+          "score": 0.0
+        },
+        {
+          "id": "18",
+          "truth": "Does Linda's snowboard slide down a hill in less time when it has a layer of wax or when it does not have a layer of wax?",
+          "prediction": "Answer:B",
+          "score": 0.0
+        },
+        {
+          "id": "19",
+          "truth": "400",
+          "prediction": "The highest amount that this beaker can measure is 600 milliliters (mL).",
+          "score": 0.0
+        },
+        {
+          "id": "20",
+          "truth": "No",
+          "prediction": "A",
+          "score": 0.0
+        },
+        {
+          "id": "21",
+          "truth": "2",
+          "prediction": "To determine how many dots are in each group, we need to divide the total number of dots by the number of groups.\n\nThe total number of dots is",
+          "score": 0.0
+        },
+        {
+          "id": "22",
+          "truth": "0",
+          "prediction": "0",
+          "score": 1.0
+        },
+        {
+          "id": "23",
+          "truth": "equal to",
+          "prediction": "Answer:B",
+          "score": 0.0
+        },
+        {
+          "id": "24",
+          "truth": "no",
+          "prediction": "B",
+          "score": 0.0
+        },
+        {
+          "id": "25",
+          "truth": "no",
+          "prediction": "B",
+          "score": 0.0
+        },
+        {
+          "id": "26",
+          "truth": "no",
+          "prediction": "B",
+          "score": 0.0
+        },
+        {
+          "id": "27",
+          "truth": "11",
+          "prediction": "0",
+          "score": 0.0
+        },
+        {
+          "id": "28",
+          "truth": "8.5",
+          "prediction": "To find the radius of the circle, we need to use the Pythagorean theorem in triangle ABC, where AB is the diameter and AC and BC are the",
+          "score": 0.0
+        },
+        {
+          "id": "29",
+          "truth": "4",
+          "prediction": "The image shows stained glass windows depicting King Richard III and Queen Anne. Based on historical records:\n\n- King Richard III was born around 1452.",
+          "score": 0.0
+        },
+        {
+          "id": "30",
+          "truth": "70°",
+          "prediction": "Answer:B",
+          "score": 0.0
+        },
+        {
+          "id": "31",
+          "truth": "No",
+          "prediction": "B",
+          "score": 0.0
+        },
+        {
+          "id": "32",
+          "truth": "70°",
+          "prediction": "Answer:B",
+          "score": 0.0
+        },
+        {
+          "id": "33",
+          "truth": "4πcm",
+          "prediction": "To find the circumference of the base of the cone, we need to use the arc length formula for a sector of a circle. The arc length \\(L\\)",
+          "score": 0.0
+        },
+        {
+          "id": "34",
+          "truth": "No",
+          "prediction": "Answer:B",
+          "score": 0.0
+        },
+        {
+          "id": "35",
+          "truth": "35°",
+          "prediction": "答案是B。",
+          "score": 0.0
+        },
+        {
+          "id": "36",
+          "truth": "9",
+          "prediction": "To determine the age gap between the two individuals in the image, we need to estimate their ages based on their appearances.\n\n1. **Identify the individuals**:",
+          "score": 0.0
+        },
+        {
+          "id": "37",
+          "truth": "3",
+          "prediction": "To find the limit of \\( g(x) \\) as \\( x \\) approaches -1, we need to evaluate the function at that point if it exists",
+          "score": 0.0
+        },
+        {
+          "id": "38",
+          "truth": "0",
+          "prediction": "Zero",
+          "score": 0.0
+        },
+        {
+          "id": "39",
+          "truth": "odd",
+          "prediction": "Answer:B",
+          "score": 0.0
+        },
+        {
+          "id": "40",
+          "truth": "7",
+          "prediction": "7",
+          "score": 1.0
+        },
+        {
+          "id": "41",
+          "truth": "7",
+          "prediction": "To determine the age gap between the two individuals in the image, I'll need to estimate their ages based on their appearances.\n\nThe man on the left appears to",
+          "score": 0.0
+        },
+        {
+          "id": "42",
+          "truth": "8",
+          "prediction": "0",
+          "score": 0.0
+        },
+        {
+          "id": "43",
+          "truth": "May",
+          "prediction": "C",
+          "score": 0.0
+        },
+        {
+          "id": "44",
+          "truth": "18",
+          "prediction": "To calculate the total cost, we need to multiply the price per kilogram by the number of kilograms for each type of bead.\n\nFor oval beads:\nPrice per",
+          "score": 0.0
+        },
+        {
+          "id": "45",
+          "truth": "-3",
+          "prediction": "To find the rate of change between August and September, we need to calculate the difference in waiting times between these two months.\n\nWaiting time in August = 1",
+          "score": 0.0
+        },
+        {
+          "id": "46",
+          "truth": "Adults spider population would decrease",
+          "prediction": "Answer:C",
+          "score": 0.0
+        },
+        {
+          "id": "47",
+          "truth": "6",
+          "prediction": "5",
+          "score": 0.0
+        },
+        {
+          "id": "48",
+          "truth": "38",
+          "prediction": "To find \\( m \\angle 3 \\), we need to use the properties of right triangles and the given angles.\n\n1. **Identify the right angles",
+          "score": 0.0
+        },
+        {
+          "id": "49",
+          "truth": "0",
+          "prediction": "The sign in the corner has the word \"ONE\" written on it. The sum of the digits on either end of the sign is:\n\n1 + 0",
+          "score": 1.0
+        },
+        {
+          "id": "50",
+          "truth": "The population of predatory insects would decrease.",
+          "prediction": "Answer:D",
+          "score": 0.0
+        }
+      ]
+    },
+    {
+      "benchmark": "ChartQA-test",
+      "kind": "chartqa",
+      "samples": 50,
+      "accuracy": 0.6,
+      "elapsed_s": 76.93,
+      "items": [
+        {
+          "id": "0",
+          "truth": [
+            "14"
+          ],
+          "prediction": "12",
+          "score": 0.0
+        },
+        {
+          "id": "1",
+          "truth": [
+            "0.57"
+          ],
+          "prediction": "0.4",
+          "score": 0.0
+        },
+        {
+          "id": "2",
+          "truth": [
+            "3"
+          ],
+          "prediction": "3",
+          "score": 1.0
+        },
+        {
+          "id": "3",
+          "truth": [
+            "No"
+          ],
+          "prediction": "No",
+          "score": 1.0
+        },
+        {
+          "id": "4",
+          "truth": [
+            "23"
+          ],
+          "prediction": "23",
+          "score": 1.0
+        },
+        {
+          "id": "5",
+          "truth": [
+            "6"
+          ],
+          "prediction": "6",
+          "score": 1.0
+        },
+        {
+          "id": "6",
+          "truth": [
+            "62"
+          ],
+          "prediction": "62",
+          "score": 1.0
+        },
+        {
+          "id": "7",
+          "truth": [
+            "Yes"
+          ],
+          "prediction": "No",
+          "score": 0.0
+        },
+        {
+          "id": "8",
+          "truth": [
+            "Inspired"
+          ],
+          "prediction": "Inspired",
+          "score": 1.0
+        },
+        {
+          "id": "9",
+          "truth": [
+            "0.03"
+          ],
+          "prediction": "3",
+          "score": 0.0
+        },
+        {
+          "id": "10",
+          "truth": [
+            "1"
+          ],
+          "prediction": "1",
+          "score": 1.0
+        },
+        {
+          "id": "11",
+          "truth": [
+            "0.08"
+          ],
+          "prediction": "0.08",
+          "score": 1.0
+        },
+        {
+          "id": "12",
+          "truth": [
+            "17"
+          ],
+          "prediction": "17",
+          "score": 1.0
+        },
+        {
+          "id": "13",
+          "truth": [
+            "21.6"
+          ],
+          "prediction": "23",
+          "score": 0.0
+        },
+        {
+          "id": "14",
+          "truth": [
+            "2"
+          ],
+          "prediction": "2",
+          "score": 1.0
+        },
+        {
+          "id": "15",
+          "truth": [
+            "2"
+          ],
+          "prediction": "2",
+          "score": 1.0
+        },
+        {
+          "id": "16",
+          "truth": [
+            "2014"
+          ],
+          "prediction": "2014",
+          "score": 1.0
+        },
+        {
+          "id": "17",
+          "truth": [
+            "2011"
+          ],
+          "prediction": "2013",
+          "score": 0.0
+        },
+        {
+          "id": "18",
+          "truth": [
+            "1"
+          ],
+          "prediction": "1",
+          "score": 1.0
+        },
+        {
+          "id": "19",
+          "truth": [
+            "No"
+          ],
+          "prediction": "Yes",
+          "score": 0.0
+        },
+        {
+          "id": "20",
+          "truth": [
+            "green line"
+          ],
+          "prediction": "(ILO)",
+          "score": 0.0
+        },
+        {
+          "id": "21",
+          "truth": [
+            "2008"
+          ],
+          "prediction": "2012",
+          "score": 0.0
+        },
+        {
+          "id": "22",
+          "truth": [
+            "29"
+          ],
+          "prediction": "29",
+          "score": 1.0
+        },
+        {
+          "id": "23",
+          "truth": [
+            "1.216666667"
+          ],
+          "prediction": "0.214814815",
+          "score": 0.0
+        },
+        {
+          "id": "24",
+          "truth": [
+            "Yes"
+          ],
+          "prediction": "Yes",
+          "score": 1.0
+        },
+        {
+          "id": "25",
+          "truth": [
+            "Yes"
+          ],
+          "prediction": "Yes",
+          "score": 1.0
+        },
+        {
+          "id": "26",
+          "truth": [
+            "80"
+          ],
+          "prediction": "80",
+          "score": 1.0
+        },
+        {
+          "id": "27",
+          "truth": [
+            "77"
+          ],
+          "prediction": "77",
+          "score": 1.0
+        },
+        {
+          "id": "28",
+          "truth": [
+            "0.6"
+          ],
+          "prediction": "8",
+          "score": 0.0
+        },
+        {
+          "id": "29",
+          "truth": [
+            "61"
+          ],
+          "prediction": "52",
+          "score": 0.0
+        },
+        {
+          "id": "30",
+          "truth": [
+            "13"
+          ],
+          "prediction": "13",
+          "score": 1.0
+        },
+        {
+          "id": "31",
+          "truth": [
+            "5"
+          ],
+          "prediction": "4",
+          "score": 0.0
+        },
+        {
+          "id": "32",
+          "truth": [
+            "24"
+          ],
+          "prediction": "21",
+          "score": 0.0
+        },
+        {
+          "id": "33",
+          "truth": [
+            "No"
+          ],
+          "prediction": "Yes",
+          "score": 0.0
+        },
+        {
+          "id": "34",
+          "truth": [
+            "Italy"
+          ],
+          "prediction": "Italy",
+          "score": 1.0
+        },
+        {
+          "id": "35",
+          "truth": [
+            "Mexico"
+          ],
+          "prediction": "Mexico",
+          "score": 1.0
+        },
+        {
+          "id": "36",
+          "truth": [
+            "33"
+          ],
+          "prediction": "33",
+          "score": 1.0
+        },
+        {
+          "id": "37",
+          "truth": [
+            "Over 30 mins"
+          ],
+          "prediction": "Over 30 mins",
+          "score": 1.0
+        },
+        {
+          "id": "38",
+          "truth": [
+            "4"
+          ],
+          "prediction": "4",
+          "score": 1.0
+        },
+        {
+          "id": "39",
+          "truth": [
+            "22"
+          ],
+          "prediction": "23",
+          "score": 0.0
+        },
+        {
+          "id": "40",
+          "truth": [
+            "92"
+          ],
+          "prediction": "92",
+          "score": 1.0
+        },
+        {
+          "id": "41",
+          "truth": [
+            "96"
+          ],
+          "prediction": "72",
+          "score": 0.0
+        },
+        {
+          "id": "42",
+          "truth": [
+            "21"
+          ],
+          "prediction": "21",
+          "score": 1.0
+        },
+        {
+          "id": "43",
+          "truth": [
+            "12"
+          ],
+          "prediction": "2",
+          "score": 0.0
+        },
+        {
+          "id": "44",
+          "truth": [
+            "2009"
+          ],
+          "prediction": "2009",
+          "score": 1.0
+        },
+        {
+          "id": "45",
+          "truth": [
+            "28.6"
+          ],
+          "prediction": "29.6",
+          "score": 0.0
+        },
+        {
+          "id": "46",
+          "truth": [
+            "68"
+          ],
+          "prediction": "68",
+          "score": 1.0
+        },
+        {
+          "id": "47",
+          "truth": [
+            "2019"
+          ],
+          "prediction": "2019",
+          "score": 1.0
+        },
+        {
+          "id": "48",
+          "truth": [
+            "83"
+          ],
+          "prediction": "83",
+          "score": 1.0
+        },
+        {
+          "id": "49",
+          "truth": [
+            "2.13"
+          ],
+          "prediction": "0.7143",
+          "score": 0.0
+        }
+      ]
+    },
+    {
+      "benchmark": "HumanEval",
+      "kind": "humaneval",
+      "samples": 30,
+      "passed": 25,
+      "pass_at_1": 0.8333333333333334,
+      "elapsed_s": 820.69,
+      "items": [
+        {
+          "id": "HumanEval/0",
+          "passed": true,
+          "detail": "",
+          "output": "```python\nfrom typing import List\n\ndef has_close_elements(numbers: List[float], threshold: float) -> bool:\n    \"\"\"\n    Check if in given list of numbers, are any two numbers closer to each other than\n    given threshold.\n    \"\"\"\n    # Sort the list to make it easier to check adjacent elements\n    sorted_numbers = sorted(numbers)\n\n    for i in range(len(sorted_numbers) - 1):\n        if sorted_numbers[i + 1] - sorted_numbers[i] < threshold:\n            return True\n\n    return False\n```"
+        },
+        {
+          "id": "HumanEval/1",
+          "passed": true,
+          "detail": "",
+          "output": "```python\nfrom typing import List\n\ndef separate_paren_groups(paren_string: str) -> List[str]:\n    result = []\n    current_group = \"\"\n    stack = []\n\n    for char in paren_string.replace(\" \", \"\"):\n        if char == '(':\n            stack.append(char)\n            current_group += char\n        elif char == ')':\n            stack.pop()\n            current_group += char\n            if not stack:\n                result.append(current_group)\n                current_group = \"\"\n\n    return result\n```"
+        },
+        {
+          "id": "HumanEval/2",
+          "passed": true,
+          "detail": "",
+          "output": "```python\ndef truncate_number(number: float) -> float:\n    return number - int(number)\n```"
+        },
+        {
+          "id": "HumanEval/3",
+          "passed": true,
+          "detail": "",
+          "output": "```python\nfrom typing import List\n\ndef below_zero(operations: List[int]) -> bool:\n    balance = 0\n    for operation in operations:\n        balance += operation\n        if balance < 0:\n            return True\n    return False\n```"
+        },
+        {
+          "id": "HumanEval/4",
+          "passed": true,
+          "detail": "",
+          "output": "```python\nfrom typing import *\nimport numpy as np\n\ndef mean_absolute_deviation(numbers: List[float]) -> float:\n    mean = np.mean(numbers)\n    deviations = [abs(x - mean) for x in numbers]\n    mad = np.mean(deviations)\n    return mad\n```"
+        },
+        {
+          "id": "HumanEval/5",
+          "passed": true,
+          "detail": "",
+          "output": "```python\nfrom typing import List\n\ndef intersperse(numbers: List[int], delimeter: int) -> List[int]:\n    if not numbers:\n        return []\n\n    result = [numbers[0]]\n    for i in range(1, len(numbers)):\n        result.append(delimeter)\n        result.append(numbers[i])\n\n    return result\n```"
+        },
+        {
+          "id": "HumanEval/6",
+          "passed": true,
+          "detail": "",
+          "output": "```python\nfrom typing import List\n\ndef parse_nested_parens(paren_string: str) -> List[int]:\n    def max_depth(s: str) -> int:\n        depth = max_depth_stack = 0\n        for char in s:\n            if char == '(':\n                depth += 1\n                max_depth_stack = max(max_depth_stack, depth)\n            elif char == ')':\n                depth -= 1\n        return max_depth_stack\n\n    return [max_depth(group) for group in paren_string.split()]\n```"
+        },
+        {
+          "id": "HumanEval/7",
+          "passed": true,
+          "detail": "",
+          "output": "```python\nfrom typing import *\n\ndef filter_by_substring(strings: List[str], substring: str) -> List[str]:\n    return [s for s in strings if substring in s]\n```"
+        },
+        {
+          "id": "HumanEval/8",
+          "passed": true,
+          "detail": "",
+          "output": "```python\nfrom typing import *\nfrom functools import reduce\n\ndef sum_product(numbers: List[int]) -> Tuple[int, int]:\n    if not numbers:\n        return (0, 1)\n\n    sum_of_numbers = reduce(lambda x, y: x + y, numbers)\n    product_of_numbers = reduce(lambda x, y: x * y, numbers)\n\n    return (sum_of_numbers, product_of_numbers)\n```"
+        },
+        {
+          "id": "HumanEval/9",
+          "passed": true,
+          "detail": "",
+          "output": "```python\nfrom typing import *\nfrom itertools import accumulate\n\ndef rolling_max(numbers: List[int]) -> List[int]:\n    return list(accumulate(numbers, max))\n```"
+        },
+        {
+          "id": "HumanEval/10",
+          "passed": false,
+          "detail": "  File \"C:\\Users\\tandu\\AppData\\Local\\Temp\\tmpmffryrkx.py\", line 1\n    ```python\n    ^\nSyntaxError: invalid syntax\n",
+          "output": "```python\ndef make_palindrome(string: str) -> str:\n    \"\"\" Find the shortest palindrome that begins with a supplied string.\n    Algorithm idea is simple:\n    - Find the longest postfix of supplied string that is a palindrome.\n    - Append to the end of the string reverse of a string prefix that comes before the palindromic suffix.\n    >>> make_palindrome('')\n    ''\n    >>> make_palindrome('cat')\n    'catac'\n    >>> make_palindrome('cata')\n    'catac'\n    \"\"\"\n    if not string:\n        return \"\"\n"
+        },
+        {
+          "id": "HumanEval/11",
+          "passed": false,
+          "detail": "00', '101010') == '010010'\n           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\tandu\\AppData\\Local\\Temp\\tmplrk3ikyy.py\", line 9, in string_xor\n    xor_result = ''.join(bit for bit in zip_longest(a, b, fillvalue='0') if bit != '0')\nTypeError: sequence item 0: expected str instance, tuple found\n",
+          "output": "```python\nfrom typing import *\nfrom itertools import zip_longest\n\ndef string_xor(a: str, b: str) -> str:\n    # Ensure both strings have the same length by padding with zeros if necessary\n    a = a.zfill(len(b))\n    \n    # Use zip_longest to handle cases where one string is longer than the other\n    xor_result = ''.join(bit for bit in zip_longest(a, b, fillvalue='0') if bit != '0')\n    \n    return xor_result\n```"
+        },
+        {
+          "id": "HumanEval/12",
+          "passed": true,
+          "detail": "",
+          "output": "```python\nfrom typing import *\n\ndef longest(strings: List[str]) -> Optional[str]:\n    if not strings:\n        return None\n\n    max_length = len(strings[0])\n    longest_string = strings[0]\n\n    for string in strings[1:]:\n        if len(string) > max_length:\n            max_length = len(string)\n            longest_string = string\n\n    return longest_string\n```"
+        },
+        {
+          "id": "HumanEval/13",
+          "passed": true,
+          "detail": "1\n5\n",
+          "output": "```python\ndef greatest_common_divisor(a: int, b: int) -> int:\n    while b:\n        a, b = b, a % b\n    return a\n\n# Test cases\nprint(greatest_common_divisor(3, 5))  # Output: 1\nprint(greatest_common_divisor(25, 15))  # Output: 5\n```"
+        },
+        {
+          "id": "HumanEval/14",
+          "passed": true,
+          "detail": "",
+          "output": "```python\nfrom typing import *\n\ndef all_prefixes(string: str) -> List[str]:\n    return [string[:i] for i in range(1, len(string) + 1)]\n```"
+        },
+        {
+          "id": "HumanEval/15",
+          "passed": true,
+          "detail": "",
+          "output": "```python\ndef string_sequence(n: int) -> str:\n    return \" \".join(map(str, range(n + 1)))\n```"
+        },
+        {
+          "id": "HumanEval/16",
+          "passed": true,
+          "detail": "",
+          "output": "```python\ndef count_distinct_characters(string: str) -> int:\n    return len(set(string.lower()))\n```"
+        },
+        {
+          "id": "HumanEval/17",
+          "passed": false,
+          "detail": "\\AppData\\Local\\Temp\\tmpyr8b1cps.py\", line 29, in <module>\n    check(parse_music)\n    ~~~~~^^^^^^^^^^^^^\n  File \"C:\\Users\\tandu\\AppData\\Local\\Temp\\tmpyr8b1cps.py\", line 25, in check\n    assert candidate('.| .| .| .|') == [1, 1, 1, 1]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+          "output": "```python\nfrom typing import List\n\ndef parse_music(music_string: str) -> List[int]:\n    result = []\n    for char in music_string:\n        if char == 'o':\n            result.append(4)\n        elif char == 'o|':\n            result.append(2)\n        elif char == '.|':\n            result.append(1)\n    return result\n```"
+        },
+        {
+          "id": "HumanEval/18",
+          "passed": true,
+          "detail": "",
+          "output": "```python\ndef how_many_times(string: str, substring: str) -> int:\n    if not string or not substring:\n        return 0\n\n    count = 0\n    for i in range(len(string)):\n        if string[i:].startswith(substring):\n            count += 1\n    return count\n```"
+        },
+        {
+          "id": "HumanEval/19",
+          "passed": false,
+          "detail": "  File \"C:\\Users\\tandu\\AppData\\Local\\Temp\\tmpv7okn7zu.py\", line 1\n    ```python\n    ^\nSyntaxError: invalid syntax\n",
+          "output": "```python\nfrom typing import List\n\ndef sort_numbers(numbers: str) -> str:\n    \"\"\" Input is a space-delimited string of numberals from 'zero' to 'nine'.\n    Valid choices are 'zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight' and 'nine'.\n    Return the string with numbers sorted from smallest to largest\n    >>> sort_numbers('three one five')\n    'one three five'\n    \"\"\"\n    # Split the input string into individual number strings\n    num_strings = numbers.split()\n    \n    # Cre"
+        },
+        {
+          "id": "HumanEval/20",
+          "passed": true,
+          "detail": "",
+          "output": "```python\nfrom typing import List, Tuple\n\ndef find_closest_elements(numbers: List[float]) -> Tuple[float, float]:\n    # Sort the list to make it easier to find the closest elements\n    sorted_numbers = sorted(numbers)\n\n    # Initialize variables to store the closest elements\n    closest_pair = None\n\n    # Iterate through the sorted list to find the closest pair\n    for i in range(len(sorted_numbers) - 1):\n        current_distance = abs(sorted_numbers[i] - sorted_numbers[i + 1])\n        if closes"
+        },
+        {
+          "id": "HumanEval/21",
+          "passed": false,
+          "detail": "  File \"C:\\Users\\tandu\\AppData\\Local\\Temp\\tmphixjmswy.py\", line 11\n    ```python\n    ^\nSyntaxError: invalid syntax\n",
+          "output": "```python\nfrom typing import *\nfrom typing import *\nfrom typing import *\nfrom typing import *\nfrom typing import *\nfrom typing import *\nfrom typing import *\nfrom typing import *\nfrom typing import *\nfrom typing import *\nfrom typing import *\nfrom typing import *\nfrom typing import *\nfrom typing import *\nfrom typing import *\nfrom typing import *\nfrom typing import *\nfrom typing import *\nfrom typing import *\nfrom typing import *\nfrom typing import *\nfrom typing import *\nfrom typing import *\nfrom ty"
+        },
+        {
+          "id": "HumanEval/22",
+          "passed": true,
+          "detail": "",
+          "output": "```python\nfrom typing import *\nfrom typing import *\n\ndef filter_integers(values: List[Any]) -> List[int]:\n    return [value for value in values if isinstance(value, int)]\n```"
+        },
+        {
+          "id": "HumanEval/23",
+          "passed": true,
+          "detail": "",
+          "output": "```python\ndef strlen(string: str) -> int:\n    return len(string)\n```"
+        },
+        {
+          "id": "HumanEval/24",
+          "passed": true,
+          "detail": "5\n14\n15\n",
+          "output": "```python\ndef largest_divisor(n: int) -> int:\n    for i in range(n // 2, 0, -1):\n        if n % i == 0:\n            return i\n    return 1\n\n# Test cases\nprint(largest_divisor(15))  # Output: 5\nprint(largest_divisor(28))  # Output: 7\nprint(largest_divisor(30))  # Output: 15\n```"
+        },
+        {
+          "id": "HumanEval/25",
+          "passed": true,
+          "detail": "",
+          "output": "```python\nfrom typing import *\nfrom math import sqrt\n\ndef factorize(n: int) -> List[int]:\n    factors = []\n    # Divide n by 2 and add the count of 2s to the factors list\n    while n % 2 == 0:\n        factors.append(2)\n        n //= 2\n    \n    # Check for odd factors starting from 3\n    for i in range(3, int(sqrt(n)) + 1, 2):\n        while n % i == 0:\n            factors.append(i)\n            n //= i\n    \n    # If n is a prime number greater than 2\n    if n > 2:\n        factors.append(n)\n    \n  "
+        },
+        {
+          "id": "HumanEval/26",
+          "passed": true,
+          "detail": "",
+          "output": "```python\nfrom typing import *\nfrom collections import *\n\ndef remove_duplicates(numbers: List[int]) -> List[int]:\n    # Create a dictionary to count occurrences of each number\n    num_counts = Counter(numbers)\n    \n    # Filter out numbers that occur more than once\n    filtered_numbers = [num for num in numbers if num_counts[num] == 1]\n    \n    return filtered_numbers\n```"
+        },
+        {
+          "id": "HumanEval/27",
+          "passed": true,
+          "detail": "",
+          "output": "```python\ndef flip_case(string: str) -> str:\n    return ''.join(c.upper() if c.islower() else c.lower() for c in string)\n```"
+        },
+        {
+          "id": "HumanEval/28",
+          "passed": true,
+          "detail": "",
+          "output": "```python\nfrom typing import *\n\ndef concatenate(strings: List[str]) -> str:\n    return ''.join(strings)\n```"
+        },
+        {
+          "id": "HumanEval/29",
+          "passed": true,
+          "detail": "",
+          "output": "```python\nfrom typing import *\n\ndef filter_by_prefix(strings: List[str], prefix: str) -> List[str]:\n    return [s for s in strings if s.startswith(prefix)]\n```"
+        }
+      ]
+    },
+    {
+      "benchmark": "HumanEvalPlus",
+      "kind": "humaneval",
+      "samples": 30,
+      "passed": 24,
+      "pass_at_1": 0.8,
+      "elapsed_s": 667.95,
+      "items": [
+        {
+          "id": "HumanEval/0",
+          "passed": true,
+          "detail": "",
+          "output": "```python\nfrom typing import List\n\ndef has_close_elements(numbers: List[float], threshold: float) -> bool:\n    \"\"\"\n    Check if in given list of numbers, are any two numbers closer to each other than\n    given threshold.\n    \"\"\"\n    # Sort the list to make it easier to check adjacent elements\n    sorted_numbers = sorted(numbers)\n\n    for i in range(len(sorted_numbers) - 1):\n        if sorted_numbers[i + 1] - sorted_numbers[i] < threshold:\n            return True\n\n    return False\n```"
+        },
+        {
+          "id": "HumanEval/1",
+          "passed": true,
+          "detail": "",
+          "output": "```python\nfrom typing import List\n\ndef separate_paren_groups(paren_string: str) -> List[str]:\n    result = []\n    current_group = \"\"\n    stack = []\n\n    for char in paren_string.replace(\" \", \"\"):\n        if char == '(':\n            stack.append(char)\n            current_group += char\n        elif char == ')':\n            stack.pop()\n            current_group += char\n            if not stack:\n                result.append(current_group)\n                current_group = \"\"\n\n    return result\n```"
+        },
+        {
+          "id": "HumanEval/2",
+          "passed": true,
+          "detail": "",
+          "output": "```python\ndef truncate_number(number: float) -> float:\n    return number - int(number)\n```"
+        },
+        {
+          "id": "HumanEval/3",
+          "passed": true,
+          "detail": "",
+          "output": "```python\nfrom typing import List\n\ndef below_zero(operations: List[int]) -> bool:\n    balance = 0\n    for operation in operations:\n        balance += operation\n        if balance < 0:\n            return True\n    return False\n```"
+        },
+        {
+          "id": "HumanEval/4",
+          "passed": true,
+          "detail": "",
+          "output": "```python\nfrom typing import *\nimport numpy as np\n\ndef mean_absolute_deviation(numbers: List[float]) -> float:\n    mean = np.mean(numbers)\n    deviations = [abs(x - mean) for x in numbers]\n    mad = np.mean(deviations)\n    return mad\n```"
+        },
+        {
+          "id": "HumanEval/5",
+          "passed": true,
+          "detail": "",
+          "output": "```python\nfrom typing import List\n\ndef intersperse(numbers: List[int], delimeter: int) -> List[int]:\n    if not numbers:\n        return []\n\n    result = [numbers[0]]\n    for i in range(1, len(numbers)):\n        result.append(delimeter)\n        result.append(numbers[i])\n\n    return result\n```"
+        },
+        {
+          "id": "HumanEval/6",
+          "passed": true,
+          "detail": "",
+          "output": "```python\nfrom typing import List\n\ndef parse_nested_parens(paren_string: str) -> List[int]:\n    def max_depth(s: str) -> int:\n        depth = max_depth_stack = 0\n        for char in s:\n            if char == '(':\n                depth += 1\n                max_depth_stack = max(max_depth_stack, depth)\n            elif char == ')':\n                depth -= 1\n        return max_depth_stack\n\n    return [max_depth(group) for group in paren_string.split()]\n```"
+        },
+        {
+          "id": "HumanEval/7",
+          "passed": true,
+          "detail": "",
+          "output": "```python\nfrom typing import *\n\ndef filter_by_substring(strings: List[str], substring: str) -> List[str]:\n    return [s for s in strings if substring in s]\n```"
+        },
+        {
+          "id": "HumanEval/8",
+          "passed": true,
+          "detail": "",
+          "output": "```python\nfrom typing import *\nfrom functools import reduce\n\ndef sum_product(numbers: List[int]) -> Tuple[int, int]:\n    if not numbers:\n        return (0, 1)\n\n    sum_of_numbers = reduce(lambda x, y: x + y, numbers)\n    product_of_numbers = reduce(lambda x, y: x * y, numbers)\n\n    return (sum_of_numbers, product_of_numbers)\n```"
+        },
+        {
+          "id": "HumanEval/9",
+          "passed": true,
+          "detail": "",
+          "output": "```python\nfrom typing import *\nfrom itertools import accumulate\n\ndef rolling_max(numbers: List[int]) -> List[int]:\n    return list(accumulate(numbers, max))\n```"
+        },
+        {
+          "id": "HumanEval/10",
+          "passed": false,
+          "detail": "  File \"C:\\Users\\tandu\\AppData\\Local\\Temp\\tmp0zof3o_h.py\", line 1\n    ```python\n    ^\nSyntaxError: invalid syntax\n",
+          "output": "```python\ndef make_palindrome(string: str) -> str:\n    \"\"\" Find the shortest palindrome that begins with a supplied string.\n    Algorithm idea is simple:\n    - Find the longest postfix of supplied string that is a palindrome.\n    - Append to the end of the string reverse of a string prefix that comes before the palindromic suffix.\n    >>> make_palindrome('')\n    ''\n    >>> make_palindrome('cat')\n    'catac'\n    >>> make_palindrome('cata')\n    'catac'\n    \"\"\"\n    if not string:\n        return \"\"\n"
+        },
+        {
+          "id": "HumanEval/11",
+          "passed": false,
+          "detail": "   assertion(candidate(*inp), exp, 0)\n              ~~~~~~~~~^^^^^^\n  File \"C:\\Users\\tandu\\AppData\\Local\\Temp\\tmp5okif885.py\", line 9, in string_xor\n    xor_result = ''.join(bit for bit in zip_longest(a, b, fillvalue='0') if bit != '0')\nTypeError: sequence item 0: expected str instance, tuple found\n",
+          "output": "```python\nfrom typing import *\nfrom itertools import zip_longest\n\ndef string_xor(a: str, b: str) -> str:\n    # Ensure both strings have the same length by padding with zeros if necessary\n    a = a.zfill(len(b))\n    \n    # Use zip_longest to handle cases where one string is longer than the other\n    xor_result = ''.join(bit for bit in zip_longest(a, b, fillvalue='0') if bit != '0')\n    \n    return xor_result\n```"
+        },
+        {
+          "id": "HumanEval/12",
+          "passed": true,
+          "detail": "",
+          "output": "```python\nfrom typing import *\n\ndef longest(strings: List[str]) -> Optional[str]:\n    if not strings:\n        return None\n\n    max_length = len(strings[0])\n    longest_string = strings[0]\n\n    for string in strings[1:]:\n        if len(string) > max_length:\n            max_length = len(string)\n            longest_string = string\n\n    return longest_string\n```"
+        },
+        {
+          "id": "HumanEval/13",
+          "passed": true,
+          "detail": "1\n5\n",
+          "output": "```python\ndef greatest_common_divisor(a: int, b: int) -> int:\n    while b:\n        a, b = b, a % b\n    return a\n\n# Test cases\nprint(greatest_common_divisor(3, 5))  # Output: 1\nprint(greatest_common_divisor(25, 15))  # Output: 5\n```"
+        },
+        {
+          "id": "HumanEval/14",
+          "passed": true,
+          "detail": "",
+          "output": "```python\nfrom typing import *\n\ndef all_prefixes(string: str) -> List[str]:\n    return [string[:i] for i in range(1, len(string) + 1)]\n```"
+        },
+        {
+          "id": "HumanEval/15",
+          "passed": true,
+          "detail": "",
+          "output": "```python\ndef string_sequence(n: int) -> str:\n    return \" \".join(map(str, range(n + 1)))\n```"
+        },
+        {
+          "id": "HumanEval/16",
+          "passed": true,
+          "detail": "",
+          "output": "```python\ndef count_distinct_characters(string: str) -> int:\n    return len(set(string.lower()))\n```"
+        },
+        {
+          "id": "HumanEval/17",
+          "passed": false,
+          "detail": "^^\n  File \"C:\\Users\\tandu\\AppData\\Local\\Temp\\tmpozliraaz.py\", line 44, in check\n    assertion(candidate(*inp), exp, 0)\n    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\tandu\\AppData\\Local\\Temp\\tmpozliraaz.py\", line 37, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError\n",
+          "output": "```python\nfrom typing import List\n\ndef parse_music(music_string: str) -> List[int]:\n    result = []\n    for char in music_string:\n        if char == 'o':\n            result.append(4)\n        elif char == 'o|':\n            result.append(2)\n        elif char == '.|':\n            result.append(1)\n    return result\n```"
+        },
+        {
+          "id": "HumanEval/18",
+          "passed": true,
+          "detail": "",
+          "output": "```python\ndef how_many_times(string: str, substring: str) -> int:\n    if not string or not substring:\n        return 0\n\n    count = 0\n    for i in range(len(string)):\n        if string[i:].startswith(substring):\n            count += 1\n    return count\n```"
+        },
+        {
+          "id": "HumanEval/19",
+          "passed": false,
+          "detail": "  File \"C:\\Users\\tandu\\AppData\\Local\\Temp\\tmpnk6r83mz.py\", line 1\n    ```python\n    ^\nSyntaxError: invalid syntax\n",
+          "output": "```python\nfrom typing import List\n\ndef sort_numbers(numbers: str) -> str:\n    \"\"\" Input is a space-delimited string of numberals from 'zero' to 'nine'.\n    Valid choices are 'zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight' and 'nine'.\n    Return the string with numbers sorted from smallest to largest\n    >>> sort_numbers('three one five')\n    'one three five'\n    \"\"\"\n    # Split the input string into individual number strings\n    num_strings = numbers.split()\n    \n    # Cre"
+        },
+        {
+          "id": "HumanEval/20",
+          "passed": true,
+          "detail": "",
+          "output": "```python\nfrom typing import List, Tuple\n\ndef find_closest_elements(numbers: List[float]) -> Tuple[float, float]:\n    # Sort the list to make it easier to find the closest elements\n    sorted_numbers = sorted(numbers)\n\n    # Initialize variables to store the closest elements\n    closest_pair = None\n\n    # Iterate through the sorted list to find the closest pair\n    for i in range(len(sorted_numbers) - 1):\n        current_distance = abs(sorted_numbers[i] - sorted_numbers[i + 1])\n        if closes"
+        },
+        {
+          "id": "HumanEval/21",
+          "passed": false,
+          "detail": "  File \"C:\\Users\\tandu\\AppData\\Local\\Temp\\tmpdkv0we98.py\", line 11\n    ```python\n    ^\nSyntaxError: invalid syntax\n",
+          "output": "```python\nfrom typing import *\nfrom typing import *\nfrom typing import *\nfrom typing import *\nfrom typing import *\nfrom typing import *\nfrom typing import *\nfrom typing import *\nfrom typing import *\nfrom typing import *\nfrom typing import *\nfrom typing import *\nfrom typing import *\nfrom typing import *\nfrom typing import *\nfrom typing import *\nfrom typing import *\nfrom typing import *\nfrom typing import *\nfrom typing import *\nfrom typing import *\nfrom typing import *\nfrom typing import *\nfrom ty"
+        },
+        {
+          "id": "HumanEval/22",
+          "passed": false,
+          "detail": "^^\n  File \"C:\\Users\\tandu\\AppData\\Local\\Temp\\tmp1tn1w0uh.py\", line 37, in check\n    assertion(candidate(*inp), exp, 0)\n    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\tandu\\AppData\\Local\\Temp\\tmp1tn1w0uh.py\", line 30, in assertion\n    assert exact_match\n           ^^^^^^^^^^^\nAssertionError\n",
+          "output": "```python\nfrom typing import *\nfrom typing import *\n\ndef filter_integers(values: List[Any]) -> List[int]:\n    return [value for value in values if isinstance(value, int)]\n```"
+        },
+        {
+          "id": "HumanEval/23",
+          "passed": true,
+          "detail": "",
+          "output": "```python\ndef strlen(string: str) -> int:\n    return len(string)\n```"
+        },
+        {
+          "id": "HumanEval/24",
+          "passed": true,
+          "detail": "5\n14\n15\n",
+          "output": "```python\ndef largest_divisor(n: int) -> int:\n    for i in range(n // 2, 0, -1):\n        if n % i == 0:\n            return i\n    return 1\n\n# Test cases\nprint(largest_divisor(15))  # Output: 5\nprint(largest_divisor(28))  # Output: 7\nprint(largest_divisor(30))  # Output: 15\n```"
+        },
+        {
+          "id": "HumanEval/25",
+          "passed": true,
+          "detail": "",
+          "output": "```python\nfrom typing import *\nfrom math import sqrt\n\ndef factorize(n: int) -> List[int]:\n    factors = []\n    # Divide n by 2 and add the count of 2s to the factors list\n    while n % 2 == 0:\n        factors.append(2)\n        n //= 2\n    \n    # Check for odd factors starting from 3\n    for i in range(3, int(sqrt(n)) + 1, 2):\n        while n % i == 0:\n            factors.append(i)\n            n //= i\n    \n    # If n is a prime number greater than 2\n    if n > 2:\n        factors.append(n)\n    \n  "
+        },
+        {
+          "id": "HumanEval/26",
+          "passed": true,
+          "detail": "",
+          "output": "```python\nfrom typing import *\nfrom collections import *\n\ndef remove_duplicates(numbers: List[int]) -> List[int]:\n    # Create a dictionary to count occurrences of each number\n    num_counts = Counter(numbers)\n    \n    # Filter out numbers that occur more than once\n    filtered_numbers = [num for num in numbers if num_counts[num] == 1]\n    \n    return filtered_numbers\n```"
+        },
+        {
+          "id": "HumanEval/27",
+          "passed": true,
+          "detail": "",
+          "output": "```python\ndef flip_case(string: str) -> str:\n    return ''.join(c.upper() if c.islower() else c.lower() for c in string)\n```"
+        },
+        {
+          "id": "HumanEval/28",
+          "passed": true,
+          "detail": "",
+          "output": "```python\nfrom typing import *\n\ndef concatenate(strings: List[str]) -> str:\n    return ''.join(strings)\n```"
+        },
+        {
+          "id": "HumanEval/29",
+          "passed": true,
+          "detail": "",
+          "output": "```python\nfrom typing import *\n\ndef filter_by_prefix(strings: List[str], prefix: str) -> List[str]:\n    return [s for s in strings if s.startswith(prefix)]\n```"
+        }
+      ]
+    },
+    {
+      "benchmark": "MBPP-sanitized-test",
+      "kind": "mbpp",
+      "samples": 30,
+      "passed": 15,
+      "pass_at_1": 0.5,
+      "elapsed_s": 604.26,
+      "items": [
+        {
+          "id": "11",
+          "passed": false,
+          "detail": "Traceback (most recent call last):\n  File \"C:\\Users\\tandu\\AppData\\Local\\Temp\\tmpbcrhgitb.py\", line 16, in <module>\n    assert remove_Occ(\"hello\",\"l\") == \"heo\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+          "output": "```python\ndef remove_Occ(s, char):\n    # Remove first occurrence\n    s = s.replace(char, '', 1)\n    \n    # Remove last occurrence\n    s = s.rstrip(char)\n    \n    return s\n\n# Example usage:\ns = \"Hello World!\"\nchar = 'o'\nnew_s = remove_Occ(s, char)\nprint(new_s)  # Output: \"Hell World!\"\n```"
+        },
+        {
+          "id": "12",
+          "passed": false,
+          "detail": "recent call last):\n  File \"C:\\Users\\tandu\\AppData\\Local\\Temp\\tmp0sdiunv7.py\", line 10, in <module>\n    assert sort_matrix([[1, 2, 3], [2, 4, 5], [1, 1, 1]])==[[1, 1, 1], [1, 2, 3], [2, 4, 5]]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+          "output": "```python\ndef sort_matrix(matrix):\n    # Calculate the sum of each row\n    row_sums = [sum(row) for row in matrix]\n    \n    # Sort the matrix based on the row sums\n    sorted_matrix = sorted(matrix, key=lambda x: row_sums.index(sum(x)))\n    \n    return sorted_matrix\n```"
+        },
+        {
+          "id": "14",
+          "passed": false,
+          "detail": "Traceback (most recent call last):\n  File \"C:\\Users\\tandu\\AppData\\Local\\Temp\\tmp356o4ew4.py\", line 11, in <module>\n    assert find_Volume(10,8,6) == 240\n           ^^^^^^^^^^^\nNameError: name 'find_Volume' is not defined. Did you mean: 'find_volume'?\n",
+          "output": "```python\ndef find_volume(length, width, height):\n    return length * width * height\n\n# Example usage:\nlength = 5\nwidth = 3\nheight = 2\nvolume = find_volume(length, width, height)\nprint(\"The volume of the triangular prism is:\", volume)\n```"
+        },
+        {
+          "id": "16",
+          "passed": false,
+          "detail": "bbbc\")==(True)\n           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^\n  File \"C:\\Users\\tandu\\AppData\\Local\\Temp\\tmpva51af0m.py\", line 2, in text_lowercase_underscore\n    return bool(re.match(r'^[a-z]+_[a-z]+$', text))\n                ^^\nNameError: name 're' is not defined. Did you forget to import 're'?\n",
+          "output": "```python\ndef text_lowercase_underscore(text):\n    return bool(re.match(r'^[a-z]+_[a-z]+$', text))\n```"
+        },
+        {
+          "id": "17",
+          "passed": true,
+          "detail": "",
+          "output": "```python\ndef square_perimeter(side_length):\n    return 4 * side_length\n```"
+        },
+        {
+          "id": "18",
+          "passed": false,
+          "detail": "Traceback (most recent call last):\n  File \"C:\\Users\\tandu\\AppData\\Local\\Temp\\tmpt7tvwmrb.py\", line 4, in <module>\n    assert remove_dirty_chars(\"probasscurve\", \"pros\") == 'bacuve'\n           ^^^^^^^^^^^^^^^^^^\nNameError: name 'remove_dirty_chars' is not defined\n",
+          "output": "```python\ndef str_to_list(s1, s2):\n    return ''.join([i for i in s1 if i not in s2])\n```"
+        },
+        {
+          "id": "19",
+          "passed": true,
+          "detail": "",
+          "output": "```python\ndef test_duplicate(arr):\n    return len(set(arr)) != len(arr)\n```"
+        },
+        {
+          "id": "20",
+          "passed": false,
+          "detail": "Traceback (most recent call last):\n  File \"C:\\Users\\tandu\\AppData\\Local\\Temp\\tmpwlrn179l.py\", line 15, in <module>\n    assert is_woodall(383) == True\n           ^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+          "output": "```python\ndef is_woodall(number):\n    # Check if the number is divisible by 3 and 5\n    if number % 3 == 0 and number % 5 == 0:\n        return True\n    else:\n        return False\n\n# Test the function with some sample inputs\nprint(is_woodall(15))  # Expected output: True\nprint(is_woodall(20))  # Expected output: False\nprint(is_woodall(30))  # Expected output: True\nprint(is_woodall(45))  # Expected output: True\nprint(is_woodall(50))  # Expected output: False\n```"
+        },
+        {
+          "id": "56",
+          "passed": false,
+          "detail": "Traceback (most recent call last):\n  File \"C:\\Users\\tandu\\AppData\\Local\\Temp\\tmpawxt7c_z.py\", line 4, in <module>\n    assert check(70) == False\n           ^^^^^\nNameError: name 'check' is not defined\n",
+          "output": "```python\ndef rev(n):\n    return int(str(n)[::-1])\n```"
+        },
+        {
+          "id": "57",
+          "passed": true,
+          "detail": "",
+          "output": "def find_Max_Num(digits):\n    # Convert the list of digits into a string\n    num_str = ''.join(str(digit) for digit in digits)\n    \n    # Sort the string in descending order\n    sorted_num_str = ''.join(sorted(num_str, reverse=True))\n    \n    # Convert the sorted string back into an integer\n    max_num = int(sorted_num_str)\n    \n    return max_num"
+        },
+        {
+          "id": "58",
+          "passed": true,
+          "detail": "",
+          "output": "```python\ndef opposite_Signs(a, b):\n    return a * b < 0\n```"
+        },
+        {
+          "id": "59",
+          "passed": false,
+          "detail": "Traceback (most recent call last):\n  File \"C:\\Users\\tandu\\AppData\\Local\\Temp\\tmpozgk4wui.py\", line 5, in <module>\n    assert is_octagonal(5) == 65\n           ^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+          "output": "```python\ndef is_octagonal(n):\n    # The formula for the nth octagonal number is n(3n - 2)/2\n    return (3 * n + 1) / 2 == int((3 * n + 1) ** 0.5)\n```"
+        },
+        {
+          "id": "61",
+          "passed": false,
+          "detail": "Traceback (most recent call last):\n  File \"C:\\Users\\tandu\\AppData\\Local\\Temp\\tmp6cjx8mei.py\", line 12, in <module>\n    assert count_Substrings('112112') == 6\n           ^^^^^^^^^^^^^^^^\nNameError: name 'count_Substrings' is not defined. Did you mean: 'count_substrings'?\n",
+          "output": "```python\ndef count_substrings(s):\n    n = len(s)\n    count = 0\n    for i in range(n):\n        current_sum = 0\n        for j in range(i, n):\n            current_sum += int(s[j])\n            if current_sum == j - i + 1:\n                count += 1\n    return count\n```"
+        },
+        {
+          "id": "62",
+          "passed": true,
+          "detail": "",
+          "output": "```python\ndef smallest_num(lst):\n    return min(lst)\n```"
+        },
+        {
+          "id": "63",
+          "passed": false,
+          "detail": "Traceback (most recent call last):\n  File \"C:\\Users\\tandu\\AppData\\Local\\Temp\\tmppw7g34qe.py\", line 14, in <module>\n    assert max_difference([(3, 5), (1, 7), (10, 3), (1, 2)]) == 7\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+          "output": "```python\ndef max_difference(tuples):\n    # Sort the tuples based on their second element\n    sorted_tuples = sorted(tuples, key=lambda x: x[1])\n    \n    # Calculate the maximum difference between adjacent elements\n    max_diff = 0\n    for i in range(1, len(sorted_tuples)):\n        diff = sorted_tuples[i][0] - sorted_tuples[i-1][0]\n        if diff > max_diff:\n            max_diff = diff\n    \n    return max_diff\n```"
+        },
+        {
+          "id": "64",
+          "passed": true,
+          "detail": "",
+          "output": "```python\ndef subject_marks(subjects):\n    return sorted(subjects, key=lambda x: x[1])\n```"
+        },
+        {
+          "id": "65",
+          "passed": true,
+          "detail": "",
+          "output": "```python\ndef recursive_list_sum(lst):\n    if not lst:\n        return 0\n    elif isinstance(lst[0], int) or isinstance(lst[0], float):\n        return lst[0] + recursive_list_sum(lst[1:])\n    else:\n        return sum(recursive_list_sum(sub_lst) for sub_lst in lst)\n```"
+        },
+        {
+          "id": "66",
+          "passed": true,
+          "detail": "",
+          "output": "```python\ndef pos_count(lst):\n    return sum(1 for x in lst if x > 0)\n```"
+        },
+        {
+          "id": "67",
+          "passed": false,
+          "detail": "Traceback (most recent call last):\n  File \"C:\\Users\\tandu\\AppData\\Local\\Temp\\tmpqw154m2d.py\", line 17, in <module>\n    assert bell_number(2)==2\n           ^^^^^^^^^^^^^^^^^\nAssertionError\n",
+          "output": "```python\ndef bell_number(n):\n    # Initialize the Bell numbers array with zeros\n    bell = [[0 for _ in range(i + 1)] for i in range(n + 1)]\n    \n    # Base case: There is one way to partition an empty set\n    bell[0][0] = 1\n    \n    # Fill the Bell numbers array using the recurrence relation\n    for k in range(1, n + 1):\n        bell[k][k] = bell[k - 1][k - 1]\n        for j in range(k - 1, 0, -1):\n            bell[k][j] = bell[k][j + 1] + bell[k - 1][j]\n    \n    # The number of ways to partiti"
+        },
+        {
+          "id": "68",
+          "passed": false,
+          "detail": "  File \"C:\\Users\\tandu\\AppData\\Local\\Temp\\tmp9c3xt97h.py\", line 1\n    Certainly! Below is a Python function `is_Monotonic` that checks if an array is monotonic (either non-decreasing or non-increasing).\n             ^\nSyntaxError: invalid syntax\n",
+          "output": "Certainly! Below is a Python function `is_Monotonic` that checks if an array is monotonic (either non-decreasing or non-increasing).\n\n```python\ndef is_Monotonic(arr):\n    # Check if the array is empty or has only one element, which is trivially monotonic\n    if len(arr) <= 1:\n        return True\n    \n    # Determine if the array is increasing or decreasing\n    increasing = all(arr[i] <= arr[i + 1] for i in range(len(arr) - 1))\n    decreasing = all(arr[i] >= arr[i + 1] for i in range(len(arr) - 1"
+        },
+        {
+          "id": "69",
+          "passed": true,
+          "detail": "",
+          "output": "```python\ndef is_sublist(main_list, sub_list):\n    return any(sub_list == main_list[i:i+len(sub_list)] for i in range(len(main_list) - len(sub_list) + 1))\n```"
+        },
+        {
+          "id": "70",
+          "passed": false,
+          "detail": "d_equal_tuple((1, 2), (3, 4, 5), (6)))  # Output: False\n          ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\tandu\\AppData\\Local\\Temp\\tmpx6p755vo.py\", line 2, in find_equal_tuple\n    lengths = [len(t) for t in tuples]\n               ~~~^^^\nTypeError: object of type 'int' has no len()\n",
+          "output": "```python\ndef find_equal_tuple(*tuples):\n    lengths = [len(t) for t in tuples]\n    return len(set(lengths)) == 1\n\n# Example usage:\nprint(find_equal_tuple((1, 2), (3, 4, 5), (6)))  # Output: False\nprint(find_equal_tuple((1,), (2,), (3,)))        # Output: True\n```"
+        },
+        {
+          "id": "71",
+          "passed": true,
+          "detail": "",
+          "output": "```python\ndef comb_sort(arr):\n    if len(arr) <= 1:\n        return arr\n\n    gap = len(arr)\n    swapped = True\n\n    while gap > 1 or swapped:\n        gap //= 2\n        if gap < 1:\n            gap = 1\n        swapped = False\n\n        for i in range(gap, len(arr)):\n            if arr[i - gap] > arr[i]:\n                arr[i], arr[i - gap] = arr[i - gap], arr[i]\n                swapped = True\n\n    return arr\n```"
+        },
+        {
+          "id": "72",
+          "passed": false,
+          "detail": "Traceback (most recent call last):\n  File \"C:\\Users\\tandu\\AppData\\Local\\Temp\\tmp4po_fct8.py\", line 11, in <module>\n    assert dif_Square(5) == True\n           ^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+          "output": "```python\ndef dif_Square(n):\n    if n < 0:\n        return False\n    for i in range(int(n**0.5) + 1):\n        if i * i == n:\n            return True\n        if i * i > n:\n            break\n    return False\n```"
+        },
+        {
+          "id": "74",
+          "passed": false,
+          "detail": "raceback (most recent call last):\n  File \"C:\\Users\\tandu\\AppData\\Local\\Temp\\tmpnt3eqad7.py\", line 16, in <module>\n    assert is_samepatterns([\"red\",\"green\",\"green\"], [\"a\", \"b\", \"b\"])==True\n           ^^^^^^^^^^^^^^^\nNameError: name 'is_samepatterns' is not defined. Did you mean: 'is_same_patterns'?\n",
+          "output": "```python\ndef is_same_patterns(patterns):\n    # Check if all patterns have the same length\n    if len(set(len(pattern) for pattern in patterns)) != 1:\n        return False\n\n    # Check if all patterns have the same number of characters\n    if len(set(len(pattern) for pattern in patterns)) != 1:\n        return False\n\n    # Check if all patterns have the same number of unique characters\n    if len(set(pattern) for pattern in patterns) != 1:\n        return False\n\n    return True\n```"
+        },
+        {
+          "id": "75",
+          "passed": true,
+          "detail": "[(12, 18, 24), (36, 48, 60)]\n",
+          "output": "```python\ndef find_tuples(lst, k):\n    return [tup for tup in lst if all(tup[i] % k == 0 for i in range(len(tup)))]\n\n# Example usage:\nlst = [(12, 18, 24), (36, 48, 60), (5, 10, 15)]\nk = 6\nprint(find_tuples(lst, k))  # Output: [(12, 18, 24), (36, 48, 60)]\n```"
+        },
+        {
+          "id": "77",
+          "passed": true,
+          "detail": "",
+          "output": "def is_Diff(num):\n    if num % 11 == 0:\n        return True\n    else:\n        return False"
+        },
+        {
+          "id": "79",
+          "passed": true,
+          "detail": "",
+          "output": "```python\ndef word_len(word):\n    return len(word) % 2 != 0\n```"
+        },
+        {
+          "id": "80",
+          "passed": true,
+          "detail": "",
+          "output": "```python\ndef tetrahedral_number(n):\n    return n * (n + 1) * (n + 2) // 6\n```"
+        },
+        {
+          "id": "82",
+          "passed": true,
+          "detail": "",
+          "output": "```python\nimport math\n\ndef volume_sphere(radius):\n    return (4/3) * math.pi * radius**3\n```"
+        }
+      ]
+    },
+    {
+      "benchmark": "MBPPPlus",
+      "kind": "mbppplus",
+      "samples": 30,
+      "passed": 14,
+      "pass_at_1": 0.4666666666666667,
+      "elapsed_s": 621.82,
+      "items": [
+        {
+          "id": "2",
+          "passed": true,
+          "detail": "",
+          "output": "```python\ndef similar_elements(list1, list2):\n    return [x for x in list1 if x in list2]\n```"
+        },
+        {
+          "id": "3",
+          "passed": true,
+          "detail": "",
+          "output": "```python\ndef is_not_prime(n):\n    if n <= 1:\n        return True\n    for i in range(2, int(n**0.5) + 1):\n        if n % i == 0:\n            return True\n    return False\n```"
+        },
+        {
+          "id": "4",
+          "passed": false,
+          "detail": "   assertion(heap_queue_largest(*inp), exp, 0)\n    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\tandu\\AppData\\Local\\Temp\\tmpe8emoptw.py\", line 41, in assertion\n    assert out == exp, f\"out: {out}, exp: {exp}\"\n           ^^^^^^^^^^\nAssertionError: out: [14, 22, 22], exp: [85, 75, 65]\n",
+          "output": "```python\nimport heapq\n\ndef heap_queue_largest(nums, n):\n    # Use heapq to create a min-heap from the list of numbers\n    min_heap = heapq.nsmallest(n, nums)\n    \n    # Convert the min-heap into a max-heap by negating the values\n    max_heap = [-num for num in min_heap]\n    \n    # Use heapq to extract the n largest elements from the max-heap\n    largest_nums = heapq.nlargest(n, max_heap)\n    \n    # Return the n largest numbers in descending order\n    return [-num for num in largest_nums]\n\n# Exa"
+        },
+        {
+          "id": "6",
+          "passed": false,
+          "detail": "Traceback (most recent call last):\n  File \"C:\\Users\\tandu\\AppData\\Local\\Temp\\tmp3kpbsyvl.py\", line 35, in <module>\n    assertion(differ_At_One_Bit_Pos(*inp), exp, 0)\n              ^^^^^^^^^^^^^^^^^^^^^\nNameError: name 'differ_At_One_Bit_Pos' is not defined\n",
+          "output": "Certainly! Below is a Python function `is_power_of_two` that checks if a given number is a power of two:\n\n```python\ndef is_power_of_two(n):\n    # Check if n is greater than 0 and if it's a power of two by checking its binary representation\n    return (n > 0) and ((n & (n - 1)) == 0)\n\n# Example usage:\nprint(is_power_of_two(4))  # True\nprint(is_power_of_two(5))  # False\n```\n\nThis function works as follows:\n- It first checks if `n` is greater than 0.\n- Then, it uses the bitwise AND operation `(n & "
+        },
+        {
+          "id": "7",
+          "passed": false,
+          "detail": "py\", line 26, in assertion\n    assert out == exp, f\"out: {out}, exp: {exp}\"\n           ^^^^^^^^^^\nAssertionError: out: {'with', 'least', 'long.', 'long', 'This', 'very', 'words', 'that', 'characters', 'string'}, exp: {'with', 'least', 'long', 'This', 'very', 'words', 'that', 'characters', 'string'}\n",
+          "output": "```python\ndef find_char_long(s):\n    return [word for word in s.split() if len(word) >= 4]\n```"
+        },
+        {
+          "id": "8",
+          "passed": true,
+          "detail": "",
+          "output": "```python\ndef square_nums(nums):\n    return [num ** 2 for num in nums]\n```"
+        },
+        {
+          "id": "9",
+          "passed": true,
+          "detail": "",
+          "output": "```python\ndef find_Rotations(s):\n    n = len(s)\n    for i in range(1, n + 1):\n        if s[i:] + s[:i] == s:\n            return i\n    return -1\n```"
+        },
+        {
+          "id": "11",
+          "passed": false,
+          "detail": "0gfux.py\", line 42, in <module>\n    assertion(remove_Occ(*inp), exp, 0)\n    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\tandu\\AppData\\Local\\Temp\\tmpg8c0gfux.py\", line 36, in assertion\n    assert out == exp, f\"out: {out}, exp: {exp}\"\n           ^^^^^^^^^^\nAssertionError: out: helo, exp: heo\n",
+          "output": "```python\ndef remove_Occ(s, char):\n    # Remove first occurrence\n    s = s.replace(char, '', 1)\n    \n    # Remove last occurrence\n    s = s.rstrip(char)\n    \n    return s\n\n# Example usage:\ns = \"Hello World!\"\nchar = 'o'\nnew_s = remove_Occ(s, char)\nprint(new_s)  # Output: \"Hell World!\"\n```"
+        },
+        {
+          "id": "12",
+          "passed": false,
+          "detail": "p), exp, 0)\n    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\tandu\\AppData\\Local\\Temp\\tmpzr4_1x08.py\", line 30, in assertion\n    assert out == exp, f\"out: {out}, exp: {exp}\"\n           ^^^^^^^^^^\nAssertionError: out: [[1, 2, 3], [2, 4, 5], [1, 1, 1]], exp: [[1, 1, 1], [1, 2, 3], [2, 4, 5]]\n",
+          "output": "```python\ndef sort_matrix(matrix):\n    # Calculate the sum of each row\n    row_sums = [sum(row) for row in matrix]\n    \n    # Sort the matrix based on the row sums\n    sorted_matrix = sorted(matrix, key=lambda x: row_sums.index(sum(x)))\n    \n    return sorted_matrix\n```"
+        },
+        {
+          "id": "14",
+          "passed": false,
+          "detail": "Traceback (most recent call last):\n  File \"C:\\Users\\tandu\\AppData\\Local\\Temp\\tmpsr8t7usp.py\", line 37, in <module>\n    assertion(find_Volume(*inp), exp, 0)\n              ^^^^^^^^^^^\nNameError: name 'find_Volume' is not defined. Did you mean: 'find_volume'?\n",
+          "output": "```python\ndef find_volume(length, width, height):\n    return length * width * height\n\n# Example usage:\nlength = 5\nwidth = 3\nheight = 2\nvolume = find_volume(length, width, height)\nprint(\"The volume of the triangular prism is:\", volume)\n```"
+        },
+        {
+          "id": "16",
+          "passed": false,
+          "detail": "ore(*inp), exp, 0)\n              ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^\n  File \"C:\\Users\\tandu\\AppData\\Local\\Temp\\tmpbw2ycs7y.py\", line 2, in text_lowercase_underscore\n    return bool(re.match(r'^[a-z]+_[a-z]+$', text))\n                ^^\nNameError: name 're' is not defined. Did you forget to import 're'?\n",
+          "output": "```python\ndef text_lowercase_underscore(text):\n    return bool(re.match(r'^[a-z]+_[a-z]+$', text))\n```"
+        },
+        {
+          "id": "17",
+          "passed": true,
+          "detail": "",
+          "output": "```python\ndef square_perimeter(side_length):\n    return 4 * side_length\n```"
+        },
+        {
+          "id": "18",
+          "passed": true,
+          "detail": "",
+          "output": "```python\ndef remove_dirty_chars(str1, str2):\n    return ''.join([char for char in str1 if char not in str2])\n```"
+        },
+        {
+          "id": "19",
+          "passed": true,
+          "detail": "",
+          "output": "```python\ndef test_duplicate(arr):\n    return len(set(arr)) != len(arr)\n```"
+        },
+        {
+          "id": "20",
+          "passed": false,
+          "detail": "vff.py\", line 41, in <module>\n    assertion(is_woodall(*inp), exp, 0)\n    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\tandu\\AppData\\Local\\Temp\\tmpr8yelvff.py\", line 35, in assertion\n    assert out == exp, f\"out: {out}, exp: {exp}\"\n           ^^^^^^^^^^\nAssertionError: out: False, exp: True\n",
+          "output": "```python\ndef is_woodall(number):\n    # Check if the number is divisible by 3 and 5\n    if number % 3 == 0 and number % 5 == 0:\n        return True\n    else:\n        return False\n\n# Test the function with some sample inputs\nprint(is_woodall(15))  # Expected output: True\nprint(is_woodall(20))  # Expected output: False\nprint(is_woodall(30))  # Expected output: True\nprint(is_woodall(45))  # Expected output: True\nprint(is_woodall(50))  # Expected output: False\n```"
+        },
+        {
+          "id": "56",
+          "passed": false,
+          "detail": "p\\tmpcnd4kaxx.py\", line 34, in <module>\n    assertion(check(*inp), exp, 0)\n    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\tandu\\AppData\\Local\\Temp\\tmpcnd4kaxx.py\", line 28, in assertion\n    assert out == exp, f\"out: {out}, exp: {exp}\"\n           ^^^^^^^^^^\nAssertionError: out: False, exp: True\n",
+          "output": "```python\ndef check(n):\n    # Convert the number to a string and reverse it\n    reversed_str = str(n)[::-1]\n    \n    # Check if the reversed number is one less than twice the original number\n    return int(reversed_str) == 2 * n - 1\n```"
+        },
+        {
+          "id": "57",
+          "passed": true,
+          "detail": "",
+          "output": "def find_Max_Num(digits):\n    # Convert the list of digits into a string\n    num_str = ''.join(str(digit) for digit in digits)\n    \n    # Sort the string in descending order\n    sorted_num_str = ''.join(sorted(num_str, reverse=True))\n    \n    # Convert the sorted string back into an integer\n    max_num = int(sorted_num_str)\n    \n    return max_num"
+        },
+        {
+          "id": "58",
+          "passed": true,
+          "detail": "",
+          "output": "```python\ndef opposite_Signs(a, b):\n    return a * b < 0\n```"
+        },
+        {
+          "id": "59",
+          "passed": false,
+          "detail": "3.py\", line 31, in <module>\n    assertion(is_octagonal(*inp), exp, 0)\n    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\tandu\\AppData\\Local\\Temp\\tmpcsafat53.py\", line 25, in assertion\n    assert out == exp, f\"out: {out}, exp: {exp}\"\n           ^^^^^^^^^^\nAssertionError: out: False, exp: 65\n",
+          "output": "```python\ndef is_octagonal(n):\n    # The formula for the nth octagonal number is n(3n - 2)/2\n    return (3 * n + 1) / 2 == int((3 * n + 1) ** 0.5)\n```"
+        },
+        {
+          "id": "61",
+          "passed": false,
+          "detail": "Traceback (most recent call last):\n  File \"C:\\Users\\tandu\\AppData\\Local\\Temp\\tmp8amvrs4o.py\", line 38, in <module>\n    assertion(count_Substrings(*inp), exp, 0)\n              ^^^^^^^^^^^^^^^^\nNameError: name 'count_Substrings' is not defined. Did you mean: 'count_substrings'?\n",
+          "output": "```python\ndef count_substrings(s):\n    n = len(s)\n    count = 0\n    for i in range(n):\n        current_sum = 0\n        for j in range(i, n):\n            current_sum += int(s[j])\n            if current_sum == j - i + 1:\n                count += 1\n    return count\n```"
+        },
+        {
+          "id": "62",
+          "passed": true,
+          "detail": "",
+          "output": "```python\ndef smallest_num(lst):\n    return min(lst)\n```"
+        },
+        {
+          "id": "63",
+          "passed": false,
+          "detail": "6g.py\", line 40, in <module>\n    assertion(max_difference(*inp), exp, 0)\n    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\tandu\\AppData\\Local\\Temp\\tmpwn1bw76g.py\", line 34, in assertion\n    assert out == exp, f\"out: {out}, exp: {exp}\"\n           ^^^^^^^^^^\nAssertionError: out: 9, exp: 7\n",
+          "output": "```python\ndef max_difference(tuples):\n    # Sort the tuples based on their second element\n    sorted_tuples = sorted(tuples, key=lambda x: x[1])\n    \n    # Calculate the maximum difference between adjacent elements\n    max_diff = 0\n    for i in range(1, len(sorted_tuples)):\n        diff = sorted_tuples[i][0] - sorted_tuples[i-1][0]\n        if diff > max_diff:\n            max_diff = diff\n    \n    return max_diff\n```"
+        },
+        {
+          "id": "64",
+          "passed": true,
+          "detail": "",
+          "output": "```python\ndef subject_marks(subjects):\n    return sorted(subjects, key=lambda x: x[1])\n```"
+        },
+        {
+          "id": "65",
+          "passed": false,
+          "detail": "sum(sub_lst) for sub_lst in lst)\n               ~~~~~~~~~~~~~~~~~~^^^^^^^^^\n  File \"C:\\Users\\tandu\\AppData\\Local\\Temp\\tmpqof9j7y9.py\", line 4, in recursive_list_sum\n    elif isinstance(lst[0], int) or isinstance(lst[0], float):\n                    ~~~^^^\nTypeError: 'int' object is not subscriptable\n",
+          "output": "```python\ndef recursive_list_sum(lst):\n    if not lst:\n        return 0\n    elif isinstance(lst[0], int) or isinstance(lst[0], float):\n        return lst[0] + recursive_list_sum(lst[1:])\n    else:\n        return sum(recursive_list_sum(sub_lst) for sub_lst in lst)\n```"
+        },
+        {
+          "id": "66",
+          "passed": true,
+          "detail": "",
+          "output": "```python\ndef pos_count(lst):\n    return sum(1 for x in lst if x > 0)\n```"
+        },
+        {
+          "id": "67",
+          "passed": false,
+          "detail": "u1olsz0n.py\", line 43, in <module>\n    assertion(bell_number(*inp), exp, 0)\n    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\tandu\\AppData\\Local\\Temp\\tmpu1olsz0n.py\", line 37, in assertion\n    assert out == exp, f\"out: {out}, exp: {exp}\"\n           ^^^^^^^^^^\nAssertionError: out: 3, exp: 2\n",
+          "output": "```python\ndef bell_number(n):\n    # Initialize the Bell numbers array with zeros\n    bell = [[0 for _ in range(i + 1)] for i in range(n + 1)]\n    \n    # Base case: There is one way to partition an empty set\n    bell[0][0] = 1\n    \n    # Fill the Bell numbers array using the recurrence relation\n    for k in range(1, n + 1):\n        bell[k][k] = bell[k - 1][k - 1]\n        for j in range(k - 1, 0, -1):\n            bell[k][j] = bell[k][j + 1] + bell[k - 1][j]\n    \n    # The number of ways to partiti"
+        },
+        {
+          "id": "68",
+          "passed": false,
+          "detail": "  File \"C:\\Users\\tandu\\AppData\\Local\\Temp\\tmpqxwn8ezc.py\", line 1\n    Certainly! Below is a Python function `is_Monotonic` that checks if an array is monotonic (either non-decreasing or non-increasing).\n             ^\nSyntaxError: invalid syntax\n",
+          "output": "Certainly! Below is a Python function `is_Monotonic` that checks if an array is monotonic (either non-decreasing or non-increasing).\n\n```python\ndef is_Monotonic(arr):\n    # Check if the array is empty or has only one element, which is trivially monotonic\n    if len(arr) <= 1:\n        return True\n    \n    # Determine if the array is increasing or decreasing\n    increasing = all(arr[i] <= arr[i + 1] for i in range(len(arr) - 1))\n    decreasing = all(arr[i] >= arr[i + 1] for i in range(len(arr) - 1"
+        },
+        {
+          "id": "69",
+          "passed": true,
+          "detail": "",
+          "output": "```python\ndef is_sublist(main_list, sub_list):\n    return any(sub_list == main_list[i:i+len(sub_list)] for i in range(len(main_list) - len(sub_list) + 1))\n```"
+        },
+        {
+          "id": "70",
+          "passed": false,
+          "detail": "2lckp.py\", line 31, in <module>\n    assertion(get_equal(*inp), exp, 0)\n    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\tandu\\AppData\\Local\\Temp\\tmp_vq2lckp.py\", line 25, in assertion\n    assert out == exp, f\"out: {out}, exp: {exp}\"\n           ^^^^^^^^^^\nAssertionError: out: True, exp: False\n",
+          "output": "```python\ndef get_equal(*args):\n    lengths = [len(t) for t in args]\n    return len(set(lengths)) == 1\n```"
+        },
+        {
+          "id": "71",
+          "passed": true,
+          "detail": "",
+          "output": "```python\ndef comb_sort(arr):\n    if len(arr) <= 1:\n        return arr\n\n    gap = len(arr)\n    swapped = True\n\n    while gap > 1 or swapped:\n        gap //= 2\n        if gap < 1:\n            gap = 1\n        swapped = False\n\n        for i in range(gap, len(arr)):\n            if arr[i - gap] > arr[i]:\n                arr[i], arr[i - gap] = arr[i - gap], arr[i]\n                swapped = True\n\n    return arr\n```"
+        }
+      ]
+    }
+  ]
+}

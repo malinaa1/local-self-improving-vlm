@@ -1,0 +1,78 @@
+running: D:\MOD\text\.venv\Scripts\python.exe src/data_gen_p3.py --rounds 20
+wrote 271 rows to D:\MOD\text\data\dataset_p3.jsonl
+capability counts: {'chart': 180, 'math_visual': 91}
+split counts: {'val': 42, 'train': 188, 'test': 41}
+running: D:\MOD\text\.venv\Scripts\python.exe src/train_loop_v3.py --rounds 8 --steps-per-round 6 --duration-minutes 45 --save-every 4 --device cuda
+running: D:\MOD\text\.venv\Scripts\python.exe src/gate.py --adapter D:\MOD\text\artifacts\p3_pilot\best_adapter --baseline D:\MOD\text\runs\benchmark_results_base.json --out D:\MOD\text\runs\p3_pilot\gate_result.json
+{
+  "created": 1798209683.677147,
+  "candidate_adapter": "D:\\MOD\\text\\artifacts\\p3_pilot\\best_adapter",
+  "baseline_file": "D:\\MOD\\text\\runs\\benchmark_results_base.json",
+  "tolerance": 0.03,
+  "verdict": "fail",
+  "regressed": [
+    "HumanEval",
+    "HumanEvalPlus",
+    "MBPP-sanitized-test",
+    "MBPPPlus"
+  ],
+  "rows": [
+    {
+      "benchmark": "MMMU-Accounting",
+      "candidate": 0.4,
+      "baseline": 0.3667,
+      "delta_pp": 3.3,
+      "pass": true
+    },
+    {
+      "benchmark": "MMMU-Art",
+      "candidate": 0.5667,
+      "baseline": 0.5333,
+      "delta_pp": 3.3,
+      "pass": true
+    },
+    {
+      "benchmark": "MathVista-testmini",
+      "candidate": 0.1,
+      "baseline": 0.1,
+      "delta_pp": 0.0,
+      "pass": true
+    },
+    {
+      "benchmark": "ChartQA-test",
+      "candidate": 0.6,
+      "baseline": 0.6,
+      "delta_pp": 0.0,
+      "pass": true
+    },
+    {
+      "benchmark": "HumanEval",
+      "candidate": 0.8333,
+      "baseline": 0.9,
+      "delta_pp": -6.7,
+      "pass": false
+    },
+    {
+      "benchmark": "HumanEvalPlus",
+      "candidate": 0.8,
+      "baseline": 0.8333,
+      "delta_pp": -3.3,
+      "pass": false
+    },
+    {
+      "benchmark": "MBPP-sanitized-test",
+      "candidate": 0.5,
+      "baseline": 0.6,
+      "delta_pp": -10.0,
+      "pass": false
+    },
+    {
+      "benchmark": "MBPPPlus",
+      "candidate": 0.4667,
+      "baseline": 0.5,
+      "delta_pp": -3.3,
+      "pass": false
+    }
+  ]
+}
+total elapsed 3078.1s -> D:\MOD\text\runs\p3_pilot\gate_result.json
