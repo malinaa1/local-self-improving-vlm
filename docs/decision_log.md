@@ -51,3 +51,10 @@
 3. `train_loop_v3.py` 读取弱能力，自动加权下一轮训练样本。
 4. 如果模糊干预下答案不变，增加 `unknown` 反事实控制样本。
 5. 如果测试集与验证集差异扩大，减少训练步数、提高样本多样性、保留旧 checkpoint。
+
+## 2026-12-25：底座对照结果与方向调整
+
+- 用同一套 8 个公开基准对照原版 Qwen2.5-VL-3B 与 `best_adapter_v3`：Adapter 在代码上全面落后约 10 个百分点（HumanEval 90→80、HumanEvalPlus 83→73、MBPP 60→50），ChartQA 也略低；仅 MMMU 两项小幅领先，但样本量只有 30，不足以确认。
+- 结论：当前 Adapter 不能作为通用推理的默认模型，Stage 1 的合成数据训练造成了真实能力负迁移。
+- 决策：推理与 API 服务默认切回原版底座；自训练方向不放弃，但后续训练必须从底座出发，并用 `gate.py` 的真实基准门控把关。
+- 依据：[base_vs_adapter_report.md](D:/MOD/text/docs/base_vs_adapter_report.md)。

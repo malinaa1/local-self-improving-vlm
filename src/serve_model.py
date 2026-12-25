@@ -30,12 +30,14 @@ from transformers import (
 ROOT = Path(__file__).resolve().parent.parent
 BASE_DIR = ROOT / "artifacts" / "base_model_v3"
 ADAPTER_DIR = ROOT / "artifacts" / "best_adapter_v3"
+ADAPTER_ENV = os.getenv("MODEL_ADAPTER", "")
+ADAPTER_PATH = Path(ADAPTER_ENV) if ADAPTER_ENV else None
 DATA_DIR = ROOT / "data"
 RUNS_DIR = ROOT / "runs"
 KEYS_FILE = DATA_DIR / "api_keys.json"
 CREDS_FILE = DATA_DIR / "api_credentials.json"
 USAGE_FILE = RUNS_DIR / "api_usage.jsonl"
-MODEL_NAME = "local-qwen2.5-vl-3b-v3"
+MODEL_NAME = os.getenv("MODEL_NAME", "local-qwen2.5-vl-3b-v3" if ADAPTER_PATH else "local-qwen2.5-vl-3b-base")
 HOST = os.getenv("API_HOST", "127.0.0.1")
 PORT = int(os.getenv("API_PORT", "8000"))
 
@@ -72,7 +74,10 @@ class ModelRuntime:
             device_map={"": "cuda"},
             attn_implementation="sdpa",
         )
-        self.model = PeftModel.from_pretrained(base, str(ADAPTER_DIR), is_trainable=False)
+        if ADAPTER_PATH is not None and ADAPTER_PATH.exists():
+            self.model = PeftModel.from_pretrained(base, str(ADAPTER_PATH), is_trainable=False)
+        else:
+            self.model = base
         self.model.eval()
         self.loaded_at = time.time()
 

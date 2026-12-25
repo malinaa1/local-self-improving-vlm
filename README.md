@@ -59,7 +59,11 @@ v2 的主要结论是：准确率快速提升，但模型存在图像证据依�
 --max-new-tokens 128
 ```
 
-当前加载的是 `artifacts/base_model_v3` + `artifacts/best_adapter_v3`。
+默认加载原版底座 `artifacts/base_model_v3`（对照测试显示它比当前 Adapter 更可靠）。需要测试某个 Adapter 时加 `--adapter`：
+
+```powershell
+.\.venv\Scripts\python.exe src\infer.py --image "D:\path\to\image.png" --question "请识别图中的内容" --adapter artifacts\best_adapter_v3
+```
 
 ## 本地 API 服务
 

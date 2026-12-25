@@ -51,8 +51,10 @@ def main():
     parser.add_argument("--image", required=True)
     parser.add_argument("--question", required=True)
     parser.add_argument("--max-new-tokens", type=int, default=128)
+    parser.add_argument("--adapter", default="", help="optional adapter directory; default loads the base model only")
     args = parser.parse_args()
-    model, processor = load_model()
+    adapter_dir = Path(args.adapter) if args.adapter else None
+    model, processor = load_model(load_adapter=adapter_dir is not None, adapter_dir=adapter_dir)
     print(ask(model, processor, Path(args.image), args.question, args.max_new_tokens))
 
 
