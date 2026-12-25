@@ -1,0 +1,5 @@
+{
+  "started": "2026-12-25T20:02:00",
+  "command": "src/run_all_benchmarks.py --base-only --out runs/benchmark_results_base.json",
+  "pid": 24484
+}

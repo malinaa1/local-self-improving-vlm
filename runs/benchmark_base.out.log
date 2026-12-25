@@ -1,0 +1,63 @@
+[
+  {
+    "benchmark": "MMMU-Accounting",
+    "kind": "mmmu",
+    "samples": 30,
+    "accuracy": 0.36666666666666664,
+    "elapsed_s": 23.81
+  },
+  {
+    "benchmark": "MMMU-Art",
+    "kind": "mmmu",
+    "samples": 30,
+    "accuracy": 0.5333333333333333,
+    "elapsed_s": 29.77
+  },
+  {
+    "benchmark": "MathVista-testmini",
+    "kind": "mathvista",
+    "samples": 50,
+    "accuracy": 0.1,
+    "elapsed_s": 109.85
+  },
+  {
+    "benchmark": "ChartQA-test",
+    "kind": "chartqa",
+    "samples": 50,
+    "accuracy": 0.6,
+    "elapsed_s": 46.83
+  },
+  {
+    "benchmark": "HumanEval",
+    "kind": "humaneval",
+    "samples": 30,
+    "passed": 27,
+    "pass_at_1": 0.9,
+    "elapsed_s": 462.78
+  },
+  {
+    "benchmark": "HumanEvalPlus",
+    "kind": "humaneval",
+    "samples": 30,
+    "passed": 25,
+    "pass_at_1": 0.8333333333333334,
+    "elapsed_s": 479.71
+  },
+  {
+    "benchmark": "MBPP-sanitized-test",
+    "kind": "mbpp",
+    "samples": 30,
+    "passed": 18,
+    "pass_at_1": 0.6,
+    "elapsed_s": 338.01
+  },
+  {
+    "benchmark": "MBPPPlus",
+    "kind": "mbppplus",
+    "samples": 30,
+    "passed": 15,
+    "pass_at_1": 0.5,
+    "elapsed_s": 226.17
+  }
+]
+total elapsed 1718.0s -> runs\benchmark_results_base.json
