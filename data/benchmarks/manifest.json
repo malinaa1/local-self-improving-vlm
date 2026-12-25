@@ -1,0 +1,14 @@
+{
+  "note": "Large benchmark parquet files are gitignored. This manifest pins their identity so results remain reproducible and verifiable.",
+  "files": [
+    {"path": "data/benchmarks/chartqa/test.parquet", "size_bytes": 68898419, "sha256": "efcf31333368c485eb569ec7bd4cc3694bd0e8e1a06c503124b51d27c924491d", "license": "GPL-3.0", "use": "eval only"},
+    {"path": "data/benchmarks/code/humaneval.parquet", "size_bytes": 83920, "sha256": "2f2871a15fbc95b6c683043359f4ed8e144c5a1c4f24f25f66bc51f598dfcfb6", "license": "MIT", "use": "eval only"},
+    {"path": "data/benchmarks/code/humanevalplus.parquet", "size_bytes": 2902210, "sha256": "4436f5c03d77c17e0cbc57543b90665b5c1266f55a43992a5ed7922cd34a7558", "license": "MIT", "use": "eval only"},
+    {"path": "data/benchmarks/code/mbpp_test.parquet", "size_bytes": 60864, "sha256": "e9e9efa2c0d59ef5e55537a9d126b8f875d5ac010a8d75628d76824884e15850", "license": "CC-BY-4.0", "use": "eval only"},
+    {"path": "data/benchmarks/code/mbppplus.parquet", "size_bytes": 1129135, "sha256": "dc20030b3788fccf617444edcb34138ef13d7e4fafd17bfcb8c1279dbb12399b", "license": "CC-BY-4.0", "use": "eval only"},
+    {"path": "data/benchmarks/mathvista/testmini.parquet", "size_bytes": 141568126, "sha256": "373f6c0b412a9be2cec36711cee724e03f4c5db6908f3c13db903aa9694d4f2d", "license": "CC-BY-SA-4.0", "use": "eval only"},
+    {"path": "data/benchmarks/mmmu/accounting_validation.parquet", "size_bytes": 1535386, "sha256": "f1bedfc8ad70d24f8c1daa50a309d9b3b88ea14caea60299b648c69049fa870f", "license": "Apache-2.0", "use": "eval only"},
+    {"path": "data/benchmarks/mmmu/art_validation.parquet", "size_bytes": 29939738, "sha256": "d86be1080d7a33a76e9b98f0df0d7ebacbd37b1c29927bbf592489cc4b996c57", "license": "Apache-2.0", "use": "eval only"},
+    {"path": "data/benchmarks/mmmu/biology_test.parquet", "size_bytes": 130347207, "sha256": "47c3314418f7496cceb608befce89a546d5b8a665c8dd57c65fcf4bc9a5de2b0", "license": "Apache-2.0", "use": "eval only"}
+  ]
+}

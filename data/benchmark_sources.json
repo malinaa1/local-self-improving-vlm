@@ -1,0 +1,12 @@
+[
+  {"name":"MMBench","category":"general_vqa","source":"https://github.com/open-compass/VLMEvalKit","use":"通用多模态问答"},
+  {"name":"SEED-Bench","category":"general_vqa","source":"https://github.com/open-compass/VLMEvalKit","use":"感知、场景和关系理解"},
+  {"name":"MME","category":"perception_cognition","source":"https://github.com/open-compass/VLMEvalKit","use":"感知与认知拆分测试"},
+  {"name":"MMMU","category":"expert_reasoning","source":"https://arxiv.org/abs/2311.16502","use":"多学科复杂图文推理"},
+  {"name":"MathVista","category":"math_visual_reasoning","source":"https://arxiv.org/abs/2310.02255","use":"视觉数学和图表推理"},
+  {"name":"OCRBench","category":"ocr","source":"https://arxiv.org/abs/2305.07333","use":"场景文字和OCR"},
+  {"name":"ChartQA","category":"chart","source":"https://arxiv.org/abs/2203.10244","use":"图表读取和推理"},
+  {"name":"DocVQA","category":"document","source":"https://github.com/open-compass/VLMEvalKit","use":"文档、表格、票据阅读"},
+  {"name":"RealWorldQA","category":"real_world","source":"https://huggingface.co/datasets/xai-org/realworldqa","use":"真实图片理解"},
+  {"name":"POPE","category":"hallucination","source":"https://arxiv.org/abs/2305.10355","use":"物体幻觉误报"}
+]

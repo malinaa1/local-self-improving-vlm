@@ -1,0 +1,83 @@
+{
+  "stopped_at": "2026-12-24T14:58:01.719648+00:00",
+  "reason": "user requested end of today's training session",
+  "schema": "v3",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "base_model": "D:\\MOD\\text\\artifacts\\base_model_v3",
+  "best_adapter": "D:\\MOD\\text\\artifacts\\best_adapter_v3",
+  "dataset": "D:\\MOD\\text\\data\\dataset_v3.jsonl",
+  "completed_rounds": 18,
+  "last_recorded_round": 18,
+  "best": {
+    "quality": 0.9268246753246753,
+    "round": 16,
+    "visual_exact": 0.88,
+    "visual_semantic_exact": 0.94,
+    "visual_f1": 0.9254978354978356,
+    "text_exact": 0.88,
+    "text_semantic_exact": 0.88,
+    "text_f1": 0.8908771929824562,
+    "visual_semantic": 0.94,
+    "text_semantic": 0.88,
+    "text_visual_gap": 0.0,
+    "visual_dependence": 0.8,
+    "evidence_drift": 0.19999999999999996,
+    "hallucination_fp": 0.0,
+    "consensus_support": 1.0,
+    "capability_metrics": {
+      "chart": {
+        "count": 10,
+        "visual_exact": 1.0,
+        "visual_semantic": 1.0,
+        "visual_f1": 1.0,
+        "text_exact": 1.0,
+        "visual_dependence": 1.0
+      },
+      "code": {
+        "count": 10,
+        "visual_exact": 1.0,
+        "visual_semantic": 1.0,
+        "visual_f1": 1.0,
+        "text_exact": 1.0,
+        "visual_dependence": 0.6
+      },
+      "comprehension": {
+        "count": 10,
+        "visual_exact": 1.0,
+        "visual_semantic": 1.0,
+        "visual_f1": 1.0,
+        "text_exact": 1.0,
+        "visual_dependence": 1.0
+      },
+      "image_recognition": {
+        "count": 10,
+        "visual_exact": 0.4,
+        "visual_semantic": 0.7,
+        "visual_f1": 0.6274891774891775,
+        "text_exact": 0.4,
+        "visual_dependence": 1.0
+      },
+      "reading": {
+        "count": 10,
+        "visual_exact": 1.0,
+        "visual_semantic": 1.0,
+        "visual_f1": 1.0,
+        "text_exact": 1.0,
+        "visual_dependence": 1.0
+      }
+    }
+  },
+  "last_round": {
+    "round": 18,
+    "avg_loss": 1.9481873099586664,
+    "after_quality": 0.9268246753246753,
+    "after_visual_exact": 0.88,
+    "after_visual_semantic": 0.94,
+    "after_text_exact": 0.88,
+    "after_visual_dependence": 0.8,
+    "after_hallucination_fp": 0.0,
+    "kept": true
+  },
+  "resume_command": ".\\.venv\\Scripts\\python.exe src\\launch_background_v3.py",
+  "resume_note": "明天继续使用 v3 训练；当前最佳 adapter 已保留。"
+}

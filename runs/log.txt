@@ -1,0 +1,470 @@
+starting v2 research-informed loop with 305 train / 62 val / 47 test rows
+v2 model loaded; trainable params: 18,464,768
+v2 train micro=32/144 loss=17.6619
+v2 train micro=64/144 loss=12.7363
+v2 train micro=96/144 loss=0.1355
+v2 train micro=128/144 loss=0.7744
+v2 round 1: loss=5.2020, visual=0.792, quality=0.750, grounding=0.083, hallucination_fp=0.000, kept=True
+v2 train micro=32/144 loss=7.4905
+v2 train micro=64/144 loss=0.0642
+v2 train micro=96/144 loss=0.1096
+v2 train micro=128/144 loss=6.7794
+starting v2 research-informed loop with 305 train / 62 val / 47 test rows
+v2 model loaded; trainable params: 18,464,768
+v2 train micro=32/144 loss=17.6619
+v2 train micro=64/144 loss=12.7363
+v2 train micro=96/144 loss=0.1355
+v2 train micro=128/144 loss=0.7744
+v2 round 1: loss=5.2020, visual=0.792, quality=0.654, grounding=0.083, hallucination_fp=0.000, kept=True
+v2 train micro=32/144 loss=7.4905
+v2 train micro=64/144 loss=0.0642
+v2 train micro=96/144 loss=0.1096
+v2 train micro=128/144 loss=6.7794
+v2 round 2: loss=3.1838, visual=0.875, quality=0.683, grounding=0.000, hallucination_fp=0.000, kept=True
+v2 train micro=32/144 loss=0.0526
+v2 train micro=64/144 loss=6.7231
+v2 train micro=96/144 loss=0.0003
+v2 train micro=128/144 loss=0.0012
+v2 round 3: loss=3.2667, visual=0.958, quality=0.725, grounding=0.000, hallucination_fp=0.000, kept=True
+v2 train micro=32/144 loss=0.0248
+v2 train micro=64/144 loss=0.0010
+v2 train micro=96/144 loss=0.2877
+v2 train micro=128/144 loss=0.1162
+v2 round 4 regression detected; restoring best adapter from round 3
+v2 round 4: loss=2.7984, visual=0.917, quality=0.700, grounding=0.000, hallucination_fp=0.000, kept=False
+v2 train micro=32/144 loss=0.1508
+v2 train micro=64/144 loss=6.9923
+v2 train micro=96/144 loss=6.9025
+v2 train micro=128/144 loss=6.6616
+v2 round 5: loss=2.7279, visual=0.958, quality=0.725, grounding=0.000, hallucination_fp=0.000, kept=True
+v2 train micro=32/144 loss=0.0001
+v2 train micro=64/144 loss=6.4586
+v2 train micro=96/144 loss=0.3369
+v2 train micro=128/144 loss=0.0085
+v2 round 6: loss=2.6050, visual=0.958, quality=0.725, grounding=0.000, hallucination_fp=0.000, kept=True
+v2 train micro=32/144 loss=6.9757
+v2 train micro=64/144 loss=0.0039
+v2 train micro=96/144 loss=6.6405
+v2 train micro=128/144 loss=0.0011
+v2 round 7: loss=2.6263, visual=0.958, quality=0.725, grounding=0.000, hallucination_fp=0.000, kept=True
+v2 train micro=32/144 loss=6.8860
+v2 train micro=64/144 loss=0.0001
+v2 train micro=96/144 loss=0.0001
+v2 train micro=128/144 loss=0.0006
+v2 round 8: loss=2.5955, visual=0.958, quality=0.725, grounding=0.000, hallucination_fp=0.000, kept=True
+v2 train micro=32/144 loss=6.9637
+v2 train micro=64/144 loss=0.0005
+v2 train micro=96/144 loss=0.0121
+v2 train micro=128/144 loss=6.9791
+v2 round 9: loss=2.3534, visual=0.958, quality=0.725, grounding=0.000, hallucination_fp=0.000, kept=True
+v2 train micro=32/144 loss=0.2518
+v2 train micro=64/144 loss=0.2643
+v2 train micro=96/144 loss=6.9448
+v2 train micro=128/144 loss=7.0177
+v2 round 10: loss=2.7311, visual=1.000, quality=0.750, grounding=0.000, hallucination_fp=0.000, kept=True
+starting v3 capability-expanded loop with 522 train / 59 val / 121 test rows
+v3 model loaded; trainable params: 55,729,152
+v3 round 1: loss=5.5091, visual=0.300, quality=0.599, grounding=1.000, hallucination_fp=0.000, kept=True
+v3 final test: {'visual_exact': 0.049586776859504134, 'visual_f1': 0.2641443955493542, 'text_exact': 0.049586776859504134, 'text_f1': 0.30953648352517427, 'text_visual_gap': 0.0, 'visual_dependence': 1.0, 'evidence_drift': 0.0, 'hallucination_fp': 0.0, 'consensus_support': 0.6666666666666666, 'capability_metrics': {'code': {'count': 34, 'visual_exact': 0.0, 'visual_f1': 0.0, 'text_exact': 0.0, 'visual_dependence': 1.0}, 'image_recognition': {'count': 18, 'visual_exact': 0.3333333333333333, 'visual_f1': 0.44735449735449734, 'text_exact': 0.3333333333333333, 'visual_dependence': 1.0}, 'reading': {'count': 69, 'visual_exact': 0.0, 'visual_f1': 0.3465085638998683, 'text_exact': 0.0, 'visual_dependence': 1.0}}, 'quality': 0.46193570891918}
+v3 completed; best={'quality': 0.5986666666666667, 'round': 1, 'visual_exact': 0.3, 'visual_f1': 0.42444444444444446, 'text_exact': 0.3, 'text_f1': 0.4202597402597402, 'text_visual_gap': 0.0, 'visual_dependence': 1.0, 'evidence_drift': 0.0, 'hallucination_fp': 0.0, 'consensus_support': 0.6666666666666666, 'capability_metrics': {'image_recognition': {'count': 10, 'visual_exact': 0.3, 'visual_f1': 0.42444444444444446, 'text_exact': 0.3, 'visual_dependence': 1.0}}}
+starting v3 capability-expanded loop with 507 train / 105 val / 90 test rows
+v3 model loaded; trainable params: 55,729,152
+v3 train micro=32/96 loss=17.4742
+v3 train micro=64/96 loss=1.3116
+v3 train micro=96/96 loss=11.9162
+v3 round 1: loss=10.9274, visual=0.600, quality=0.734, grounding=0.950, hallucination_fp=0.167, kept=True
+v3 train micro=32/96 loss=9.4675
+v3 train micro=64/96 loss=8.5965
+v3 train micro=96/96 loss=0.1325
+v3 round 2: loss=3.5901, visual=0.600, quality=0.722, grounding=0.900, hallucination_fp=0.167, kept=True
+v3 train micro=32/96 loss=0.0276
+v3 train micro=64/96 loss=7.5671
+v3 train micro=96/96 loss=7.3260
+v3 round 3: loss=2.4333, visual=0.622, quality=0.735, grounding=0.900, hallucination_fp=0.167, kept=True
+v3 train micro=32/96 loss=6.8829
+v3 train micro=64/96 loss=0.0007
+v3 train micro=96/96 loss=0.1779
+v3 round 4: loss=2.6906, visual=0.622, quality=0.724, grounding=0.850, hallucination_fp=0.167, kept=True
+v3 train micro=32/96 loss=0.0001
+v3 train micro=64/96 loss=7.1625
+v3 train micro=96/96 loss=0.0001
+v3 round 5 regression detected; restoring best adapter from round 3
+v3 round 5: loss=2.2948, visual=0.556, quality=0.699, grounding=0.900, hallucination_fp=0.167, kept=False
+v3 train micro=32/96 loss=0.2709
+v3 train micro=64/96 loss=0.0858
+v3 train micro=96/96 loss=7.2251
+v3 round 6 regression detected; restoring best adapter from round 3
+v3 round 6: loss=2.1048, visual=0.578, quality=0.699, grounding=0.850, hallucination_fp=0.167, kept=False
+v3 train micro=32/96 loss=7.2670
+v3 train micro=64/96 loss=0.1446
+v3 train micro=96/96 loss=7.2082
+v3 round 7: loss=1.9560, visual=0.644, quality=0.759, grounding=0.950, hallucination_fp=0.167, kept=True
+v3 train micro=32/96 loss=0.0128
+v3 train micro=64/96 loss=0.0056
+v3 train micro=96/96 loss=6.8417
+v3 round 8 regression detected; restoring best adapter from round 7
+v3 round 8: loss=1.8856, visual=0.556, quality=0.672, grounding=0.800, hallucination_fp=0.167, kept=False
+v3 train micro=32/96 loss=0.2964
+v3 train micro=64/96 loss=7.1989
+v3 train micro=96/96 loss=0.0022
+v3 round 9 regression detected; restoring best adapter from round 7
+v3 round 9: loss=2.4370, visual=0.644, quality=0.709, grounding=0.750, hallucination_fp=0.167, kept=False
+v3 train micro=32/96 loss=0.2995
+v3 train micro=64/96 loss=0.3518
+v3 train micro=96/96 loss=0.3708
+v3 round 10 regression detected; restoring best adapter from round 7
+v3 round 10: loss=1.4420, visual=0.600, quality=0.723, grounding=0.900, hallucination_fp=0.167, kept=False
+v3 train micro=32/96 loss=0.4597
+v3 train micro=64/96 loss=0.0081
+v3 train micro=96/96 loss=0.0055
+v3 round 11 regression detected; restoring best adapter from round 7
+v3 round 11: loss=1.5450, visual=0.600, quality=0.735, grounding=0.950, hallucination_fp=0.167, kept=False
+v3 train micro=32/96 loss=0.0097
+v3 train micro=64/96 loss=0.0130
+v3 train micro=96/96 loss=0.0153
+v3 round 12 regression detected; restoring best adapter from round 7
+v3 round 12: loss=1.6549, visual=0.556, quality=0.710, grounding=0.950, hallucination_fp=0.167, kept=False
+v3 train micro=32/96 loss=0.0220
+v3 train micro=64/96 loss=0.6277
+v3 train micro=96/96 loss=0.0004
+v3 round 13: loss=1.2975, visual=0.644, quality=0.747, grounding=0.900, hallucination_fp=0.167, kept=True
+v3 train micro=32/96 loss=0.0033
+v3 train micro=64/96 loss=0.0048
+v3 train micro=96/96 loss=0.9883
+starting v3 capability-expanded loop with 507 train / 105 val / 90 test rows
+v3 model loaded; trainable params: 55,729,152
+starting v3 capability-expanded loop with 507 train / 105 val / 90 test rows
+v3 model loaded; trainable params: 55,729,152
+v3 train micro=32/80 loss=18.6367
+v3 train micro=64/80 loss=17.3529
+v3 round 1: loss=12.0205, visual=0.840, quality=0.876, grounding=0.800, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=14.1008
+v3 train micro=64/80 loss=1.5133
+v3 round 2: loss=6.1159, visual=0.860, quality=0.890, grounding=0.800, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=0.3210
+v3 train micro=64/80 loss=10.0919
+v3 round 3: loss=3.7025, visual=0.860, quality=0.890, grounding=0.800, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=8.8059
+v3 train micro=64/80 loss=8.3460
+v3 round 4: loss=3.4251, visual=0.880, quality=0.915, grounding=0.800, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=0.0037
+v3 train micro=64/80 loss=0.0117
+v3 round 5: loss=2.6582, visual=0.880, quality=0.905, grounding=0.800, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=0.0035
+v3 train micro=64/80 loss=0.2518
+v3 round 6: loss=1.8919, visual=0.860, quality=0.901, grounding=0.800, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=0.4610
+v3 train micro=64/80 loss=0.0036
+v3 round 7: loss=1.9273, visual=0.900, quality=0.918, grounding=0.800, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=0.0002
+v3 train micro=64/80 loss=0.0002
+v3 round 8: loss=1.9625, visual=0.880, quality=0.915, grounding=0.800, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=0.0021
+v3 train micro=64/80 loss=7.2813
+v3 round 9: loss=2.3026, visual=0.880, quality=0.915, grounding=0.800, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=0.0398
+v3 train micro=64/80 loss=7.1879
+v3 round 10: loss=1.5763, visual=0.880, quality=0.925, grounding=0.800, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=6.7911
+v3 train micro=64/80 loss=0.0002
+v3 round 11 regression detected; restoring best adapter from round 10
+v3 round 11: loss=1.6460, visual=0.880, quality=0.904, grounding=0.800, hallucination_fp=0.000, kept=False
+v3 train micro=32/80 loss=0.0003
+v3 train micro=64/80 loss=7.2042
+v3 round 12: loss=2.0047, visual=0.880, quality=0.915, grounding=0.800, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=0.0005
+v3 train micro=64/80 loss=0.2009
+v3 round 13: loss=1.8249, visual=0.880, quality=0.915, grounding=0.800, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=0.0246
+v3 train micro=64/80 loss=0.0296
+v3 round 14 regression detected; restoring best adapter from round 10
+v3 round 14: loss=1.3637, visual=0.880, quality=0.905, grounding=0.800, hallucination_fp=0.000, kept=False
+v3 train micro=32/80 loss=7.1232
+v3 train micro=64/80 loss=0.1909
+v3 round 15: loss=1.4792, visual=0.880, quality=0.926, grounding=0.800, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=0.0139
+v3 train micro=64/80 loss=0.4190
+v3 round 16: loss=1.3694, visual=0.880, quality=0.927, grounding=0.800, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=0.0020
+v3 train micro=64/80 loss=6.8105
+v3 round 17: loss=1.6234, visual=0.880, quality=0.927, grounding=0.800, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=7.0874
+v3 train micro=64/80 loss=6.7885
+v3 round 18: loss=1.9482, visual=0.880, quality=0.927, grounding=0.800, hallucination_fp=0.000, kept=True
+v3 control signal received; pausing microbatches
+starting v3 capability-expanded loop with 507 train / 105 val / 90 test rows
+v3 model loaded; trainable params: 55,729,152; resume_adapter=D:\MOD\text\artifacts\best_adapter_v3
+v2 run stopped by control file
+v3 final test: {'visual_exact': 0.8888888888888888, 'visual_semantic_exact': 0.9222222222222223, 'visual_f1': 0.9091269841269841, 'text_exact': 0.9, 'text_semantic_exact': 0.9, 'text_f1': 0.9, 'visual_semantic': 0.9222222222222223, 'text_semantic': 0.9, 'text_visual_gap': 0.011111111111111183, 'visual_dependence': 0.8, 'evidence_drift': 0.19999999999999996, 'hallucination_fp': 0.0, 'consensus_support': 0.9166666666666666, 'capability_metrics': {'chart': {'count': 18, 'visual_exact': 0.9444444444444444, 'visual_semantic': 0.9444444444444444, 'visual_f1': 0.9444444444444444, 'text_exact': 1.0, 'visual_dependence': 1.0}, 'code': {'count': 18, 'visual_exact': 1.0, 'visual_semantic': 1.0, 'visual_f1': 1.0, 'text_exact': 1.0, 'visual_dependence': 1.0}, 'comprehension': {'count': 18, 'visual_exact': 1.0, 'visual_semantic': 1.0, 'visual_f1': 1.0, 'text_exact': 1.0, 'visual_dependence': 1.0}, 'image_recognition': {'count': 18, 'visual_exact': 0.5, 'visual_semantic': 0.6666666666666666, 'visual_f1': 0.6011904761904762, 'text_exact': 0.5, 'visual_dependence': 0.8333333333333334}, 'reading': {'count': 18, 'visual_exact': 1.0, 'visual_semantic': 1.0, 'visual_f1': 1.0, 'text_exact': 1.0, 'visual_dependence': 0.5}}, 'quality': 0.9163690476190477}
+v3 training completed; best={'quality': 0.9268246753246753, 'round': 16, 'visual_exact': 0.88, 'visual_semantic_exact': 0.94, 'visual_f1': 0.9254978354978356, 'text_exact': 0.88, 'text_semantic_exact': 0.88, 'text_f1': 0.8908771929824562, 'visual_semantic': 0.94, 'text_semantic': 0.88, 'text_visual_gap': 0.0, 'visual_dependence': 0.8, 'evidence_drift': 0.19999999999999996, 'hallucination_fp': 0.0, 'consensus_support': 1.0, 'capability_metrics': {'chart': {'count': 10, 'visual_exact': 1.0, 'visual_semantic': 1.0, 'visual_f1': 1.0, 'text_exact': 1.0, 'visual_dependence': 1.0}, 'code': {'count': 10, 'visual_exact': 1.0, 'visual_semantic': 1.0, 'visual_f1': 1.0, 'text_exact': 1.0, 'visual_dependence': 0.6}, 'comprehension': {'count': 10, 'visual_exact': 1.0, 'visual_semantic': 1.0, 'visual_f1': 1.0, 'text_exact': 1.0, 'visual_dependence': 1.0}, 'image_recognition': {'count': 10, 'visual_exact': 0.4, 'visual_semantic': 0.7, 'visual_f1': 0.6274891774891775, 'text_exact': 0.4, 'visual_dependence': 1.0}, 'reading': {'count': 10, 'visual_exact': 1.0, 'visual_semantic': 1.0, 'visual_f1': 1.0, 'text_exact': 1.0, 'visual_dependence': 1.0}}}
+starting v3 capability-expanded loop with 507 train / 105 val / 90 test rows
+v3 model loaded; trainable params: 55,729,152; resume_adapter=D:\MOD\text\artifacts\best_adapter_v3
+v3 train micro=32/80 loss=0.0005
+v3 train micro=64/80 loss=0.0060
+v3 round 19: loss=1.3515, visual=0.880, quality=0.916, grounding=0.800, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=0.0010
+v3 train micro=64/80 loss=7.1540
+v3 round 20: loss=1.8656, visual=0.880, quality=0.926, grounding=0.800, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=6.7757
+v3 train micro=64/80 loss=0.6075
+v3 round 21: loss=2.0601, visual=0.880, quality=0.927, grounding=0.800, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=0.0018
+v3 train micro=64/80 loss=7.1026
+v3 round 22: loss=2.0457, visual=0.880, quality=0.927, grounding=0.800, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=7.0864
+v3 train micro=64/80 loss=0.0011
+v3 round 23 regression detected; restoring best adapter from round 21
+v3 round 23: loss=2.3856, visual=0.860, quality=0.891, grounding=0.800, hallucination_fp=0.000, kept=False
+v3 train micro=32/80 loss=7.1483
+v3 train micro=64/80 loss=0.0018
+v3 round 24: loss=2.2238, visual=0.880, quality=0.925, grounding=0.800, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=7.1528
+v3 train micro=64/80 loss=0.0128
+v3 round 25: loss=2.8405, visual=0.880, quality=0.916, grounding=0.800, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=6.6370
+v3 train micro=64/80 loss=0.0001
+v3 round 26: loss=2.7176, visual=0.880, quality=0.916, grounding=0.800, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=7.0936
+v3 train micro=64/80 loss=0.1697
+v3 round 27: loss=2.0000, visual=0.880, quality=0.916, grounding=0.800, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=0.0001
+v3 train micro=64/80 loss=0.0020
+v3 round 28: loss=1.9242, visual=0.880, quality=0.927, grounding=0.800, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=7.0730
+v3 train micro=64/80 loss=0.0001
+v3 round 29: loss=1.5964, visual=0.880, quality=0.927, grounding=0.800, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=0.0006
+v3 train micro=64/80 loss=0.0001
+v3 round 30: loss=1.9248, visual=0.880, quality=0.916, grounding=0.800, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=7.1106
+v3 train micro=64/80 loss=0.0027
+v3 round 31: loss=1.4064, visual=0.880, quality=0.926, grounding=0.800, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=0.0003
+v3 train micro=64/80 loss=7.1030
+v3 round 32: loss=1.5837, visual=0.880, quality=0.927, grounding=0.800, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=0.0226
+v3 train micro=64/80 loss=6.6834
+v3 round 33: loss=2.3510, visual=0.880, quality=0.916, grounding=0.800, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=0.0000
+v3 train micro=64/80 loss=0.0001
+v3 round 34: loss=2.1207, visual=0.880, quality=0.915, grounding=0.800, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=0.0005
+v3 train micro=64/80 loss=0.0013
+v3 round 35: loss=1.8305, visual=0.880, quality=0.927, grounding=0.800, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=6.6675
+v3 train micro=64/80 loss=0.0003
+v3 round 36: loss=2.1840, visual=0.880, quality=0.927, grounding=0.800, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=0.0000
+v3 train micro=64/80 loss=0.0000
+v3 round 37: loss=1.9252, visual=0.880, quality=0.915, grounding=0.800, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=0.0002
+v3 train micro=64/80 loss=0.0000
+v3 round 38: loss=2.0983, visual=0.880, quality=0.926, grounding=0.800, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=0.0001
+v3 train micro=64/80 loss=0.0001
+v3 round 39: loss=1.6620, visual=0.880, quality=0.915, grounding=0.800, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=0.0010
+v3 train micro=64/80 loss=7.0584
+v3 round 40: loss=1.7465, visual=0.880, quality=0.915, grounding=0.800, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=0.0001
+v3 train micro=64/80 loss=0.0098
+v3 round 41: loss=1.6572, visual=0.880, quality=0.915, grounding=0.800, hallucination_fp=0.000, kept=True
+v3 duration limit reached
+v3 final test: {'visual_exact': 0.8888888888888888, 'visual_semantic_exact': 0.9111111111111111, 'visual_f1': 0.9120634920634921, 'text_exact': 0.9333333333333333, 'text_semantic_exact': 0.9333333333333333, 'text_f1': 0.9333333333333333, 'visual_semantic': 0.9111111111111111, 'text_semantic': 0.9333333333333333, 'text_visual_gap': 0.04444444444444451, 'visual_dependence': 0.85, 'evidence_drift': 0.15000000000000002, 'hallucination_fp': 0.0, 'consensus_support': 0.9583333333333334, 'capability_metrics': {'chart': {'count': 18, 'visual_exact': 1.0, 'visual_semantic': 1.0, 'visual_f1': 1.0, 'text_exact': 1.0, 'visual_dependence': 1.0}, 'code': {'count': 18, 'visual_exact': 1.0, 'visual_semantic': 1.0, 'visual_f1': 1.0, 'text_exact': 1.0, 'visual_dependence': 1.0}, 'comprehension': {'count': 18, 'visual_exact': 1.0, 'visual_semantic': 1.0, 'visual_f1': 1.0, 'text_exact': 1.0, 'visual_dependence': 1.0}, 'image_recognition': {'count': 18, 'visual_exact': 0.4444444444444444, 'visual_semantic': 0.5555555555555556, 'visual_f1': 0.5603174603174603, 'text_exact': 0.6666666666666666, 'visual_dependence': 0.8333333333333334}, 'reading': {'count': 18, 'visual_exact': 1.0, 'visual_semantic': 1.0, 'visual_f1': 1.0, 'text_exact': 1.0, 'visual_dependence': 1.0}}, 'quality': 0.9162539682539682}
+v3 training completed; best={'quality': 0.9268636363636363, 'round': 21, 'visual_exact': 0.88, 'visual_semantic_exact': 0.94, 'visual_f1': 0.9257575757575758, 'text_exact': 0.88, 'text_semantic_exact': 0.88, 'text_f1': 0.8908771929824562, 'visual_semantic': 0.94, 'text_semantic': 0.88, 'text_visual_gap': 0.0, 'visual_dependence': 0.8, 'evidence_drift': 0.19999999999999996, 'hallucination_fp': 0.0, 'consensus_support': 1.0, 'capability_metrics': {'chart': {'count': 10, 'visual_exact': 1.0, 'visual_semantic': 1.0, 'visual_f1': 1.0, 'text_exact': 1.0, 'visual_dependence': 1.0}, 'code': {'count': 10, 'visual_exact': 1.0, 'visual_semantic': 1.0, 'visual_f1': 1.0, 'text_exact': 1.0, 'visual_dependence': 0.6}, 'comprehension': {'count': 10, 'visual_exact': 1.0, 'visual_semantic': 1.0, 'visual_f1': 1.0, 'text_exact': 1.0, 'visual_dependence': 1.0}, 'image_recognition': {'count': 10, 'visual_exact': 0.4, 'visual_semantic': 0.7, 'visual_f1': 0.6287878787878788, 'text_exact': 0.4, 'visual_dependence': 1.0}, 'reading': {'count': 10, 'visual_exact': 1.0, 'visual_semantic': 1.0, 'visual_f1': 1.0, 'text_exact': 1.0, 'visual_dependence': 1.0}}}
+starting v3 capability-expanded loop with 465 train / 92 val / 70 test rows
+v3 model loaded; trainable params: 55,729,152; resume_adapter=D:\MOD\text\artifacts\best_adapter_v3
+v3 train micro=32/80 loss=7.2931
+v3 train micro=64/80 loss=7.0941
+v3 round 42 regression detected; restoring best adapter from round 21
+v3 round 42: loss=2.1579, visual=0.680, quality=0.787, grounding=0.950, hallucination_fp=0.000, kept=False
+v3 train micro=32/80 loss=0.0037
+v3 train micro=64/80 loss=0.0108
+v3 round 43 regression detected; restoring best adapter from round 21
+v3 round 43: loss=1.9753, visual=0.740, quality=0.843, grounding=0.950, hallucination_fp=0.000, kept=False
+v3 train micro=32/80 loss=7.0816
+v3 train micro=64/80 loss=0.0520
+v3 round 44 regression detected; restoring best adapter from round 21
+v3 round 44: loss=1.7139, visual=0.680, quality=0.786, grounding=0.950, hallucination_fp=0.000, kept=False
+v3 train micro=32/80 loss=0.0007
+v3 train micro=64/80 loss=0.0089
+v3 round 45 regression detected; restoring best adapter from round 21
+v3 round 45: loss=2.1645, visual=0.740, quality=0.842, grounding=0.950, hallucination_fp=0.000, kept=False
+v3 train micro=32/80 loss=0.0032
+v3 train micro=64/80 loss=0.0014
+v3 round 46 regression detected; restoring best adapter from round 21
+v3 round 46: loss=2.9558, visual=0.740, quality=0.831, grounding=0.950, hallucination_fp=0.000, kept=False
+v3 train micro=32/80 loss=7.1236
+v3 train micro=64/80 loss=0.0051
+v3 round 47 regression detected; restoring best adapter from round 21
+v3 round 47: loss=2.5141, visual=0.720, quality=0.817, grounding=0.950, hallucination_fp=0.000, kept=False
+v3 train micro=32/80 loss=0.0004
+v3 train micro=64/80 loss=7.2171
+v3 round 48 regression detected; restoring best adapter from round 21
+v3 round 48: loss=2.5300, visual=0.700, quality=0.786, grounding=0.900, hallucination_fp=0.000, kept=False
+v3 train micro=32/80 loss=7.2183
+v3 train micro=64/80 loss=7.2122
+v3 round 49 regression detected; restoring best adapter from round 21
+v3 round 49: loss=1.3522, visual=0.700, quality=0.807, grounding=0.900, hallucination_fp=0.000, kept=False
+v3 train micro=32/80 loss=7.1726
+v3 train micro=64/80 loss=7.2142
+v3 round 50 regression detected; restoring best adapter from round 21
+v3 round 50: loss=2.0750, visual=0.680, quality=0.797, grounding=0.950, hallucination_fp=0.000, kept=False
+v3 train micro=32/80 loss=7.0060
+v3 train micro=64/80 loss=0.0004
+v3 round 51 regression detected; restoring best adapter from round 21
+v3 round 51: loss=2.6192, visual=0.720, quality=0.817, grounding=0.950, hallucination_fp=0.000, kept=False
+v3 train micro=32/80 loss=7.0664
+v3 train micro=64/80 loss=0.0001
+v3 round 52 regression detected; restoring best adapter from round 21
+v3 round 52: loss=2.6979, visual=0.720, quality=0.801, grounding=0.900, hallucination_fp=0.000, kept=False
+v3 train micro=32/80 loss=0.0004
+v3 train micro=64/80 loss=0.1414
+v3 round 53 regression detected; restoring best adapter from round 21
+v3 round 53: loss=2.5261, visual=0.720, quality=0.817, grounding=0.950, hallucination_fp=0.000, kept=False
+v3 train micro=32/80 loss=0.0002
+v3 train micro=64/80 loss=7.2169
+v3 round 54 regression detected; restoring best adapter from round 21
+v3 round 54: loss=2.0713, visual=0.700, quality=0.802, grounding=0.950, hallucination_fp=0.000, kept=False
+v3 train micro=32/80 loss=0.2214
+v3 train micro=64/80 loss=7.1598
+v3 round 55 regression detected; restoring best adapter from round 21
+v3 round 55: loss=2.9582, visual=0.720, quality=0.817, grounding=0.950, hallucination_fp=0.000, kept=False
+starting v3 capability-expanded loop with 465 train / 92 val / 70 test rows
+v3 model loaded; trainable params: 55,729,152; resume_adapter=D:\MOD\text\artifacts\best_adapter_v3
+v3 train micro=32/80 loss=7.1745
+v3 train micro=64/80 loss=0.0009
+v3 round 1: loss=4.2078, visual=0.740, quality=0.837, grounding=0.900, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=7.0522
+v3 train micro=64/80 loss=7.0054
+v3 round 2 regression detected; restoring best adapter from round 1
+v3 round 2: loss=3.7396, visual=0.740, quality=0.816, grounding=0.900, hallucination_fp=0.000, kept=False
+v3 train micro=32/80 loss=0.0036
+v3 train micro=64/80 loss=7.1063
+v3 round 3 regression detected; restoring best adapter from round 1
+v3 round 3: loss=3.0372, visual=0.700, quality=0.797, grounding=0.900, hallucination_fp=0.000, kept=False
+v3 train micro=32/80 loss=0.0003
+v3 train micro=64/80 loss=0.0039
+v3 round 4: loss=2.7686, visual=0.780, quality=0.854, grounding=0.900, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=7.2056
+v3 train micro=64/80 loss=0.0009
+v3 round 5 regression detected; restoring best adapter from round 4
+v3 round 5: loss=2.4150, visual=0.760, quality=0.830, grounding=0.900, hallucination_fp=0.000, kept=False
+v3 train micro=32/80 loss=7.0433
+v3 train micro=64/80 loss=0.1113
+v3 round 6: loss=2.8544, visual=0.760, quality=0.840, grounding=0.900, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=7.0494
+v3 train micro=64/80 loss=0.0699
+v3 round 7: loss=1.9724, visual=0.780, quality=0.847, grounding=0.950, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=0.0006
+v3 train micro=64/80 loss=0.0003
+v3 round 8: loss=1.9742, visual=0.780, quality=0.847, grounding=0.950, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=0.0008
+v3 train micro=64/80 loss=0.0013
+v3 round 9 regression detected; restoring best adapter from round 4
+v3 round 9: loss=1.7818, visual=0.740, quality=0.828, grounding=0.950, hallucination_fp=0.000, kept=False
+v3 train micro=32/80 loss=6.9859
+v3 train micro=64/80 loss=0.0012
+v3 round 10 regression detected; restoring best adapter from round 4
+v3 round 10: loss=2.3365, visual=0.760, quality=0.834, grounding=0.950, hallucination_fp=0.000, kept=False
+v3 train micro=32/80 loss=7.0668
+v3 train micro=64/80 loss=0.0041
+v3 round 11: loss=1.8847, visual=0.760, quality=0.851, grounding=0.900, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=0.0007
+v3 train micro=64/80 loss=0.0004
+v3 round 12: loss=1.3357, visual=0.780, quality=0.872, grounding=0.950, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=0.0003
+v3 train micro=64/80 loss=0.0009
+v3 round 13: loss=1.6201, visual=0.780, quality=0.855, grounding=0.900, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=0.0470
+v3 train micro=64/80 loss=0.0014
+v3 round 14: loss=2.5882, visual=0.780, quality=0.868, grounding=0.950, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=7.1571
+v3 train micro=64/80 loss=7.0229
+v3 round 15: loss=1.7956, visual=0.780, quality=0.860, grounding=0.950, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=0.0006
+v3 train micro=64/80 loss=7.0512
+v3 round 16: loss=2.8417, visual=0.800, quality=0.866, grounding=0.900, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=0.0077
+v3 train micro=64/80 loss=0.0014
+v3 round 17: loss=2.2334, visual=0.780, quality=0.853, grounding=0.900, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=0.0002
+v3 train micro=64/80 loss=0.0029
+v3 round 18: loss=2.7511, visual=0.780, quality=0.868, grounding=0.950, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=0.0028
+v3 train micro=64/80 loss=7.1064
+v3 round 19: loss=2.3969, visual=0.800, quality=0.861, grounding=0.950, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=0.0001
+v3 train micro=64/80 loss=0.0016
+v3 round 20: loss=2.4824, visual=0.800, quality=0.866, grounding=0.900, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=7.0147
+v3 train micro=64/80 loss=0.0075
+v3 round 21: loss=2.7401, visual=0.780, quality=0.857, grounding=0.950, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=0.0000
+v3 train micro=64/80 loss=6.9548
+v3 round 22 regression detected; restoring best adapter from round 12
+v3 round 22: loss=2.9175, visual=0.780, quality=0.852, grounding=0.900, hallucination_fp=0.000, kept=False
+v3 train micro=32/80 loss=0.0001
+v3 train micro=64/80 loss=7.1666
+v3 round 23: loss=1.9678, visual=0.760, quality=0.867, grounding=0.950, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=0.0001
+v3 train micro=64/80 loss=0.0876
+v3 round 24: loss=1.8748, visual=0.780, quality=0.860, grounding=0.950, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=7.1060
+v3 train micro=64/80 loss=6.9711
+v3 round 25: loss=2.2998, visual=0.780, quality=0.869, grounding=0.950, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=7.0526
+v3 train micro=64/80 loss=7.1001
+v3 round 26: loss=1.7795, visual=0.800, quality=0.871, grounding=0.950, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=7.0255
+v3 train micro=64/80 loss=0.0003
+v3 round 27: loss=2.2166, visual=0.800, quality=0.881, grounding=0.950, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=0.0043
+v3 train micro=64/80 loss=7.0534
+v3 round 28 regression detected; restoring best adapter from round 27
+v3 round 28: loss=2.3071, visual=0.780, quality=0.847, grounding=0.950, hallucination_fp=0.000, kept=False
+v3 train micro=32/80 loss=0.0205
+v3 train micro=64/80 loss=7.1555
+v3 round 29 regression detected; restoring best adapter from round 27
+v3 round 29: loss=2.4052, visual=0.760, quality=0.851, grounding=0.950, hallucination_fp=0.000, kept=False
+v3 train micro=32/80 loss=7.0229
+v3 train micro=64/80 loss=0.4005
+v3 round 30: loss=2.4007, visual=0.780, quality=0.868, grounding=0.950, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=0.0002
+v3 train micro=64/80 loss=0.0010
+v3 round 31 regression detected; restoring best adapter from round 27
+v3 round 31: loss=2.9301, visual=0.760, quality=0.854, grounding=0.950, hallucination_fp=0.000, kept=False
+v3 train micro=32/80 loss=7.0513
+v3 train micro=64/80 loss=0.0003
+v3 round 32: loss=3.4703, visual=0.800, quality=0.861, grounding=0.950, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=0.0003
+v3 train micro=64/80 loss=0.0000
+v3 round 33: loss=2.7642, visual=0.800, quality=0.862, grounding=0.950, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=0.0337
+v3 train micro=64/80 loss=0.0091
+v3 round 34 regression detected; restoring best adapter from round 27
+v3 round 34: loss=2.5865, visual=0.760, quality=0.842, grounding=0.950, hallucination_fp=0.000, kept=False
+v3 train micro=32/80 loss=7.0171
+v3 train micro=64/80 loss=7.1451
+v3 round 35: loss=3.1152, visual=0.780, quality=0.865, grounding=0.950, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=7.1450
+v3 train micro=64/80 loss=0.0000
+v3 round 36: loss=2.4105, visual=0.820, quality=0.881, grounding=0.900, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=6.9621
+v3 train micro=64/80 loss=0.0040
+v3 round 37 regression detected; restoring best adapter from round 36
+v3 round 37: loss=3.3879, visual=0.760, quality=0.831, grounding=0.950, hallucination_fp=0.000, kept=False
+v3 train micro=32/80 loss=7.1477
+v3 train micro=64/80 loss=7.1731
+v3 round 38: loss=2.8506, visual=0.780, quality=0.868, grounding=0.950, hallucination_fp=0.000, kept=True
+v3 train micro=32/80 loss=0.0002
+v3 train micro=64/80 loss=0.0001
+v3 round 39 regression detected; restoring best adapter from round 36
+v3 round 39: loss=2.8334, visual=0.780, quality=0.856, grounding=0.950, hallucination_fp=0.000, kept=False
+v3 train micro=32/80 loss=7.0918
+v3 train micro=64/80 loss=6.9676
+v3 round 40 regression detected; restoring best adapter from round 36
+v3 round 40: loss=2.9233, visual=0.780, quality=0.858, grounding=0.950, hallucination_fp=0.000, kept=False
+v3 duration limit reached
+v3 final test: {'visual_exact': 0.8285714285714286, 'visual_semantic_exact': 0.8571428571428571, 'visual_f1': 0.8534013605442178, 'text_exact': 0.7285714285714285, 'text_semantic_exact': 0.7285714285714285, 'text_f1': 0.7952380952380952, 'visual_semantic': 0.8571428571428571, 'text_semantic': 0.7285714285714285, 'text_visual_gap': -0.10000000000000009, 'visual_dependence': 0.95, 'evidence_drift': 0.050000000000000044, 'hallucination_fp': 0.0, 'consensus_support': 0.9166666666666666, 'capability_metrics': {'chart': {'count': 17, 'visual_exact': 0.9411764705882353, 'visual_semantic': 0.9411764705882353, 'visual_f1': 0.9411764705882353, 'text_exact': 0.8823529411764706, 'visual_dependence': 0.8888888888888888}, 'code': {'count': 11, 'visual_exact': 1.0, 'visual_semantic': 1.0, 'visual_f1': 1.0, 'text_exact': 0.9090909090909091, 'visual_dependence': 1.0}, 'image_recognition': {'count': 18, 'visual_exact': 0.4444444444444444, 'visual_semantic': 0.5555555555555556, 'visual_f1': 0.5410052910052909, 'text_exact': 0.6666666666666666, 'visual_dependence': 1.0}, 'math_visual': {'count': 24, 'visual_exact': 0.9583333333333334, 'visual_semantic': 0.9583333333333334, 'visual_f1': 0.9583333333333334, 'text_exact': 0.5833333333333334, 'visual_dependence': 1.0}}, 'quality': 0.8844387755102041}
+v3 training completed; best={'quality': 0.8810151515151515, 'round': 36, 'visual_exact': 0.82, 'visual_semantic_exact': 0.86, 'visual_f1': 0.8601010101010101, 'text_exact': 0.76, 'text_semantic_exact': 0.76, 'text_f1': 0.8108771929824562, 'visual_semantic': 0.86, 'text_semantic': 0.76, 'text_visual_gap': -0.05999999999999994, 'visual_dependence': 0.9, 'evidence_drift': 0.09999999999999998, 'hallucination_fp': 0.0, 'consensus_support': 0.9583333333333334, 'capability_metrics': {'chart': {'count': 13, 'visual_exact': 0.8461538461538461, 'visual_semantic': 0.8461538461538461, 'visual_f1': 0.8461538461538461, 'text_exact': 0.7692307692307693, 'visual_dependence': 0.8333333333333334}, 'code': {'count': 13, 'visual_exact': 1.0, 'visual_semantic': 1.0, 'visual_f1': 1.0, 'text_exact': 0.9230769230769231, 'visual_dependence': 1.0}, 'image_recognition': {'count': 12, 'visual_exact': 0.4166666666666667, 'visual_semantic': 0.5833333333333334, 'visual_f1': 0.5837542087542088, 'text_exact': 0.5833333333333334, 'visual_dependence': 1.0}, 'math_visual': {'count': 12, 'visual_exact': 1.0, 'visual_semantic': 1.0, 'visual_f1': 1.0, 'text_exact': 0.75, 'visual_dependence': 1.0}}}

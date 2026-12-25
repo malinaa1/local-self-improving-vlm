@@ -1,0 +1,33 @@
+{
+  "created": "2026-12-25",
+  "purpose": "Freeze the Stage 1 baseline so every later experiment can be compared against it. Large artifact files are gitignored and pinned here by size and SHA-256.",
+  "model": {
+    "id": "Qwen/Qwen2.5-VL-3B-Instruct",
+    "local_dir": "artifacts/base_model_v3",
+    "config_sha256": "7ed3eed5be6924cc800e8a5e53fc405c1aab1aaf36bad65c33403b36c56827f5",
+    "index_sha256": "c7dd78a4c6bea60b51332f1baf37b8f8124ecab2c35395a29a29825bf2619768",
+    "shards": [
+      {"file": "model-00001-of-00002.safetensors", "size_bytes": 3982649232},
+      {"file": "model-00002-of-00002.safetensors", "size_bytes": 3526688744}
+    ]
+  },
+  "adapter": {
+    "local_dir": "artifacts/best_adapter_v3",
+    "file": "adapter_model.safetensors",
+    "size_bytes": 223018624,
+    "sha256": "354e588ed61222e8a0646df655d443b46dd17bf3cae294b0f99e4ffee7efea42",
+    "best_round": 36,
+    "synthetic_quality": 0.8810151515151515
+  },
+  "benchmark_baseline": [
+    {"name": "MMMU-Accounting", "samples": 30, "metric": "accuracy", "value": 0.467},
+    {"name": "MMMU-Art", "samples": 30, "metric": "accuracy", "value": 0.567},
+    {"name": "MathVista-testmini", "samples": 50, "metric": "accuracy", "value": 0.12},
+    {"name": "ChartQA-test", "samples": 50, "metric": "accuracy", "value": 0.56},
+    {"name": "HumanEval", "samples": 30, "metric": "pass@1", "value": 0.80},
+    {"name": "HumanEvalPlus", "samples": 30, "metric": "pass@1", "value": 0.733},
+    {"name": "MBPP-sanitized-test", "samples": 30, "metric": "pass@1", "value": 0.50},
+    {"name": "MBPPPlus", "samples": 30, "metric": "pass@1", "value": 0.467}
+  ],
+  "git_tag": "baseline-20261225"
+}

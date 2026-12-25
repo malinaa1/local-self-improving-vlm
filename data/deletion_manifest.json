@@ -1,0 +1,40 @@
+{
+  "status": "archived-as-experiment-marker",
+  "deleted": [
+    "artifacts/base_model",
+    "artifacts/adapters",
+    "artifacts/adapters_v2",
+    "artifacts/best_adapter",
+    "artifacts/best_adapter_v2",
+    "artifacts/smoke_best_adapter_20261224",
+    "artifacts/smoke_best_adapter_2_20261224",
+    "artifacts/smoke_round_001_20261224",
+    "artifacts/smoke_round_001_2_20261224",
+    "artifacts/smoke_v3_best_adapter",
+    "artifacts/smoke_v3_round_001",
+    "artifacts/v3_before_opt_best_adapter",
+    "artifacts/v3_before_opt_round_001",
+    "artifacts/adapters_v3/round_*",
+    "data/dataset.jsonl",
+    "data/dataset_v2.jsonl",
+    "data/images",
+    "runs/baseline_20261224",
+    "runs/smoke_20261224",
+    "runs/smoke_20261224_2",
+    "runs/v2_final_20261224",
+    "runs/v2_initial_20261224",
+    "runs/v3_smoke_20261224",
+    "runs/v3_before_optimization_20261224",
+    "runs/v3_failed_semantic_import"
+  ],
+  "preserved": [
+    "artifacts/base_model_v3",
+    "artifacts/best_adapter_v3",
+    "data/dataset_v3.jsonl",
+    "data/v3_images",
+    "data/benchmarks",
+    "data/external",
+    "runs/top_benchmark_results.json",
+    "runs/benchmark_v3_local.json"
+  ]
+}

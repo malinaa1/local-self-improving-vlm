@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Model weights and other large artifacts (recorded in runs/baseline_manifest.json + EXPERIMENT_LEDGER.md)
+artifacts/
+
+# Local API secrets
+data/api_credentials.json
+data/api_keys.json
+
+# Large public benchmark files are gitignored; their identity is recorded in data/benchmarks/manifest.json
+data/benchmarks/*
+!data/benchmarks/manifest.json
+
+# OS noise
+Thumbs.db
+Desktop.ini

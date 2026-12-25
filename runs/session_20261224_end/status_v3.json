@@ -1,0 +1,75 @@
+{
+  "state": "evaluating_after",
+  "round": 19,
+  "message": "post-round evaluation",
+  "best": {
+    "quality": 0.9268246753246753,
+    "round": 16,
+    "visual_exact": 0.88,
+    "visual_semantic_exact": 0.94,
+    "visual_f1": 0.9254978354978356,
+    "text_exact": 0.88,
+    "text_semantic_exact": 0.88,
+    "text_f1": 0.8908771929824562,
+    "visual_semantic": 0.94,
+    "text_semantic": 0.88,
+    "text_visual_gap": 0.0,
+    "visual_dependence": 0.8,
+    "evidence_drift": 0.19999999999999996,
+    "hallucination_fp": 0.0,
+    "consensus_support": 1.0,
+    "capability_metrics": {
+      "chart": {
+        "count": 10,
+        "visual_exact": 1.0,
+        "visual_semantic": 1.0,
+        "visual_f1": 1.0,
+        "text_exact": 1.0,
+        "visual_dependence": 1.0
+      },
+      "code": {
+        "count": 10,
+        "visual_exact": 1.0,
+        "visual_semantic": 1.0,
+        "visual_f1": 1.0,
+        "text_exact": 1.0,
+        "visual_dependence": 0.6
+      },
+      "comprehension": {
+        "count": 10,
+        "visual_exact": 1.0,
+        "visual_semantic": 1.0,
+        "visual_f1": 1.0,
+        "text_exact": 1.0,
+        "visual_dependence": 1.0
+      },
+      "image_recognition": {
+        "count": 10,
+        "visual_exact": 0.4,
+        "visual_semantic": 0.7,
+        "visual_f1": 0.6274891774891775,
+        "text_exact": 0.4,
+        "visual_dependence": 1.0
+      },
+      "reading": {
+        "count": 10,
+        "visual_exact": 1.0,
+        "visual_semantic": 1.0,
+        "visual_f1": 1.0,
+        "text_exact": 1.0,
+        "visual_dependence": 1.0
+      }
+    }
+  },
+  "hardware": {
+    "timestamp": "2026-12-24T14:57:32.231459+00:00",
+    "cpu_pct": 15.7,
+    "ram_used_mb": 11709.6,
+    "ram_total_mb": 16159.9,
+    "gpu_util_pct": 25.0,
+    "vram_used_mb": 6467.0,
+    "vram_total_mb": 8188.0,
+    "gpu_temp_c": 55.82,
+    "gpu_power_w": 56.56
+  }
+}

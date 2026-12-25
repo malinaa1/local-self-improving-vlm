@@ -1,0 +1,19 @@
+[
+  {"type":"paper","title":"HuggingGPT: Solving AI Tasks with ChatGPT and its Friends","url":"https://arxiv.org/abs/2303.17580","topic":"task planner and model tool routing"},
+  {"type":"paper","title":"Visual Programming: Compositional visual reasoning without training","url":"https://arxiv.org/abs/2211.11559","topic":"task decomposition into executable visual programs"},
+  {"type":"paper","title":"ViperGPT: Visual Inference via Python Execution for Reasoning","url":"https://arxiv.org/abs/2303.08128","topic":"visual tool composition"},
+  {"type":"paper","title":"RouteLLM: Learning to Route LLMs with Preference Data","url":"https://arxiv.org/abs/2406.18665","topic":"learned model router"},
+  {"type":"paper","title":"RouterBench: A Benchmark for Multi-LLM Routing System","url":"https://arxiv.org/abs/2403.12031","topic":"router benchmark"},
+  {"type":"paper","title":"VL-RouterBench: A Benchmark for Vision-Language Model Routing","url":"https://arxiv.org/abs/2512.23562","topic":"multimodal router benchmark"},
+  {"type":"paper","title":"S-LoRA: Serving Thousands of Concurrent LoRA Adapters","url":"https://arxiv.org/abs/2311.03285","topic":"multi-adapter serving"},
+  {"type":"paper","title":"Punica: Multi-Tenant LoRA Serving","url":"https://arxiv.org/abs/2310.18547","topic":"multi-adapter GPU serving"},
+  {"type":"paper","title":"PowerInfer: Fast Large Language Model Serving with a Consumer-grade GPU","url":"https://arxiv.org/abs/2312.12456","topic":"hot-cold memory hierarchy"},
+  {"type":"repo","title":"S-LoRA","url":"https://github.com/S-LoRA/S-LoRA","license":"Apache-2.0"},
+  {"type":"repo","title":"Punica","url":"https://github.com/punica-ai/punica","license":"Apache-2.0"},
+  {"type":"repo","title":"RouteLLM","url":"https://github.com/lm-sys/RouteLLM","license":"Apache-2.0"},
+  {"type":"repo","title":"JARVIS / HuggingGPT","url":"https://github.com/microsoft/JARVIS","license":"MIT"},
+  {"type":"repo","title":"vLLM","url":"https://github.com/vllm-project/vllm","license":"Apache-2.0"},
+  {"type":"repo","title":"PEFT","url":"https://github.com/huggingface/peft","license":"Apache-2.0"},
+  {"type":"repo","title":"LangGraph","url":"https://github.com/langchain-ai/langgraph","license":"MIT"},
+  {"type":"repo","title":"DSPy","url":"https://github.com/stanfordnlp/dspy","license":"MIT"}
+]
