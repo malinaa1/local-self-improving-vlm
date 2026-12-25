@@ -13,7 +13,7 @@ BASE = ROOT / "artifacts" / "base_model_v3"
 ADAPTER = ROOT / "artifacts" / "best_adapter_v3"
 
 
-def load_model():
+def load_model(load_adapter: bool = True):
     processor = AutoProcessor.from_pretrained(str(BASE), trust_remote_code=True)
     quant = BitsAndBytesConfig(
         load_in_4bit=True,
@@ -28,7 +28,8 @@ def load_model():
         device_map={"": "cuda"},
         attn_implementation="sdpa",
     )
-    model = PeftModel.from_pretrained(model, str(ADAPTER), is_trainable=False)
+    if load_adapter:
+        model = PeftModel.from_pretrained(model, str(ADAPTER), is_trainable=False)
     model.eval()
     return model, processor
 

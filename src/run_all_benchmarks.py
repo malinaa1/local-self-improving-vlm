@@ -40,6 +40,7 @@ def main() -> None:
     parser.add_argument("--benchmarks", nargs="*", default=list(BENCHMARKS), help="subset of benchmark keys")
     parser.add_argument("--smoke", action="store_true", help="run 2 samples per benchmark for a fast pipeline check")
     parser.add_argument("--limit", type=int, default=None, help="override the sample count for every benchmark")
+    parser.add_argument("--base-only", action="store_true", help="evaluate the base model without loading best_adapter_v3")
     args = parser.parse_args()
 
     keys = [k for k in args.benchmarks if k in BENCHMARKS]
@@ -49,7 +50,7 @@ def main() -> None:
     if not keys:
         raise SystemExit("no valid benchmark keys requested")
 
-    model, processor = load_model()
+    model, processor = load_model(load_adapter=not args.base_only)
     results = []
     started = time.time()
     for key in keys:
@@ -63,7 +64,7 @@ def main() -> None:
         payload = {
             "created": time.time(),
             "model": "Qwen2.5-VL-3B-Instruct",
-            "adapter": "artifacts/best_adapter_v3",
+            "adapter": "none" if args.base_only else "artifacts/best_adapter_v3",
             "smoke": bool(args.smoke),
             "results": results,
         }
