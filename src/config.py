@@ -58,12 +58,13 @@ EVAL_INTERVENTION_SAMPLES = int(os.getenv("EVAL_INTERVENTION_SAMPLES", "12"))
 MODEL_V3_ID = os.getenv("MODEL_V3_ID", "Qwen/Qwen2.5-VL-3B-Instruct")
 MODEL_V3_DIR = ARTIFACTS_DIR / "base_model_v3"
 DATASET_V3_FILE = Path(os.getenv("DATASET_V3_FILE", str(DATA_DIR / "dataset_v3.jsonl")))
-ADAPTER_V3_DIR = ARTIFACTS_DIR / "adapters_v3"
-BEST_ADAPTER_V3_DIR = ARTIFACTS_DIR / "best_adapter_v3"
-STATUS_V3_FILE = RUNS_DIR / "status_v3.json"
-METRICS_V3_FILE = RUNS_DIR / "metrics_v3.jsonl"
-ROUNDS_V3_FILE = RUNS_DIR / "rounds_v3.jsonl"
-HARD_V3_FILE = RUNS_DIR / "hard_v3.jsonl"
-LESSONS_V3_FILE = RUNS_DIR / "lessons_v3.jsonl"
+ADAPTER_V3_DIR = Path(os.getenv("ADAPTER_V3_DIR", str(ARTIFACTS_DIR / "adapters_v3")))
+BEST_ADAPTER_V3_DIR = Path(os.getenv("BEST_ADAPTER_V3_DIR", str(ARTIFACTS_DIR / "best_adapter_v3")))
+STATUS_V3_FILE = Path(os.getenv("STATUS_V3_FILE", str(RUNS_DIR / "status_v3.json")))
+METRICS_V3_FILE = Path(os.getenv("METRICS_V3_FILE", str(RUNS_DIR / "metrics_v3.jsonl")))
+ROUNDS_V3_FILE = Path(os.getenv("ROUNDS_V3_FILE", str(RUNS_DIR / "rounds_v3.jsonl")))
+HARD_V3_FILE = Path(os.getenv("HARD_V3_FILE", str(RUNS_DIR / "hard_v3.jsonl")))
+LESSONS_V3_FILE = Path(os.getenv("LESSONS_V3_FILE", str(RUNS_DIR / "lessons_v3.jsonl")))
+FINAL_TEST_V3_FILE = Path(os.getenv("FINAL_TEST_V3_FILE", str(RUNS_DIR / "final_test_v3.json")))
 for _p in (MODEL_V3_DIR, ADAPTER_V3_DIR, BEST_ADAPTER_V3_DIR):
     _p.mkdir(parents=True, exist_ok=True)

@@ -17,3 +17,6 @@ data/benchmarks/*
 # OS noise
 Thumbs.db
 Desktop.ini
+
+# Disposable smoke-test run directories
+runs/*_smoke/

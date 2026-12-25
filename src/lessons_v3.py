@@ -1,11 +1,13 @@
 from __future__ import annotations
 
 import json
+import os
 from datetime import datetime, timezone
+from pathlib import Path
 
 from config import LESSONS_V3_FILE, RUNS_DIR
 
-LESSONS_MD = RUNS_DIR / "lessons_v3.md"
+LESSONS_MD = Path(os.getenv("LESSONS_MD", str(RUNS_DIR / "lessons_v3.md")))
 CAPABILITIES = ["image_recognition", "reading", "code", "chart", "comprehension"]
 
 

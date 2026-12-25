@@ -17,6 +17,7 @@ from config import (
     DATASET_V3_FILE,
     EVAL_CONSENSUS_SAMPLES,
     EVAL_INTERVENTION_SAMPLES,
+    FINAL_TEST_V3_FILE,
     EVAL_SAMPLES,
     GRADIENT_ACCUMULATION_STEPS,
     HARD_V3_FILE,
@@ -284,7 +285,7 @@ def run(args: argparse.Namespace) -> None:
 
     if test_rows:
         final = evaluate_v2(model, processor, test_rows, consensus_rows=test_rows[:EVAL_CONSENSUS_SAMPLES], intervention_rows=test_rows[:EVAL_INTERVENTION_SAMPLES])
-        write_json(Path("runs") / "final_test_v3.json", compact_metrics(final))
+        write_json(FINAL_TEST_V3_FILE, compact_metrics(final))
         append_log(f"v3 final test: {compact_metrics(final)}")
     write_json(STATUS_V3_FILE, {"dataset_fingerprint": dataset_fingerprint, "state": "completed", "message": "v3 self-iterating loop completed", "best": best, "elapsed_s": time.time() - start, "hardware": snapshot()})
     append_log(f"v3 training completed; best={best}")
