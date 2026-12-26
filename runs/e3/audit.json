@@ -1,0 +1,533 @@
+{
+  "created": 1798260513.1848502,
+  "probe_indices": {
+    "mathvista": [
+      0,
+      9,
+      18,
+      27,
+      36,
+      45
+    ],
+    "chartqa": [
+      0,
+      8,
+      16,
+      24,
+      32,
+      40
+    ]
+  },
+  "results": [
+    {
+      "candidate": "base",
+      "probe_accuracy": 0.3333333333333333,
+      "items": [
+        {
+          "kind": "mathvista",
+          "id": "None",
+          "truth": "1.2",
+          "prediction": "To solve this problem, we need to determine the compression distance \\( d \\) of the spring when the canister stops. We'll use the principle of conservation",
+          "score": 0.0
+        },
+        {
+          "kind": "mathvista",
+          "id": "None",
+          "truth": "E",
+          "prediction": "Answer: D",
+          "score": 0.0
+        },
+        {
+          "kind": "mathvista",
+          "id": "None",
+          "truth": "400",
+          "prediction": "The highest amount that this beaker can measure is 600 ml.",
+          "score": 0.0
+        },
+        {
+          "kind": "mathvista",
+          "id": "None",
+          "truth": "8.5",
+          "prediction": "To find the radius of the circle, we need to use the Pythagorean theorem in triangle ABC, where AB is the diameter and AC and BC are the",
+          "score": 0.0
+        },
+        {
+          "kind": "mathvista",
+          "id": "None",
+          "truth": "3",
+          "prediction": "To find the limit of \\( g(x) \\) as \\( x \\) approaches -1, we need to evaluate the function at that point if it exists",
+          "score": 0.0
+        },
+        {
+          "kind": "mathvista",
+          "id": "None",
+          "truth": "Adults spider population would decrease",
+          "prediction": "Answer: (C)\nExplanation: If all the spider eggs are eaten by predators, there will be no new adults born from those eggs. Therefore, the number",
+          "score": 0.0
+        },
+        {
+          "kind": "chartqa",
+          "id": "6",
+          "truth": [
+            "14"
+          ],
+          "prediction": "12",
+          "score": 0.0
+        },
+        {
+          "kind": "chartqa",
+          "id": "7",
+          "truth": [
+            "Inspired"
+          ],
+          "prediction": "Inspired",
+          "score": 1.0
+        },
+        {
+          "kind": "chartqa",
+          "id": "8",
+          "truth": [
+            "2014"
+          ],
+          "prediction": "2014",
+          "score": 1.0
+        },
+        {
+          "kind": "chartqa",
+          "id": "9",
+          "truth": [
+            "Yes"
+          ],
+          "prediction": "Yes",
+          "score": 1.0
+        },
+        {
+          "kind": "chartqa",
+          "id": "10",
+          "truth": [
+            "24"
+          ],
+          "prediction": "21",
+          "score": 0.0
+        },
+        {
+          "kind": "chartqa",
+          "id": "11",
+          "truth": [
+            "92"
+          ],
+          "prediction": "92",
+          "score": 1.0
+        }
+      ]
+    },
+    {
+      "candidate": "stage1_adapter",
+      "probe_accuracy": 0.3333333333333333,
+      "items": [
+        {
+          "kind": "mathvista",
+          "id": "None",
+          "truth": "1.2",
+          "prediction": "To solve this problem, we need to determine the distance \\( d \\) that the spring is compressed when the canister stops.\n\nThe initial kinetic energy of the",
+          "score": 0.0
+        },
+        {
+          "kind": "mathvista",
+          "id": "None",
+          "truth": "E",
+          "prediction": "Answer:B",
+          "score": 0.0
+        },
+        {
+          "kind": "mathvista",
+          "id": "None",
+          "truth": "400",
+          "prediction": "600",
+          "score": 0.0
+        },
+        {
+          "kind": "mathvista",
+          "id": "None",
+          "truth": "8.5",
+          "prediction": "Answer:B",
+          "score": 0.0
+        },
+        {
+          "kind": "mathvista",
+          "id": "None",
+          "truth": "3",
+          "prediction": "The function \\( g(x) \\) is not defined for \\( x = -1 \\), so the limit does not exist. Therefore, the answer is \"",
+          "score": 0.0
+        },
+        {
+          "kind": "mathvista",
+          "id": "None",
+          "truth": "Adults spider population would decrease",
+          "prediction": "Answer:C Explanation:The number of adult spiders will decrease because they depend on the eggs for their survival.",
+          "score": 0.0
+        },
+        {
+          "kind": "chartqa",
+          "id": "6",
+          "truth": [
+            "14"
+          ],
+          "prediction": "12",
+          "score": 0.0
+        },
+        {
+          "kind": "chartqa",
+          "id": "7",
+          "truth": [
+            "Inspired"
+          ],
+          "prediction": "Inspired",
+          "score": 1.0
+        },
+        {
+          "kind": "chartqa",
+          "id": "8",
+          "truth": [
+            "2014"
+          ],
+          "prediction": "2014",
+          "score": 1.0
+        },
+        {
+          "kind": "chartqa",
+          "id": "9",
+          "truth": [
+            "Yes"
+          ],
+          "prediction": "Yes",
+          "score": 1.0
+        },
+        {
+          "kind": "chartqa",
+          "id": "10",
+          "truth": [
+            "24"
+          ],
+          "prediction": "52",
+          "score": 0.0
+        },
+        {
+          "kind": "chartqa",
+          "id": "11",
+          "truth": [
+            "92"
+          ],
+          "prediction": "92",
+          "score": 1.0
+        }
+      ]
+    },
+    {
+      "candidate": "p3_adapter",
+      "probe_accuracy": 0.3333333333333333,
+      "items": [
+        {
+          "kind": "mathvista",
+          "id": "None",
+          "truth": "1.2",
+          "prediction": "To solve this problem, we need to determine the compression distance \\( d \\) of the spring when the canister stops. We'll use the principle of conservation",
+          "score": 0.0
+        },
+        {
+          "kind": "mathvista",
+          "id": "None",
+          "truth": "E",
+          "prediction": "Answer:B",
+          "score": 0.0
+        },
+        {
+          "kind": "mathvista",
+          "id": "None",
+          "truth": "400",
+          "prediction": "The highest amount that this beaker can measure is 600 milliliters (mL).",
+          "score": 0.0
+        },
+        {
+          "kind": "mathvista",
+          "id": "None",
+          "truth": "8.5",
+          "prediction": "To find the radius of the circle, we need to use the Pythagorean theorem in triangle ABC, where AB is the diameter and AC and BC are the",
+          "score": 0.0
+        },
+        {
+          "kind": "mathvista",
+          "id": "None",
+          "truth": "3",
+          "prediction": "To find the limit of \\( g(x) \\) as \\( x \\) approaches -1, we need to evaluate the function at that point if it exists",
+          "score": 0.0
+        },
+        {
+          "kind": "mathvista",
+          "id": "None",
+          "truth": "Adults spider population would decrease",
+          "prediction": "Answer:C",
+          "score": 0.0
+        },
+        {
+          "kind": "chartqa",
+          "id": "6",
+          "truth": [
+            "14"
+          ],
+          "prediction": "12",
+          "score": 0.0
+        },
+        {
+          "kind": "chartqa",
+          "id": "7",
+          "truth": [
+            "Inspired"
+          ],
+          "prediction": "Inspired",
+          "score": 1.0
+        },
+        {
+          "kind": "chartqa",
+          "id": "8",
+          "truth": [
+            "2014"
+          ],
+          "prediction": "2014",
+          "score": 1.0
+        },
+        {
+          "kind": "chartqa",
+          "id": "9",
+          "truth": [
+            "Yes"
+          ],
+          "prediction": "Yes",
+          "score": 1.0
+        },
+        {
+          "kind": "chartqa",
+          "id": "10",
+          "truth": [
+            "24"
+          ],
+          "prediction": "21",
+          "score": 0.0
+        },
+        {
+          "kind": "chartqa",
+          "id": "11",
+          "truth": [
+            "92"
+          ],
+          "prediction": "92",
+          "score": 1.0
+        }
+      ]
+    },
+    {
+      "candidate": "e1_chart",
+      "probe_accuracy": 0.3333333333333333,
+      "items": [
+        {
+          "kind": "mathvista",
+          "id": "None",
+          "truth": "1.2",
+          "prediction": "To solve this problem, we need to determine the distance \\( d \\) that the spring is compressed when the canister stops. We'll use the principle of",
+          "score": 0.0
+        },
+        {
+          "kind": "mathvista",
+          "id": "None",
+          "truth": "E",
+          "prediction": "Answer:D",
+          "score": 0.0
+        },
+        {
+          "kind": "mathvista",
+          "id": "None",
+          "truth": "400",
+          "prediction": "The highest amount this beaker can measure is 600 ml.",
+          "score": 0.0
+        },
+        {
+          "kind": "mathvista",
+          "id": "None",
+          "truth": "8.5",
+          "prediction": "Answer:B",
+          "score": 0.0
+        },
+        {
+          "kind": "mathvista",
+          "id": "None",
+          "truth": "3",
+          "prediction": "The limit of \\( g(x) \\) as \\( x \\) approaches -1 cannot be determined from the given graph alone because the function does not have a",
+          "score": 0.0
+        },
+        {
+          "kind": "mathvista",
+          "id": "None",
+          "truth": "Adults spider population would decrease",
+          "prediction": "Answer:C",
+          "score": 0.0
+        },
+        {
+          "kind": "chartqa",
+          "id": "6",
+          "truth": [
+            "14"
+          ],
+          "prediction": "12",
+          "score": 0.0
+        },
+        {
+          "kind": "chartqa",
+          "id": "7",
+          "truth": [
+            "Inspired"
+          ],
+          "prediction": "Inspired",
+          "score": 1.0
+        },
+        {
+          "kind": "chartqa",
+          "id": "8",
+          "truth": [
+            "2014"
+          ],
+          "prediction": "2014",
+          "score": 1.0
+        },
+        {
+          "kind": "chartqa",
+          "id": "9",
+          "truth": [
+            "Yes"
+          ],
+          "prediction": "Yes",
+          "score": 1.0
+        },
+        {
+          "kind": "chartqa",
+          "id": "10",
+          "truth": [
+            "24"
+          ],
+          "prediction": "52",
+          "score": 0.0
+        },
+        {
+          "kind": "chartqa",
+          "id": "11",
+          "truth": [
+            "92"
+          ],
+          "prediction": "92",
+          "score": 1.0
+        }
+      ]
+    },
+    {
+      "candidate": "e1_math",
+      "probe_accuracy": 0.3333333333333333,
+      "items": [
+        {
+          "kind": "mathvista",
+          "id": "None",
+          "truth": "1.2",
+          "prediction": "To solve this problem, we need to determine the compression distance \\( d \\) of the spring when the canister stops. We'll use the principle of conservation",
+          "score": 0.0
+        },
+        {
+          "kind": "mathvista",
+          "id": "None",
+          "truth": "E",
+          "prediction": "Answer:B",
+          "score": 0.0
+        },
+        {
+          "kind": "mathvista",
+          "id": "None",
+          "truth": "400",
+          "prediction": "The highest amount that this beaker can measure is 600 milliliters (mL).",
+          "score": 0.0
+        },
+        {
+          "kind": "mathvista",
+          "id": "None",
+          "truth": "8.5",
+          "prediction": "To find the radius of the circle, we need to use the Pythagorean theorem in triangle ABC, where AB is the diameter and AC and BC are the",
+          "score": 0.0
+        },
+        {
+          "kind": "mathvista",
+          "id": "None",
+          "truth": "3",
+          "prediction": "To find the limit of \\( g(x) \\) as \\( x \\) approaches -1, we need to evaluate the function at that point if it exists",
+          "score": 0.0
+        },
+        {
+          "kind": "mathvista",
+          "id": "None",
+          "truth": "Adults spider population would decrease",
+          "prediction": "Answer:C",
+          "score": 0.0
+        },
+        {
+          "kind": "chartqa",
+          "id": "6",
+          "truth": [
+            "14"
+          ],
+          "prediction": "12",
+          "score": 0.0
+        },
+        {
+          "kind": "chartqa",
+          "id": "7",
+          "truth": [
+            "Inspired"
+          ],
+          "prediction": "Inspired",
+          "score": 1.0
+        },
+        {
+          "kind": "chartqa",
+          "id": "8",
+          "truth": [
+            "2014"
+          ],
+          "prediction": "2014",
+          "score": 1.0
+        },
+        {
+          "kind": "chartqa",
+          "id": "9",
+          "truth": [
+            "Yes"
+          ],
+          "prediction": "Yes",
+          "score": 1.0
+        },
+        {
+          "kind": "chartqa",
+          "id": "10",
+          "truth": [
+            "24"
+          ],
+          "prediction": "21",
+          "score": 0.0
+        },
+        {
+          "kind": "chartqa",
+          "id": "11",
+          "truth": [
+            "92"
+          ],
+          "prediction": "92",
+          "score": 1.0
+        }
+      ]
+    }
+  ]
+}
