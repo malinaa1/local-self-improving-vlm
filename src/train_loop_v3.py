@@ -3,6 +3,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import os
 from collections import defaultdict
 import random
 import time
@@ -40,6 +41,10 @@ from hardware import snapshot
 from scoring import normalize
 from modeling_v3 import load_model_and_processor, restore_adapter, save_adapter
 from state import append_jsonl, append_log, read_control, read_jsonl, read_json, write_json
+
+GUARD_PROBES_FILE = Path(os.getenv("GUARD_PROBES_FILE", ""))
+GUARD_TOLERANCE = float(os.getenv("GUARD_TOLERANCE", "0.05"))
+GUARD_FAST_N = int(os.getenv("GUARD_FAST_N", "3"))
 
 
 def load_dataset() -> list[dict]:
@@ -212,6 +217,16 @@ def run(args: argparse.Namespace) -> None:
     write_json(STATUS_V3_FILE, {"state": "loading_model", "round": start_round - 1, "message": "loading model", "best": best, "hardware": snapshot()})
     model, processor = load_model_and_processor(MODEL_V3_DIR, adapter_dir=resume_adapter)
     append_log(f"v3 model loaded; trainable params: {sum(p.numel() for p in model.parameters() if p.requires_grad):,}; resume_adapter={resume_adapter or 'fresh'}")
+    fast_guard = None
+    best_guard = {"total": -1.0, "round": 0}
+    if GUARD_PROBES_FILE and GUARD_PROBES_FILE.exists():
+        from guard_gate import FastGuard
+
+        fast_guard = FastGuard(GUARD_PROBES_FILE, GUARD_FAST_N)
+        append_log(f"guard gating enabled with {GUARD_FAST_N} probes per dimension")
+        anchor = fast_guard.score(model, processor)["total"]
+        best_guard = {"total": anchor, "round": 0, "note": "base anchor"}
+        append_log(f"guard base anchor on fast probes={anchor:.3f}")
 
     start = time.time()
     for round_idx in range(start_round, start_round + args.rounds):
@@ -236,13 +251,25 @@ def run(args: argparse.Namespace) -> None:
         after = evaluate_v2(model, processor, eval_rows, consensus_rows=consensus_rows, intervention_rows=intervention_rows)
         save_hard_examples(after)
         quality = after["quality"]
-        keep = quality >= before["quality"] - REGRESSION_TOLERANCE and quality >= best["quality"] - REGRESSION_TOLERANCE
-        if keep and quality > best["quality"]:
-            best = {"quality": quality, "round": round_idx, **compact_metrics(after)}
-            save_adapter(model, processor, BEST_ADAPTER_V3_DIR)
-        elif not keep:
-            append_log(f"v3 round {round_idx} regression detected; restoring best adapter from round {best['round']}")
-            restore_adapter(model, BEST_ADAPTER_V3_DIR)
+        guard_score = fast_guard.score(model, processor) if fast_guard else None
+        if fast_guard is not None:
+            if quality > best["quality"]:
+                best = {"quality": quality, "round": round_idx, **compact_metrics(after)}
+            keep = guard_score["total"] >= best_guard["total"] - GUARD_TOLERANCE
+            if keep and guard_score["total"] > best_guard["total"]:
+                best_guard = {"total": guard_score["total"], "round": round_idx, **guard_score}
+                save_adapter(model, processor, BEST_ADAPTER_V3_DIR)
+            elif not keep:
+                append_log(f"v3 round {round_idx} guard regression detected; restoring best adapter from guard round {best_guard['round']}")
+                restore_adapter(model, BEST_ADAPTER_V3_DIR)
+        else:
+            keep = quality >= before["quality"] - REGRESSION_TOLERANCE and quality >= best["quality"] - REGRESSION_TOLERANCE
+            if keep and quality > best["quality"]:
+                best = {"quality": quality, "round": round_idx, **compact_metrics(after)}
+                save_adapter(model, processor, BEST_ADAPTER_V3_DIR)
+            elif not keep:
+                append_log(f"v3 round {round_idx} regression detected; restoring best adapter from round {best['round']}")
+                restore_adapter(model, BEST_ADAPTER_V3_DIR)
 
         if round_idx % args.save_every == 0:
             save_adapter(model, processor, ADAPTER_V3_DIR / f"round_{round_idx:03d}")
@@ -258,6 +285,8 @@ def run(args: argparse.Namespace) -> None:
             **{f"after_{k}": v for k, v in compact_metrics(after).items()},
             "kept": keep,
             "best": best,
+            "guard_score": guard_score,
+            "best_guard": best_guard if fast_guard else None,
             "hardware": snapshot(),
             "sample_predictions": after.get("visual_predictions", [])[:3],
         }
@@ -270,14 +299,17 @@ def run(args: argparse.Namespace) -> None:
             "round": round_idx,
             "message": f"v3 round {round_idx} complete",
             "best": best,
+            "guard_score": guard_score,
+            "best_guard": best_guard if fast_guard else None,
             "current": compact_metrics(after),
             "loss": avg_loss,
             "elapsed_s": time.time() - start,
             "hardware": snapshot(),
         })
+        guard_part = f", guard={guard_score['total']:.3f}" if guard_score is not None else ""
         append_log(
             f"v3 round {round_idx}: loss={avg_loss:.4f}, visual={after['visual_exact']:.3f}, quality={quality:.3f}, "
-            f"grounding={after['visual_dependence']:.3f}, hallucination_fp={after['hallucination_fp']:.3f}, kept={keep}"
+            f"grounding={after['visual_dependence']:.3f}, hallucination_fp={after['hallucination_fp']:.3f}{guard_part}, kept={keep}"
         )
         if args.duration_minutes and (time.time() - start) / 60 >= args.duration_minutes:
             append_log("v3 duration limit reached")
@@ -287,7 +319,7 @@ def run(args: argparse.Namespace) -> None:
         final = evaluate_v2(model, processor, test_rows, consensus_rows=test_rows[:EVAL_CONSENSUS_SAMPLES], intervention_rows=test_rows[:EVAL_INTERVENTION_SAMPLES])
         write_json(FINAL_TEST_V3_FILE, compact_metrics(final))
         append_log(f"v3 final test: {compact_metrics(final)}")
-    write_json(STATUS_V3_FILE, {"dataset_fingerprint": dataset_fingerprint, "state": "completed", "message": "v3 self-iterating loop completed", "best": best, "elapsed_s": time.time() - start, "hardware": snapshot()})
+    write_json(STATUS_V3_FILE, {"dataset_fingerprint": dataset_fingerprint, "state": "completed", "message": "v3 self-iterating loop completed", "best": best, "best_guard": best_guard if fast_guard else None, "elapsed_s": time.time() - start, "hardware": snapshot()})
     append_log(f"v3 training completed; best={best}")
 
 

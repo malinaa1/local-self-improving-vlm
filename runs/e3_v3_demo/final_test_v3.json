@@ -1,0 +1,34 @@
+{
+  "visual_exact": 0.7804878048780488,
+  "visual_semantic_exact": 0.7804878048780488,
+  "visual_f1": 0.7804878048780488,
+  "text_exact": 0.6585365853658537,
+  "text_semantic_exact": 0.6585365853658537,
+  "text_f1": 0.6585365853658537,
+  "visual_semantic": 0.7804878048780488,
+  "text_semantic": 0.6585365853658537,
+  "text_visual_gap": -0.12195121951219512,
+  "visual_dependence": 1.0,
+  "evidence_drift": 0.0,
+  "hallucination_fp": 0.0,
+  "consensus_support": 1.0,
+  "capability_metrics": {
+    "chart": {
+      "count": 22,
+      "visual_exact": 0.7272727272727273,
+      "visual_semantic": 0.7272727272727273,
+      "visual_f1": 0.7272727272727273,
+      "text_exact": 0.5454545454545454,
+      "visual_dependence": 1.0
+    },
+    "math_visual": {
+      "count": 19,
+      "visual_exact": 0.8421052631578947,
+      "visual_semantic": 0.8421052631578947,
+      "visual_f1": 0.8421052631578947,
+      "text_exact": 0.7894736842105263,
+      "visual_dependence": 1.0
+    }
+  },
+  "quality": 0.8353658536585367
+}
