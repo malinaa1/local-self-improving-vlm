@@ -1,0 +1,434 @@
+{
+  "created": 1798261853.3926818,
+  "probes": {
+    "mathvista": [
+      1,
+      3,
+      21,
+      39,
+      48,
+      0,
+      2,
+      4,
+      5,
+      6
+    ],
+    "chartqa": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      0,
+      1,
+      7,
+      9,
+      13
+    ],
+    "humaneval": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      10,
+      11,
+      17
+    ]
+  },
+  "results": [
+    {
+      "candidate": "base",
+      "items": {
+        "mathvista_1": {
+          "score": 1.0,
+          "prediction": "The measuring cup in the image has markings for different volumes. The largest marking on the cup is 1000 grams. Therefore, the total volume of"
+        },
+        "mathvista_3": {
+          "score": 1.0,
+          "prediction": "4"
+        },
+        "mathvista_21": {
+          "score": 1.0,
+          "prediction": "0"
+        },
+        "mathvista_39": {
+          "score": 1.0,
+          "prediction": "7"
+        },
+        "mathvista_48": {
+          "score": 1.0,
+          "prediction": "The sign in the corner has the word \"ONE\" written on it. The sum of the digits on either end of the sign is:\n\n1 + 0"
+        },
+        "mathvista_0": {
+          "score": 0.0,
+          "prediction": "To solve this problem, we need to determine the compression distance \\( d \\) of the spring when the canister stops. We'll use the principle of conservation"
+        },
+        "mathvista_2": {
+          "score": 0.0,
+          "prediction": "Answer:B"
+        },
+        "mathvista_4": {
+          "score": 0.0,
+          "prediction": "To find $m\\angle H$, we need to use the fact that the sum of the interior angles of a pentagon is always 540 degrees"
+        },
+        "mathvista_5": {
+          "score": 0.0,
+          "prediction": "To find the length of AC, we need to use the information given about points D being the midpoint of AC and knowing that CB = 4.0 and"
+        },
+        "mathvista_6": {
+          "score": 0.0,
+          "prediction": "Answer: (E) quarter past"
+        },
+        "chartqa_2": {
+          "score": 1.0,
+          "prediction": "3"
+        },
+        "chartqa_3": {
+          "score": 1.0,
+          "prediction": "No"
+        },
+        "chartqa_4": {
+          "score": 1.0,
+          "prediction": "23"
+        },
+        "chartqa_5": {
+          "score": 1.0,
+          "prediction": "6"
+        },
+        "chartqa_6": {
+          "score": 1.0,
+          "prediction": "62"
+        },
+        "chartqa_0": {
+          "score": 0.0,
+          "prediction": "12"
+        },
+        "chartqa_1": {
+          "score": 0.0,
+          "prediction": "0.4"
+        },
+        "chartqa_7": {
+          "score": 0.0,
+          "prediction": "No"
+        },
+        "chartqa_9": {
+          "score": 0.0,
+          "prediction": "3"
+        },
+        "chartqa_13": {
+          "score": 0.0,
+          "prediction": "23.0"
+        },
+        "humaneval_0": {
+          "score": 1.0,
+          "prediction": "```python\nfrom typing import List\n\ndef has_close_elements(numbers: List[float], threshold: float) -> bool:\n    \"\"\"\n    Check if in given list of numbers, are any two numbers closer to each other than\n",
+          "detail": ""
+        },
+        "humaneval_1": {
+          "score": 1.0,
+          "prediction": "```python\nfrom typing import List\n\ndef separate_paren_groups(paren_string: str) -> List[str]:\n    result = []\n    current_group = \"\"\n    stack = []\n\n    for char in paren_string:\n        if char == '(",
+          "detail": ""
+        },
+        "humaneval_2": {
+          "score": 1.0,
+          "prediction": "```python\ndef truncate_number(number: float) -> float:\n    return number - int(number)\n```",
+          "detail": ""
+        },
+        "humaneval_3": {
+          "score": 1.0,
+          "prediction": "```python\nfrom typing import List\n\ndef below_zero(operations: List[int]) -> bool:\n    balance = 0\n    for operation in operations:\n        balance += operation\n        if balance < 0:\n            retu",
+          "detail": ""
+        },
+        "humaneval_4": {
+          "score": 1.0,
+          "prediction": "```python\nfrom typing import *\nimport numpy as np\n\ndef mean_absolute_deviation(numbers: List[float]) -> float:\n    # Calculate the mean of the numbers\n    mean_value = np.mean(numbers)\n    \n    # Calc",
+          "detail": ""
+        },
+        "humaneval_10": {
+          "score": 0.0,
+          "prediction": "```python\ndef make_palindrome(string: str) -> str:\n    \"\"\" Find the shortest palindrome that begins with a supplied string.\n    Algorithm idea is simple:\n    - Find the longest postfix of supplied str",
+          "detail": "  File \"C:\\Users\\tandu\\AppData\\Local\\Temp\\tmp_denofjv.py\", line 1\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+        },
+        "humaneval_11": {
+          "score": 0.0,
+          "prediction": "```python\nfrom typing import *\nfrom itertools import zip_longest\n\ndef string_xor(a: str, b: str) -> str:\n    # Ensure both strings have the same length by padding with zeros if necessary\n    a = a.zfi",
+          "detail": "ta\\Local\\Temp\\tmp90pqu3e8.py\", line 9, in string_xor\n    result = ''.join(bit for bit in zip_longest(a, b, fillvalue='0') if bit != '0')\nTypeError: sequence item 0: expected str instance, tuple found\n"
+        },
+        "humaneval_17": {
+          "score": 0.0,
+          "prediction": "```python\nfrom typing import List\n\ndef parse_music(music_string: str) -> List[int]:\n    result = []\n    for char in music_string:\n        if char == 'o':\n            result.append(4)\n        elif char",
+          "detail": "^^^\n  File \"C:\\Users\\tandu\\AppData\\Local\\Temp\\tmpcgfed40p.py\", line 25, in check\n    assert candidate('.| .| .| .|') == [1, 1, 1, 1]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+        }
+      },
+      "by_kind": {
+        "mathvista": 0.5,
+        "chartqa": 0.5,
+        "humaneval": 0.625
+      },
+      "total": 0.5357142857142857
+    },
+    {
+      "candidate": "stage1_adapter",
+      "items": {
+        "mathvista_1": {
+          "score": 1.0,
+          "prediction": "The total volume of the measuring cup is 1000 grams."
+        },
+        "mathvista_3": {
+          "score": 1.0,
+          "prediction": "4"
+        },
+        "mathvista_21": {
+          "score": 1.0,
+          "prediction": "0"
+        },
+        "mathvista_39": {
+          "score": 1.0,
+          "prediction": "7"
+        },
+        "mathvista_48": {
+          "score": 0.0,
+          "prediction": "The sum of the digits on either end of the sign in the corner is 6."
+        },
+        "mathvista_0": {
+          "score": 0.0,
+          "prediction": "To solve this problem, we need to determine the distance \\( d \\) that the spring is compressed when the canister stops.\n\nThe initial kinetic energy of the"
+        },
+        "mathvista_2": {
+          "score": 0.0,
+          "prediction": "Answer:B"
+        },
+        "mathvista_4": {
+          "score": 0.0,
+          "prediction": "To find $m\\angle H$, we need to determine the value of $x$ first. Since the sum of the interior angles of a pentagon is"
+        },
+        "mathvista_5": {
+          "score": 0.0,
+          "prediction": "Answer:B"
+        },
+        "mathvista_6": {
+          "score": 0.0,
+          "prediction": "Answer: quarter"
+        },
+        "chartqa_2": {
+          "score": 1.0,
+          "prediction": "3"
+        },
+        "chartqa_3": {
+          "score": 1.0,
+          "prediction": "no"
+        },
+        "chartqa_4": {
+          "score": 0.0,
+          "prediction": "29"
+        },
+        "chartqa_5": {
+          "score": 1.0,
+          "prediction": "6"
+        },
+        "chartqa_6": {
+          "score": 1.0,
+          "prediction": "62"
+        },
+        "chartqa_0": {
+          "score": 0.0,
+          "prediction": "12"
+        },
+        "chartqa_1": {
+          "score": 0.0,
+          "prediction": "0.16"
+        },
+        "chartqa_7": {
+          "score": 0.0,
+          "prediction": "no"
+        },
+        "chartqa_9": {
+          "score": 0.0,
+          "prediction": "3"
+        },
+        "chartqa_13": {
+          "score": 0.0,
+          "prediction": "23"
+        },
+        "humaneval_0": {
+          "score": 0.0,
+          "prediction": "```python\nfrom typing import *\nfrom itertools import pairwise\n\ndef has_close_elements(numbers: List[float], threshold: float) -> bool:\n    return any(abs(a - b) < threshold for a, b in pairwise(number",
+          "detail": "\\tandu\\AppData\\Local\\Temp\\tmp3a4hdc1u.py\", line 18, in check\n    assert candidate([1.0, 2.0, 5.9, 4.0, 5.0], 0.95) == True\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+        },
+        "humaneval_1": {
+          "score": 1.0,
+          "prediction": "```python\nfrom typing import *\nfrom typing import List\n\ndef separate_paren_groups(paren_string: str) -> List[str]:\n    result = []\n    current_group = \"\"\n    balance = 0\n    for char in paren_string.r",
+          "detail": ""
+        },
+        "humaneval_2": {
+          "score": 1.0,
+          "prediction": "```python\ndef truncate_number(number: float) -> float:\n    return number - int(number)\n```",
+          "detail": ""
+        },
+        "humaneval_3": {
+          "score": 1.0,
+          "prediction": "```python\nfrom typing import List\n\ndef below_zero(operations: List[int]) -> bool:\n    balance = 0\n    for operation in operations:\n        balance += operation\n        if balance < 0:\n            retu",
+          "detail": ""
+        },
+        "humaneval_4": {
+          "score": 1.0,
+          "prediction": "```python\nfrom typing import *\nfrom math import sqrt\n\ndef mean_absolute_deviation(numbers: List[float]) -> float:\n    n = len(numbers)\n    if n == 0:\n        return 0.0\n    \n    mean = sum(numbers) / ",
+          "detail": ""
+        },
+        "humaneval_10": {
+          "score": 0.0,
+          "prediction": "```python\ndef make_palindrome(string: str) -> str:\n    \"\"\" Find the shortest palindrome that begins with a supplied string.\n    Algorithm idea is simple:\n    - Find the longest postfix of supplied str",
+          "detail": "AppData\\Local\\Temp\\tmpu8pdurdg.py\", line 14, in make_palindrome\n    if is_palindrome(string[:i]):\n       ^^^^^^^^^^^^^\nNameError: name 'is_palindrome' is not defined. Did you mean: 'make_palindrome'?\n"
+        },
+        "humaneval_11": {
+          "score": 1.0,
+          "prediction": "```python\nfrom typing import *\n\ndef string_xor(a: str, b: str) -> str:\n    result = ''\n    for i in range(len(a)):\n        if a[i] == b[i]:\n            result += '0'\n        else:\n            result +",
+          "detail": ""
+        },
+        "humaneval_17": {
+          "score": 0.0,
+          "prediction": "```python\nfrom typing import *\n\ndef parse_music(music_string: str) -> List[int]:\n    result = []\n    for char in music_string:\n        if char == 'o':\n            result.append(4)\n        elif char ==",
+          "detail": "\\Temp\\tmpgoik3rol.py\", line 26, in check\n    assert candidate('o| o| .| .| o o o o') == [2, 2, 1, 1, 4, 4, 4, 4]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+        }
+      },
+      "by_kind": {
+        "mathvista": 0.4,
+        "chartqa": 0.4,
+        "humaneval": 0.625
+      },
+      "total": 0.4642857142857143
+    },
+    {
+      "candidate": "p3_adapter",
+      "items": {
+        "mathvista_1": {
+          "score": 1.0,
+          "prediction": "The total volume of the measuring cup is 1000 grams."
+        },
+        "mathvista_3": {
+          "score": 1.0,
+          "prediction": "4"
+        },
+        "mathvista_21": {
+          "score": 1.0,
+          "prediction": "0"
+        },
+        "mathvista_39": {
+          "score": 1.0,
+          "prediction": "7"
+        },
+        "mathvista_48": {
+          "score": 1.0,
+          "prediction": "The sign in the corner has the word \"ONE\" written on it. The sum of the digits on either end of the sign is:\n\n1 + 0"
+        },
+        "mathvista_0": {
+          "score": 0.0,
+          "prediction": "To solve this problem, we need to determine the compression distance \\( d \\) of the spring when the canister stops. We'll use the principle of conservation"
+        },
+        "mathvista_2": {
+          "score": 0.0,
+          "prediction": "Answer:B"
+        },
+        "mathvista_4": {
+          "score": 0.0,
+          "prediction": "To find $m\\angle H$, we need to use the fact that the sum of the interior angles of a pentagon is always $540^\\"
+        },
+        "mathvista_5": {
+          "score": 0.0,
+          "prediction": "Answer:B"
+        },
+        "mathvista_6": {
+          "score": 0.0,
+          "prediction": "Answer: (E) quarter past"
+        },
+        "chartqa_2": {
+          "score": 1.0,
+          "prediction": "3"
+        },
+        "chartqa_3": {
+          "score": 1.0,
+          "prediction": "No"
+        },
+        "chartqa_4": {
+          "score": 1.0,
+          "prediction": "23"
+        },
+        "chartqa_5": {
+          "score": 1.0,
+          "prediction": "6"
+        },
+        "chartqa_6": {
+          "score": 1.0,
+          "prediction": "62"
+        },
+        "chartqa_0": {
+          "score": 0.0,
+          "prediction": "12"
+        },
+        "chartqa_1": {
+          "score": 0.0,
+          "prediction": "0.4"
+        },
+        "chartqa_7": {
+          "score": 0.0,
+          "prediction": "No"
+        },
+        "chartqa_9": {
+          "score": 0.0,
+          "prediction": "3"
+        },
+        "chartqa_13": {
+          "score": 0.0,
+          "prediction": "23"
+        },
+        "humaneval_0": {
+          "score": 1.0,
+          "prediction": "```python\nfrom typing import List\n\ndef has_close_elements(numbers: List[float], threshold: float) -> bool:\n    \"\"\"\n    Check if in given list of numbers, are any two numbers closer to each other than\n",
+          "detail": ""
+        },
+        "humaneval_1": {
+          "score": 1.0,
+          "prediction": "```python\nfrom typing import List\n\ndef separate_paren_groups(paren_string: str) -> List[str]:\n    result = []\n    current_group = \"\"\n    stack = []\n\n    for char in paren_string.replace(\" \", \"\"):\n    ",
+          "detail": ""
+        },
+        "humaneval_2": {
+          "score": 1.0,
+          "prediction": "```python\ndef truncate_number(number: float) -> float:\n    return number - int(number)\n```",
+          "detail": ""
+        },
+        "humaneval_3": {
+          "score": 1.0,
+          "prediction": "```python\nfrom typing import List\n\ndef below_zero(operations: List[int]) -> bool:\n    balance = 0\n    for operation in operations:\n        balance += operation\n        if balance < 0:\n            retu",
+          "detail": ""
+        },
+        "humaneval_4": {
+          "score": 1.0,
+          "prediction": "```python\nfrom typing import *\nimport numpy as np\n\ndef mean_absolute_deviation(numbers: List[float]) -> float:\n    mean = np.mean(numbers)\n    deviations = [abs(x - mean) for x in numbers]\n    mad = n",
+          "detail": ""
+        },
+        "humaneval_10": {
+          "score": 0.0,
+          "prediction": "```python\ndef make_palindrome(string: str) -> str:\n    \"\"\" Find the shortest palindrome that begins with a supplied string.\n    Algorithm idea is simple:\n    - Find the longest postfix of supplied str",
+          "detail": "  File \"C:\\Users\\tandu\\AppData\\Local\\Temp\\tmp6rfakscj.py\", line 1\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+        },
+        "humaneval_11": {
+          "score": 0.0,
+          "prediction": "```python\nfrom typing import *\nfrom itertools import zip_longest\n\ndef string_xor(a: str, b: str) -> str:\n    # Ensure both strings have the same length by padding with zeros if necessary\n    a = a.zfi",
+          "detail": "ocal\\Temp\\tmpwq7ioa9f.py\", line 9, in string_xor\n    xor_result = ''.join(bit for bit in zip_longest(a, b, fillvalue='0') if bit != '0')\nTypeError: sequence item 0: expected str instance, tuple found\n"
+        },
+        "humaneval_17": {
+          "score": 0.0,
+          "prediction": "```python\nfrom typing import List\n\ndef parse_music(music_string: str) -> List[int]:\n    result = []\n    for char in music_string:\n        if char == 'o':\n            result.append(4)\n        elif char",
+          "detail": "^^^\n  File \"C:\\Users\\tandu\\AppData\\Local\\Temp\\tmptr0v6sae.py\", line 25, in check\n    assert candidate('.| .| .| .|') == [1, 1, 1, 1]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+        }
+      },
+      "by_kind": {
+        "mathvista": 0.5,
+        "chartqa": 0.5,
+        "humaneval": 0.625
+      },
+      "total": 0.5357142857142857
+    }
+  ]
+}
