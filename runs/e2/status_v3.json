@@ -1,0 +1,52 @@
+{
+  "dataset_fingerprint": "77ecd0807175c516029e38e691e62cdd598f2d124e6852246e301af114720536",
+  "state": "completed",
+  "message": "v3 self-iterating loop completed",
+  "best": {
+    "quality": 0.75,
+    "round": 2,
+    "visual_exact": 0.6666666666666666,
+    "visual_semantic_exact": 0.6666666666666666,
+    "visual_f1": 0.6666666666666666,
+    "text_exact": 0.8333333333333334,
+    "text_semantic_exact": 0.8333333333333334,
+    "text_f1": 0.8333333333333334,
+    "visual_semantic": 0.6666666666666666,
+    "text_semantic": 0.8333333333333334,
+    "text_visual_gap": 0.16666666666666674,
+    "visual_dependence": 1.0,
+    "evidence_drift": 0.0,
+    "hallucination_fp": 0.0,
+    "consensus_support": 0.7777777777777778,
+    "capability_metrics": {
+      "chart": {
+        "count": 12,
+        "visual_exact": 0.5833333333333334,
+        "visual_semantic": 0.5833333333333334,
+        "visual_f1": 0.5833333333333334,
+        "text_exact": 0.75,
+        "visual_dependence": 1.0
+      },
+      "math_visual": {
+        "count": 12,
+        "visual_exact": 0.75,
+        "visual_semantic": 0.75,
+        "visual_f1": 0.75,
+        "text_exact": 0.9166666666666666,
+        "visual_dependence": 1.0
+      }
+    }
+  },
+  "elapsed_s": 1763.9592912197113,
+  "hardware": {
+    "timestamp": "2026-12-26T05:51:07.979258+00:00",
+    "cpu_pct": 11.2,
+    "ram_used_mb": 9896.5,
+    "ram_total_mb": 16159.9,
+    "gpu_util_pct": 5.0,
+    "vram_used_mb": 7767.0,
+    "vram_total_mb": 8188.0,
+    "gpu_temp_c": 52.55,
+    "gpu_power_w": 33.26
+  }
+}

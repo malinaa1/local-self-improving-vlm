@@ -1,0 +1,55 @@
+running: D:\MOD\text\.venv\Scripts\python.exe src/data_gen_e2.py
+wrote 431 rows to D:\MOD\text\data\dataset_e2.jsonl; splits {'val': 42, 'train': 348, 'test': 41}
+running: D:\MOD\text\.venv\Scripts\python.exe src/train_loop_v3.py --rounds 6 --steps-per-round 6 --duration-minutes 40 --save-every 6 --device cuda
+running: D:\MOD\text\.venv\Scripts\python.exe src/guard.py --adapter D:\MOD\text\artifacts\e2\best_adapter --out D:\MOD\text\runs\e2\guard_result.json
+{
+  "created": 1798264921.4818084,
+  "candidate_adapter": "D:\\MOD\\text\\artifacts\\e2\\best_adapter",
+  "baseline_file": "D:\\MOD\\text\\data\\guard_baseline.json",
+  "summary": {
+    "by_kind": {
+      "mathvista": 0.4,
+      "chartqa": 0.5,
+      "humaneval": 0.75
+    },
+    "total": 0.6
+  },
+  "baseline_summary": {
+    "by_kind": {
+      "mathvista": 0.5,
+      "chartqa": 0.5,
+      "humaneval": 0.85
+    },
+    "total": 0.675
+  },
+  "verdict": "fail",
+  "regressed": [
+    "humaneval",
+    "mathvista"
+  ],
+  "total_delta_pp": -7.5,
+  "rows": [
+    {
+      "kind": "chartqa",
+      "candidate": 0.5,
+      "baseline": 0.5,
+      "delta_pp": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "humaneval",
+      "candidate": 0.75,
+      "baseline": 0.85,
+      "delta_pp": -10.0,
+      "pass": false
+    },
+    {
+      "kind": "mathvista",
+      "candidate": 0.4,
+      "baseline": 0.5,
+      "delta_pp": -10.0,
+      "pass": false
+    }
+  ]
+}
+total elapsed 605.8s -> D:\MOD\text\runs\e2\guard_result.json
