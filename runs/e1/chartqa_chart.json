@@ -1,0 +1,417 @@
+{
+  "created": 1798259263.366076,
+  "model": "Qwen2.5-VL-3B-Instruct",
+  "adapter": "D:\\MOD\\text\\artifacts\\e1\\chart\\best_adapter",
+  "smoke": false,
+  "results": [
+    {
+      "benchmark": "ChartQA-test",
+      "kind": "chartqa",
+      "samples": 50,
+      "accuracy": 0.6,
+      "elapsed_s": 81.62,
+      "items": [
+        {
+          "id": "0",
+          "truth": [
+            "14"
+          ],
+          "prediction": "12",
+          "score": 0.0
+        },
+        {
+          "id": "1",
+          "truth": [
+            "0.57"
+          ],
+          "prediction": "0.4",
+          "score": 0.0
+        },
+        {
+          "id": "2",
+          "truth": [
+            "3"
+          ],
+          "prediction": "3",
+          "score": 1.0
+        },
+        {
+          "id": "3",
+          "truth": [
+            "No"
+          ],
+          "prediction": "No",
+          "score": 1.0
+        },
+        {
+          "id": "4",
+          "truth": [
+            "23"
+          ],
+          "prediction": "23",
+          "score": 1.0
+        },
+        {
+          "id": "5",
+          "truth": [
+            "6"
+          ],
+          "prediction": "6",
+          "score": 1.0
+        },
+        {
+          "id": "6",
+          "truth": [
+            "62"
+          ],
+          "prediction": "62",
+          "score": 1.0
+        },
+        {
+          "id": "7",
+          "truth": [
+            "Yes"
+          ],
+          "prediction": "No",
+          "score": 0.0
+        },
+        {
+          "id": "8",
+          "truth": [
+            "Inspired"
+          ],
+          "prediction": "Inspired",
+          "score": 1.0
+        },
+        {
+          "id": "9",
+          "truth": [
+            "0.03"
+          ],
+          "prediction": "3",
+          "score": 0.0
+        },
+        {
+          "id": "10",
+          "truth": [
+            "1"
+          ],
+          "prediction": "1",
+          "score": 1.0
+        },
+        {
+          "id": "11",
+          "truth": [
+            "0.08"
+          ],
+          "prediction": "0.08",
+          "score": 1.0
+        },
+        {
+          "id": "12",
+          "truth": [
+            "17"
+          ],
+          "prediction": "31",
+          "score": 0.0
+        },
+        {
+          "id": "13",
+          "truth": [
+            "21.6"
+          ],
+          "prediction": "20.3",
+          "score": 0.0
+        },
+        {
+          "id": "14",
+          "truth": [
+            "2"
+          ],
+          "prediction": "2",
+          "score": 1.0
+        },
+        {
+          "id": "15",
+          "truth": [
+            "2"
+          ],
+          "prediction": "2",
+          "score": 1.0
+        },
+        {
+          "id": "16",
+          "truth": [
+            "2014"
+          ],
+          "prediction": "2014",
+          "score": 1.0
+        },
+        {
+          "id": "17",
+          "truth": [
+            "2011"
+          ],
+          "prediction": "2013-2014",
+          "score": 0.0
+        },
+        {
+          "id": "18",
+          "truth": [
+            "1"
+          ],
+          "prediction": "1",
+          "score": 1.0
+        },
+        {
+          "id": "19",
+          "truth": [
+            "No"
+          ],
+          "prediction": "Yes",
+          "score": 0.0
+        },
+        {
+          "id": "20",
+          "truth": [
+            "green line"
+          ],
+          "prediction": "(ILO)",
+          "score": 0.0
+        },
+        {
+          "id": "21",
+          "truth": [
+            "2008"
+          ],
+          "prediction": "2012",
+          "score": 0.0
+        },
+        {
+          "id": "22",
+          "truth": [
+            "29"
+          ],
+          "prediction": "29",
+          "score": 1.0
+        },
+        {
+          "id": "23",
+          "truth": [
+            "1.216666667"
+          ],
+          "prediction": "0.21875",
+          "score": 0.0
+        },
+        {
+          "id": "24",
+          "truth": [
+            "Yes"
+          ],
+          "prediction": "Yes",
+          "score": 1.0
+        },
+        {
+          "id": "25",
+          "truth": [
+            "Yes"
+          ],
+          "prediction": "Yes",
+          "score": 1.0
+        },
+        {
+          "id": "26",
+          "truth": [
+            "80"
+          ],
+          "prediction": "80",
+          "score": 1.0
+        },
+        {
+          "id": "27",
+          "truth": [
+            "77"
+          ],
+          "prediction": "77",
+          "score": 1.0
+        },
+        {
+          "id": "28",
+          "truth": [
+            "0.6"
+          ],
+          "prediction": "8",
+          "score": 0.0
+        },
+        {
+          "id": "29",
+          "truth": [
+            "61"
+          ],
+          "prediction": "51",
+          "score": 0.0
+        },
+        {
+          "id": "30",
+          "truth": [
+            "13"
+          ],
+          "prediction": "13",
+          "score": 1.0
+        },
+        {
+          "id": "31",
+          "truth": [
+            "5"
+          ],
+          "prediction": "4",
+          "score": 0.0
+        },
+        {
+          "id": "32",
+          "truth": [
+            "24"
+          ],
+          "prediction": "52",
+          "score": 0.0
+        },
+        {
+          "id": "33",
+          "truth": [
+            "No"
+          ],
+          "prediction": "No",
+          "score": 1.0
+        },
+        {
+          "id": "34",
+          "truth": [
+            "Italy"
+          ],
+          "prediction": "Italy",
+          "score": 1.0
+        },
+        {
+          "id": "35",
+          "truth": [
+            "Mexico"
+          ],
+          "prediction": "Mexico",
+          "score": 1.0
+        },
+        {
+          "id": "36",
+          "truth": [
+            "33"
+          ],
+          "prediction": "33",
+          "score": 1.0
+        },
+        {
+          "id": "37",
+          "truth": [
+            "Over 30 mins"
+          ],
+          "prediction": "Over 30 mins",
+          "score": 1.0
+        },
+        {
+          "id": "38",
+          "truth": [
+            "4"
+          ],
+          "prediction": "4",
+          "score": 1.0
+        },
+        {
+          "id": "39",
+          "truth": [
+            "22"
+          ],
+          "prediction": "23",
+          "score": 0.0
+        },
+        {
+          "id": "40",
+          "truth": [
+            "92"
+          ],
+          "prediction": "92",
+          "score": 1.0
+        },
+        {
+          "id": "41",
+          "truth": [
+            "96"
+          ],
+          "prediction": "72",
+          "score": 0.0
+        },
+        {
+          "id": "42",
+          "truth": [
+            "21"
+          ],
+          "prediction": "21",
+          "score": 1.0
+        },
+        {
+          "id": "43",
+          "truth": [
+            "12"
+          ],
+          "prediction": "2",
+          "score": 0.0
+        },
+        {
+          "id": "44",
+          "truth": [
+            "2009"
+          ],
+          "prediction": "2009",
+          "score": 1.0
+        },
+        {
+          "id": "45",
+          "truth": [
+            "28.6"
+          ],
+          "prediction": "29.6",
+          "score": 0.0
+        },
+        {
+          "id": "46",
+          "truth": [
+            "68"
+          ],
+          "prediction": "68",
+          "score": 1.0
+        },
+        {
+          "id": "47",
+          "truth": [
+            "2019"
+          ],
+          "prediction": "2019",
+          "score": 1.0
+        },
+        {
+          "id": "48",
+          "truth": [
+            "83"
+          ],
+          "prediction": "83",
+          "score": 1.0
+        },
+        {
+          "id": "49",
+          "truth": [
+            "2.13"
+          ],
+          "prediction": "0.682148148",
+          "score": 0.0
+        }
+      ]
+    }
+  ]
+}

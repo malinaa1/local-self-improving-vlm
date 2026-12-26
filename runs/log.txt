@@ -494,3 +494,36 @@ v3 round 8 regression detected; restoring best adapter from round 2
 v3 round 8: loss=7.5136, visual=0.625, quality=0.719, grounding=1.000, hallucination_fp=0.000, kept=False
 v3 final test: {'visual_exact': 0.7560975609756098, 'visual_semantic_exact': 0.7560975609756098, 'visual_f1': 0.7560975609756098, 'text_exact': 0.6829268292682927, 'text_semantic_exact': 0.6829268292682927, 'text_f1': 0.6829268292682927, 'visual_semantic': 0.7560975609756098, 'text_semantic': 0.6829268292682927, 'text_visual_gap': -0.07317073170731703, 'visual_dependence': 1.0, 'evidence_drift': 0.0, 'hallucination_fp': 0.0, 'consensus_support': 1.0, 'capability_metrics': {'chart': {'count': 22, 'visual_exact': 0.7272727272727273, 'visual_semantic': 0.7272727272727273, 'visual_f1': 0.7272727272727273, 'text_exact': 0.5454545454545454, 'visual_dependence': 1.0}, 'math_visual': {'count': 19, 'visual_exact': 0.7894736842105263, 'visual_semantic': 0.7894736842105263, 'visual_f1': 0.7894736842105263, 'text_exact': 0.8421052631578947, 'visual_dependence': 1.0}}, 'quality': 0.8170731707317074}
 v3 training completed; best={'quality': 0.75, 'round': 2, 'visual_exact': 0.6666666666666666, 'visual_semantic_exact': 0.6666666666666666, 'visual_f1': 0.6666666666666666, 'text_exact': 0.8333333333333334, 'text_semantic_exact': 0.8333333333333334, 'text_f1': 0.8333333333333334, 'visual_semantic': 0.6666666666666666, 'text_semantic': 0.8333333333333334, 'text_visual_gap': 0.16666666666666674, 'visual_dependence': 1.0, 'evidence_drift': 0.0, 'hallucination_fp': 0.0, 'consensus_support': 0.7222222222222222, 'capability_metrics': {'chart': {'count': 12, 'visual_exact': 0.5833333333333334, 'visual_semantic': 0.5833333333333334, 'visual_f1': 0.5833333333333334, 'text_exact': 0.75, 'visual_dependence': 1.0}, 'math_visual': {'count': 12, 'visual_exact': 0.75, 'visual_semantic': 0.75, 'visual_f1': 0.75, 'text_exact': 0.9166666666666666, 'visual_dependence': 1.0}}}
+starting v3 capability-expanded loop with 129 train / 29 val / 22 test rows
+v3 model loaded; trainable params: 55,729,152; resume_adapter=fresh
+v3 train micro=32/48 loss=18.2995
+v3 round 1: loss=18.6423, visual=0.583, quality=0.688, grounding=1.000, hallucination_fp=0.000, kept=True
+v3 train micro=32/48 loss=15.1176
+v3 round 2: loss=15.4560, visual=0.583, quality=0.688, grounding=1.000, hallucination_fp=0.000, kept=True
+v3 train micro=32/48 loss=11.6263
+v3 round 3: loss=12.1131, visual=0.583, quality=0.688, grounding=1.000, hallucination_fp=0.000, kept=True
+v3 train micro=32/48 loss=9.1620
+v3 round 4: loss=9.3167, visual=0.583, quality=0.688, grounding=1.000, hallucination_fp=0.000, kept=True
+v3 train micro=32/48 loss=8.3552
+v3 round 5: loss=8.3785, visual=0.583, quality=0.688, grounding=1.000, hallucination_fp=0.000, kept=True
+v3 train micro=32/48 loss=7.7572
+v3 round 6: loss=7.8592, visual=0.625, quality=0.719, grounding=1.000, hallucination_fp=0.000, kept=True
+v3 final test: {'visual_exact': 0.5909090909090909, 'visual_semantic_exact': 0.5909090909090909, 'visual_f1': 0.5909090909090909, 'text_exact': 0.5909090909090909, 'text_semantic_exact': 0.5909090909090909, 'text_f1': 0.5909090909090909, 'visual_semantic': 0.5909090909090909, 'text_semantic': 0.5909090909090909, 'text_visual_gap': 0.0, 'visual_dependence': 0.9166666666666666, 'evidence_drift': 0.08333333333333337, 'hallucination_fp': 0.0, 'consensus_support': 0.8333333333333334, 'capability_metrics': {'chart': {'count': 22, 'visual_exact': 0.5909090909090909, 'visual_semantic': 0.5909090909090909, 'visual_f1': 0.5909090909090909, 'text_exact': 0.5909090909090909, 'visual_dependence': 0.9166666666666666}}, 'quality': 0.6848484848484849}
+v3 training completed; best={'quality': 0.71875, 'round': 6, 'visual_exact': 0.625, 'visual_semantic_exact': 0.625, 'visual_f1': 0.625, 'text_exact': 0.75, 'text_semantic_exact': 0.75, 'text_f1': 0.75, 'visual_semantic': 0.625, 'text_semantic': 0.75, 'text_visual_gap': 0.125, 'visual_dependence': 1.0, 'evidence_drift': 0.0, 'hallucination_fp': 0.0, 'consensus_support': 0.8333333333333334, 'capability_metrics': {'chart': {'count': 24, 'visual_exact': 0.625, 'visual_semantic': 0.625, 'visual_f1': 0.625, 'text_exact': 0.75, 'visual_dependence': 1.0}}}
+starting v3 capability-expanded loop with 59 train / 13 val / 19 test rows
+v3 model loaded; trainable params: 55,729,152; resume_adapter=fresh
+v3 train micro=32/48 loss=17.8159
+v3 round 1: loss=18.3359, visual=0.692, quality=0.769, grounding=1.000, hallucination_fp=0.000, kept=True
+v3 train micro=32/48 loss=14.8665
+v3 round 2: loss=14.8775, visual=0.692, quality=0.769, grounding=1.000, hallucination_fp=0.000, kept=True
+v3 train micro=32/48 loss=10.6428
+v3 round 3: loss=11.0176, visual=0.692, quality=0.769, grounding=1.000, hallucination_fp=0.000, kept=True
+v3 train micro=32/48 loss=8.9705
+v3 round 4 regression detected; restoring best adapter from round 1
+v3 round 4: loss=8.9769, visual=0.615, quality=0.712, grounding=1.000, hallucination_fp=0.000, kept=False
+v3 train micro=32/48 loss=14.4406
+v3 round 5: loss=14.8593, visual=0.692, quality=0.769, grounding=1.000, hallucination_fp=0.000, kept=True
+v3 train micro=32/48 loss=11.0273
+v3 round 6: loss=11.0757, visual=0.692, quality=0.769, grounding=1.000, hallucination_fp=0.000, kept=True
+v3 final test: {'visual_exact': 0.7894736842105263, 'visual_semantic_exact': 0.7894736842105263, 'visual_f1': 0.7894736842105263, 'text_exact': 0.8947368421052632, 'text_semantic_exact': 0.8947368421052632, 'text_f1': 0.8947368421052632, 'visual_semantic': 0.7894736842105263, 'text_semantic': 0.8947368421052632, 'text_visual_gap': 0.10526315789473684, 'visual_dependence': 1.0, 'evidence_drift': 0.0, 'hallucination_fp': 0.0, 'consensus_support': 1.0, 'capability_metrics': {'math_visual': {'count': 19, 'visual_exact': 0.7894736842105263, 'visual_semantic': 0.7894736842105263, 'visual_f1': 0.7894736842105263, 'text_exact': 0.8947368421052632, 'visual_dependence': 1.0}}, 'quality': 0.8421052631578948}
+v3 training completed; best={'quality': 0.7692307692307692, 'round': 1, 'visual_exact': 0.6923076923076923, 'visual_semantic_exact': 0.6923076923076923, 'visual_f1': 0.6923076923076923, 'text_exact': 0.8461538461538461, 'text_semantic_exact': 0.8461538461538461, 'text_f1': 0.8461538461538461, 'visual_semantic': 0.6923076923076923, 'text_semantic': 0.8461538461538461, 'text_visual_gap': 0.15384615384615385, 'visual_dependence': 1.0, 'evidence_drift': 0.0, 'hallucination_fp': 0.0, 'consensus_support': 1.0, 'capability_metrics': {'math_visual': {'count': 13, 'visual_exact': 0.6923076923076923, 'visual_semantic': 0.6923076923076923, 'visual_f1': 0.6923076923076923, 'text_exact': 0.8461538461538461, 'visual_dependence': 1.0}}}

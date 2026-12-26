@@ -1,0 +1,53 @@
+{
+  "protocol": "E1 v1: task-specific chart/math adapters + deterministic routing vs joint fine-tune; code and MMMU use the base model in the routed condition.",
+  "table": [
+    {
+      "benchmark": "MMMU-Accounting",
+      "base": 0.36666666666666664,
+      "joint": 0.4,
+      "routed": 0.36666666666666664
+    },
+    {
+      "benchmark": "MMMU-Art",
+      "base": 0.5333333333333333,
+      "joint": 0.5666666666666667,
+      "routed": 0.5333333333333333
+    },
+    {
+      "benchmark": "MathVista-testmini",
+      "base": 0.1,
+      "joint": 0.1,
+      "routed": 0.08
+    },
+    {
+      "benchmark": "ChartQA-test",
+      "base": 0.6,
+      "joint": 0.6,
+      "routed": 0.6
+    },
+    {
+      "benchmark": "HumanEval",
+      "base": 0.9,
+      "joint": 0.8333333333333334,
+      "routed": 0.9
+    },
+    {
+      "benchmark": "HumanEvalPlus",
+      "base": 0.8333333333333334,
+      "joint": 0.8,
+      "routed": 0.8333333333333334
+    },
+    {
+      "benchmark": "MBPP-sanitized-test",
+      "base": 0.6,
+      "joint": 0.5,
+      "routed": 0.6
+    },
+    {
+      "benchmark": "MBPPPlus",
+      "base": 0.5,
+      "joint": 0.4666666666666667,
+      "routed": 0.5
+    }
+  ]
+}

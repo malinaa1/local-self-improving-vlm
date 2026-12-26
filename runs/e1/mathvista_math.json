@@ -1,0 +1,317 @@
+{
+  "created": 1798259576.27679,
+  "model": "Qwen2.5-VL-3B-Instruct",
+  "adapter": "D:\\MOD\\text\\artifacts\\e1\\math\\best_adapter",
+  "smoke": false,
+  "results": [
+    {
+      "benchmark": "MathVista-testmini",
+      "kind": "mathvista",
+      "samples": 50,
+      "accuracy": 0.08,
+      "elapsed_s": 266.47,
+      "items": [
+        {
+          "id": "1",
+          "truth": "1.2",
+          "prediction": "To solve this problem, we need to determine the compression distance \\( d \\) of the spring when the canister stops. We'll use the principle of conservation",
+          "score": 0.0
+        },
+        {
+          "id": "2",
+          "truth": "1000",
+          "prediction": "The measuring cup in the image has markings for different volumes. The largest marking on the cup is \"10000 cm³.\" Therefore, the total",
+          "score": 0.0
+        },
+        {
+          "id": "3",
+          "truth": "145°",
+          "prediction": "Answer:B",
+          "score": 0.0
+        },
+        {
+          "id": "4",
+          "truth": "4",
+          "prediction": "4",
+          "score": 1.0
+        },
+        {
+          "id": "5",
+          "truth": "97",
+          "prediction": "To find $m\\angle H$, we need to use the fact that the sum of the interior angles of a pentagon is always 540 degrees",
+          "score": 0.0
+        },
+        {
+          "id": "6",
+          "truth": "6cm",
+          "prediction": "To find the length of AC, we need to use the information given about points D being the midpoint of AC and knowing that CB = 4.0 and",
+          "score": 0.0
+        },
+        {
+          "id": "7",
+          "truth": "quarter",
+          "prediction": "Answer: (E) quarter past",
+          "score": 0.0
+        },
+        {
+          "id": "8",
+          "truth": "Yes",
+          "prediction": "Answer:A",
+          "score": 0.0
+        },
+        {
+          "id": "9",
+          "truth": "8",
+          "prediction": "解：设中间两个正方形的边长分别是a和b，则根据题意得：S<sub>大正方形</sub>=S<",
+          "score": 0.0
+        },
+        {
+          "id": "10",
+          "truth": "E",
+          "prediction": "Answer:B",
+          "score": 0.0
+        },
+        {
+          "id": "11",
+          "truth": "5",
+          "prediction": "4",
+          "score": 0.0
+        },
+        {
+          "id": "12",
+          "truth": "Yes",
+          "prediction": "A",
+          "score": 0.0
+        },
+        {
+          "id": "13",
+          "truth": "0",
+          "prediction": "Zero",
+          "score": 0.0
+        },
+        {
+          "id": "14",
+          "truth": "Yes",
+          "prediction": "A",
+          "score": 0.0
+        },
+        {
+          "id": "15",
+          "truth": "Common water flea",
+          "prediction": "Answer: (D)\nExplanation: If algae were eliminated, the organisms that would be most affected would be those that feed directly on algae or indirectly through their prey",
+          "score": 0.0
+        },
+        {
+          "id": "16",
+          "truth": "2",
+          "prediction": "Two",
+          "score": 0.0
+        },
+        {
+          "id": "17",
+          "truth": "5",
+          "prediction": "Answer:B",
+          "score": 0.0
+        },
+        {
+          "id": "18",
+          "truth": "Does Linda's snowboard slide down a hill in less time when it has a layer of wax or when it does not have a layer of wax?",
+          "prediction": "Answer:B",
+          "score": 0.0
+        },
+        {
+          "id": "19",
+          "truth": "400",
+          "prediction": "The highest amount that this beaker can measure is 600 milliliters (mL).",
+          "score": 0.0
+        },
+        {
+          "id": "20",
+          "truth": "No",
+          "prediction": "A",
+          "score": 0.0
+        },
+        {
+          "id": "21",
+          "truth": "2",
+          "prediction": "To determine how many dots are in each group, we need to divide the total number of dots by the number of groups.\n\nThe total number of dots is",
+          "score": 0.0
+        },
+        {
+          "id": "22",
+          "truth": "0",
+          "prediction": "0",
+          "score": 1.0
+        },
+        {
+          "id": "23",
+          "truth": "equal to",
+          "prediction": "To find the derivative of \\(f(x)\\) at \\(x=2\\) and \\(x=5\\), we need to analyze the function \\(f(x",
+          "score": 0.0
+        },
+        {
+          "id": "24",
+          "truth": "no",
+          "prediction": "B",
+          "score": 0.0
+        },
+        {
+          "id": "25",
+          "truth": "no",
+          "prediction": "B",
+          "score": 0.0
+        },
+        {
+          "id": "26",
+          "truth": "no",
+          "prediction": "B",
+          "score": 0.0
+        },
+        {
+          "id": "27",
+          "truth": "11",
+          "prediction": "To determine the age gap between the two individuals in the image, I'll need to estimate their ages based on their appearances.\n\nThe person on the left appears to",
+          "score": 0.0
+        },
+        {
+          "id": "28",
+          "truth": "8.5",
+          "prediction": "To find the radius of the circle, we need to use the Pythagorean theorem in triangle ABC, where AB is the diameter and AC and BC are the",
+          "score": 0.0
+        },
+        {
+          "id": "29",
+          "truth": "4",
+          "prediction": "The image shows stained glass windows depicting King Richard III and Queen Anne. Based on historical records:\n\n- King Richard III was born around 1452.",
+          "score": 0.0
+        },
+        {
+          "id": "30",
+          "truth": "70°",
+          "prediction": "To find ∠C, we can use the property that the sum of opposite angles in a cyclic quadrilateral is 180°. Therefore, �",
+          "score": 0.0
+        },
+        {
+          "id": "31",
+          "truth": "No",
+          "prediction": "B",
+          "score": 0.0
+        },
+        {
+          "id": "32",
+          "truth": "70°",
+          "prediction": "Answer:B",
+          "score": 0.0
+        },
+        {
+          "id": "33",
+          "truth": "4πcm",
+          "prediction": "To find the circumference of the base of the cone, we need to use the arc length formula for a sector of a circle. The arc length \\(L\\)",
+          "score": 0.0
+        },
+        {
+          "id": "34",
+          "truth": "No",
+          "prediction": "Answer:B",
+          "score": 0.0
+        },
+        {
+          "id": "35",
+          "truth": "35°",
+          "prediction": "答案是B。",
+          "score": 0.0
+        },
+        {
+          "id": "36",
+          "truth": "9",
+          "prediction": "To determine the age gap between the two individuals in the image, we need to estimate their ages based on their appearances.\n\n1. **Identify the individuals**:",
+          "score": 0.0
+        },
+        {
+          "id": "37",
+          "truth": "3",
+          "prediction": "To find the limit of \\( g(x) \\) as \\( x \\) approaches -1, we need to evaluate the function at that point if it exists",
+          "score": 0.0
+        },
+        {
+          "id": "38",
+          "truth": "0",
+          "prediction": "Zero",
+          "score": 0.0
+        },
+        {
+          "id": "39",
+          "truth": "odd",
+          "prediction": "Answer:B",
+          "score": 0.0
+        },
+        {
+          "id": "40",
+          "truth": "7",
+          "prediction": "7",
+          "score": 1.0
+        },
+        {
+          "id": "41",
+          "truth": "7",
+          "prediction": "To determine the age gap between the two individuals in the image, I'll need to estimate their ages based on their appearances.\n\nThe man on the left appears to",
+          "score": 0.0
+        },
+        {
+          "id": "42",
+          "truth": "8",
+          "prediction": "0",
+          "score": 0.0
+        },
+        {
+          "id": "43",
+          "truth": "May",
+          "prediction": "C",
+          "score": 0.0
+        },
+        {
+          "id": "44",
+          "truth": "18",
+          "prediction": "To calculate the total cost, we need to multiply the price per kilogram by the number of kilograms for each type of bead.\n\nFor oval beads:\nPrice per",
+          "score": 0.0
+        },
+        {
+          "id": "45",
+          "truth": "-3",
+          "prediction": "To find the rate of change between August and September, we need to calculate the difference in waiting times and divide it by the number of months between them.\n\nWaiting",
+          "score": 0.0
+        },
+        {
+          "id": "46",
+          "truth": "Adults spider population would decrease",
+          "prediction": "Answer:C",
+          "score": 0.0
+        },
+        {
+          "id": "47",
+          "truth": "6",
+          "prediction": "5",
+          "score": 0.0
+        },
+        {
+          "id": "48",
+          "truth": "38",
+          "prediction": "To find $m \\angle 3$, we need to determine the measure of angle $Z$ in triangle $TZW$. Since $TZW$ is",
+          "score": 0.0
+        },
+        {
+          "id": "49",
+          "truth": "0",
+          "prediction": "The sign in the corner has the word \"ONE\" written on it. The sum of the digits on either end of the sign is:\n\n1 + 0",
+          "score": 1.0
+        },
+        {
+          "id": "50",
+          "truth": "The population of predatory insects would decrease.",
+          "prediction": "Answer:D",
+          "score": 0.0
+        }
+      ]
+    }
+  ]
+}

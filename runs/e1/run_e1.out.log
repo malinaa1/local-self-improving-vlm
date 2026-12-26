@@ -1,0 +1,6 @@
+running: D:\MOD\text\.venv\Scripts\python.exe src/split_task_datasets.py
+chart 180 rows -> D:\MOD\text\data\dataset_chart.jsonl
+math 91 rows -> D:\MOD\text\data\dataset_math.jsonl
+running: D:\MOD\text\.venv\Scripts\python.exe src/train_loop_v3.py --rounds 6 --steps-per-round 6 --duration-minutes 40 --save-every 6 --device cuda
+running: D:\MOD\text\.venv\Scripts\python.exe src/train_loop_v3.py --rounds 6 --steps-per-round 6 --duration-minutes 40 --save-every 6 --device cuda
+running: D:\MOD\text\.venv\Scripts\python.exe src/run_all_benchmarks.py --benchmarks chartqa-test --adapter D:\MOD\text\artifacts\e1\chart\best_adapter --out D:\MOD\text\runs\e1\chartqa_chart.json
